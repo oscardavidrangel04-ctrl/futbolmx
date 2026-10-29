@@ -1,0 +1,2958 @@
+{
+  "phase": "before",
+  "conditions": "Local HTTP, Edge headless, 390x844, cold browser contexts, three runs, same machine, real external requests when ads=true; no network throttling. Not field CWV or Lighthouse. Old popunder is production-host gated and does not load locally.",
+  "results": [
+    {
+      "file": "index.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 260,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 165.09999999403954
+      },
+      "final": {
+        "lcp": 260,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 156,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 54.5
+      },
+      "final": {
+        "lcp": 156,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 46.899999998509884
+      },
+      "final": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 110.79999999701977
+      },
+      "final": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/tabla-como-leer.png",
+            "bytes": 1102393
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 10,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 39.29999999701977
+      },
+      "final": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 10,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/tabla-como-leer.png",
+            "bytes": 1102393
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 102.20000000298023
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/tabla-como-leer.png",
+            "bytes": 1102393
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 132,
+        "cls": 0,
+        "longTasks": 1,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 43.5
+      },
+      "final": {
+        "lcp": 132,
+        "cls": 0,
+        "longTasks": 1,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 94.29999999701977
+      },
+      "final": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 1,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 43.29999999701977
+      },
+      "final": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 1,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 1,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 33.79999999701977
+      },
+      "final": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 1,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/estadios-guia-para-asistir.png",
+            "bytes": 2252912
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 5,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 38.100000001490116
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 5,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/estadios-guia-para-asistir.png",
+            "bytes": 2252912
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 116,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 36.899999998509884
+      },
+      "final": {
+        "lcp": 116,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/estadios-guia-para-asistir.png",
+            "bytes": 2252912
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 108.60000000149012
+      },
+      "final": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 148,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 114.89999999850988
+      },
+      "final": {
+        "lcp": 148,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 152,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 118.89999999850988
+      },
+      "final": {
+        "lcp": 152,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/futbolmx-social-card.png",
+            "bytes": 1846272
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/home.js",
+            "bytes": 4503
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 103.79999999701977
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/tabla-como-leer.png",
+            "bytes": 1102393
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 122
+      },
+      "final": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/tabla-como-leer.png",
+            "bytes": 1102393
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 110.5
+      },
+      "final": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/tabla-como-leer.png",
+            "bytes": 1102393
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 97.19999999552965
+      },
+      "final": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 5,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 44.399999998509884
+      },
+      "final": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 5,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 95.19999999552965
+      },
+      "final": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/demo.js",
+            "bytes": 16587
+          },
+          {
+            "url": "http://127.0.0.1:63906/fixtures.js",
+            "bytes": 3055
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/partidos-como-verificar.png",
+            "bytes": 1467070
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 3,
+        "events": [],
+        "resources": [
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 33.399999998509884
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 3,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/estadios-guia-para-asistir.png",
+            "bytes": 2252912
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 8,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 41.80000000447035
+      },
+      "final": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 8,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/estadios-guia-para-asistir.png",
+            "bytes": 2252912
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 8,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 38.79999999701977
+      },
+      "final": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 8,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:63906/styles.css",
+            "bytes": 21651
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:63906/common.js",
+            "bytes": 3245
+          },
+          {
+            "url": "http://127.0.0.1:63906/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:63906/estadios-guia-para-asistir.png",
+            "bytes": 2252912
+          }
+        ]
+      },
+      "external": [],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "csp"
+        }
+      ]
+    }
+  ]
+}

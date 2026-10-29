@@ -5,7 +5,7 @@ function renderFixtureCard(f){
   const live=['1H','HT','2H','ET','P','LIVE'].includes(s);
   const score=(f.goals.home!=null&&f.goals.away!=null)?`${f.goals.home??0} - ${f.goals.away??0}`:'VS';
   return `<${f.url?`a href="${FMX.esc(f.url)}"`:`article`} class="match">
-    <div class="match-meta"><strong>${live?'EN VIVO':FMX.fmtDate(f.fixture.date)}</strong><span>${FMX.fmtTime(f.fixture.date)}</span></div>
+    <div class="match-meta"><strong>${live?'EN VIVO':FMX.fmtDate(f.fixture.date)}</strong><span>${f.timeConfirmed===false?'Hora por confirmar':FMX.fmtTime(f.fixture.date)+' CDMX'}</span></div>
     <div class="match-body">
       <div class="mini-team">${FMX.logo(f.teams.home.logo,f.teams.home.name)}<span>${FMX.esc(f.teams.home.name)}</span></div>
       <span class="match-score">${score}</span>
@@ -39,7 +39,7 @@ function render(){
     <td><div class="clubcell">${r.team.logo?`<img src="${FMX.esc(r.team.logo)}" alt="">`:`<span class="mini-fallback">${FMX.initials(r.team.name)}</span>`}<span>${FMX.esc(r.team.name)}</span></div></td>
     <td>${r.all.played}</td><td>${r.all.win}</td><td>${r.all.draw}</td><td>${r.all.lose}</td>
     <td>${r.goalsDiff>0?'+':''}${r.goalsDiff}</td><td class="pts">${r.points}</td>
-    <td><div class="form">${(r.form||'').slice(-5).split('').map(x=>`<i class="${x}">${x==='W'?'G':x==='D'?'E':'P'}</i>`).join('')}</div></td>
+    <td><div class="form">${(r.form||'').slice(-5).split('').map(x=>`<i class="${x}">${x==='W'?'G':x==='D'?'E':'P'}</i>`).join('')||'—'}</div></td>
   </tr>`).join('');
 
   const leader=st[0];

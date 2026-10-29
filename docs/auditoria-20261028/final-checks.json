@@ -1,0 +1,1268 @@
+{
+  "snapshotValidated": true,
+  "html": 225,
+  "missing": [],
+  "noindex": [
+    "equipo.html"
+  ],
+  "popunder": [],
+  "banner": 200,
+  "native": 28,
+  "changed": [
+    {
+      "file": ".vercelignore",
+      "before": 0,
+      "after": 189
+    },
+    {
+      "file": "aficion-liga-mx.html",
+      "before": 3306,
+      "after": 3310
+    },
+    {
+      "file": "america-vs-chivas.html",
+      "before": 10815,
+      "after": 11090
+    },
+    {
+      "file": "apertura-y-clausura-liga-mx.html",
+      "before": 6752,
+      "after": 7077
+    },
+    {
+      "file": "arbitro-asistente-futbol.html",
+      "before": 6762,
+      "after": 7087
+    },
+    {
+      "file": "arbitro-central-liga-mx.html",
+      "before": 6616,
+      "after": 6941
+    },
+    {
+      "file": "arbitros-liga-mx.html",
+      "before": 8286,
+      "after": 8611
+    },
+    {
+      "file": "articulos.html",
+      "before": 40435,
+      "after": 40999
+    },
+    {
+      "file": "ascenso-liga-mx.html",
+      "before": 3625,
+      "after": 3629
+    },
+    {
+      "file": "asistencias-en-futbol.html",
+      "before": 6468,
+      "after": 6793
+    },
+    {
+      "file": "atlas-vs-pumas.html",
+      "before": 9595,
+      "after": 9870
+    },
+    {
+      "file": "atletico-san-luis-vs-necaxa.html",
+      "before": 9904,
+      "after": 10179
+    },
+    {
+      "file": "bloque-bajo-futbol.html",
+      "before": 6382,
+      "after": 6707
+    },
+    {
+      "file": "boletos-liga-mx.html",
+      "before": 3316,
+      "after": 3320
+    },
+    {
+      "file": "calendario-como-consultar.webp",
+      "before": 0,
+      "after": 81148
+    },
+    {
+      "file": "calendario-liga-mx-femenil.html",
+      "before": 9237,
+      "after": 9949
+    },
+    {
+      "file": "calendario-liga-mx.html",
+      "before": 26056,
+      "after": 35668
+    },
+    {
+      "file": "campeon-de-campeones.html",
+      "before": 6603,
+      "after": 6928
+    },
+    {
+      "file": "campeonas-liga-mx-femenil.html",
+      "before": 8237,
+      "after": 8562
+    },
+    {
+      "file": "campeones-como-leer-historial.webp",
+      "before": 0,
+      "after": 157202
+    },
+    {
+      "file": "campeones-liga-mx.html",
+      "before": 22437,
+      "after": 23099
+    },
+    {
+      "file": "canteranos-liga-mx.html",
+      "before": 6662,
+      "after": 6987
+    },
+    {
+      "file": "capitan-de-futbol.html",
+      "before": 6437,
+      "after": 6762
+    },
+    {
+      "file": "carrilero-en-futbol.html",
+      "before": 6304,
+      "after": 6629
+    },
+    {
+      "file": "clasico-joven-america-cruz-azul.html",
+      "before": 6578,
+      "after": 6903
+    },
+    {
+      "file": "clasico-joven.html",
+      "before": 6450,
+      "after": 6775
+    },
+    {
+      "file": "clasico-nacional-america-chivas.html",
+      "before": 6745,
+      "after": 7070
+    },
+    {
+      "file": "clasico-nacional.html",
+      "before": 6653,
+      "after": 6978
+    },
+    {
+      "file": "clasico-regio-tigres-monterrey.html",
+      "before": 6618,
+      "after": 6943
+    },
+    {
+      "file": "clasico-regio.html",
+      "before": 6466,
+      "after": 6791
+    },
+    {
+      "file": "clasico-tapatio-chivas-atlas.html",
+      "before": 6529,
+      "after": 6854
+    },
+    {
+      "file": "clasicos-del-futbol-mexicano.html",
+      "before": 6200,
+      "after": 6525
+    },
+    {
+      "file": "clasicos-liga-mx.html",
+      "before": 3690,
+      "after": 4015
+    },
+    {
+      "file": "common.js",
+      "before": 2945,
+      "after": 2745
+    },
+    {
+      "file": "como-funciona-el-var-en-liga-mx.html",
+      "before": 8301,
+      "after": 8626
+    },
+    {
+      "file": "como-se-calcula-la-tabla-liga-mx.html",
+      "before": 6886,
+      "after": 7211
+    },
+    {
+      "file": "como-se-organiza-un-torneo-de-liga-mx.html",
+      "before": 7013,
+      "after": 7338
+    },
+    {
+      "file": "contragolpe-futbol.html",
+      "before": 6449,
+      "after": 6774
+    },
+    {
+      "file": "criterios-desempate-liga-mx.html",
+      "before": 7525,
+      "after": 7850
+    },
+    {
+      "file": "cruz-azul-vs-inter-miami.html",
+      "before": 7497,
+      "after": 7772
+    },
+    {
+      "file": "cual-es-el-equipo-mas-viejo-de-la-liga-mx.html",
+      "before": 6786,
+      "after": 7111
+    },
+    {
+      "file": "cuando-juega-america-femenil.html",
+      "before": 7701,
+      "after": 8126
+    },
+    {
+      "file": "cuando-juega-america.html",
+      "before": 11335,
+      "after": 14189
+    },
+    {
+      "file": "cuando-juega-atlas.html",
+      "before": 8942,
+      "after": 11182
+    },
+    {
+      "file": "cuando-juega-chivas-femenil.html",
+      "before": 2906,
+      "after": 2908
+    },
+    {
+      "file": "cuando-juega-chivas.html",
+      "before": 8966,
+      "after": 11142
+    },
+    {
+      "file": "cuando-juega-cruz-azul.html",
+      "before": 10730,
+      "after": 13026
+    },
+    {
+      "file": "cuando-juega-leon.html",
+      "before": 8888,
+      "after": 11168
+    },
+    {
+      "file": "cuando-juega-monterrey.html",
+      "before": 9034,
+      "after": 11900
+    },
+    {
+      "file": "cuando-juega-necaxa.html",
+      "before": 7853,
+      "after": 9754
+    },
+    {
+      "file": "cuando-juega-pachuca.html",
+      "before": 8934,
+      "after": 11238
+    },
+    {
+      "file": "cuando-juega-pumas.html",
+      "before": 7931,
+      "after": 8356
+    },
+    {
+      "file": "cuando-juega-tigres.html",
+      "before": 7960,
+      "after": 8385
+    },
+    {
+      "file": "cuando-juega-toluca.html",
+      "before": 8921,
+      "after": 11082
+    },
+    {
+      "file": "cuantos-equipos-califican-liguilla-liga-mx.html",
+      "before": 6962,
+      "after": 7287
+    },
+    {
+      "file": "cuantos-equipos-tiene-liga-mx.html",
+      "before": 6933,
+      "after": 7258
+    },
+    {
+      "file": "cuantos-extranjeros-liga-mx.html",
+      "before": 6631,
+      "after": 6956
+    },
+    {
+      "file": "cuantos-partidos-tiene-liga-mx.html",
+      "before": 6930,
+      "after": 7255
+    },
+    {
+      "file": "cuantos-puntos-se-necesitan-para-calificar-liguilla.html",
+      "before": 6703,
+      "after": 7028
+    },
+    {
+      "file": "cuarto-arbitro-futbol.html",
+      "before": 6645,
+      "after": 6970
+    },
+    {
+      "file": "cuartos-de-final-liga-mx-femenil.html",
+      "before": 8669,
+      "after": 9233
+    },
+    {
+      "file": "cuartos-de-final-liga-mx.html",
+      "before": 6951,
+      "after": 7276
+    },
+    {
+      "file": "defensa-central-futbol.html",
+      "before": 6760,
+      "after": 7085
+    },
+    {
+      "file": "delantero-centro-futbol.html",
+      "before": 6605,
+      "after": 6930
+    },
+    {
+      "file": "demo.js",
+      "before": 16287,
+      "after": 32341
+    },
+    {
+      "file": "derbi-tapatio.html",
+      "before": 6354,
+      "after": 6679
+    },
+    {
+      "file": "derechos-de-transmision-liga-mx.html",
+      "before": 6130,
+      "after": 6455
+    },
+    {
+      "file": "descenso-liga-mx.html",
+      "before": 8430,
+      "after": 8994
+    },
+    {
+      "file": "diferencia-de-goles-liga-mx.html",
+      "before": 5901,
+      "after": 6226
+    },
+    {
+      "file": "diferencia-entre-repechaje-y-play-in-liga-mx.html",
+      "before": 7051,
+      "after": 7376
+    },
+    {
+      "file": "doble-pivote.html",
+      "before": 6268,
+      "after": 6593
+    },
+    {
+      "file": "equipo-america.html",
+      "before": 8388,
+      "after": 10869
+    },
+    {
+      "file": "equipo-atlante.html",
+      "before": 7935,
+      "after": 9757
+    },
+    {
+      "file": "equipo-atlas.html",
+      "before": 8056,
+      "after": 9937
+    },
+    {
+      "file": "equipo-atletico-san-luis.html",
+      "before": 8580,
+      "after": 10478
+    },
+    {
+      "file": "equipo-chivas.html",
+      "before": 8446,
+      "after": 10266
+    },
+    {
+      "file": "equipo-cruz-azul.html",
+      "before": 8208,
+      "after": 10132
+    },
+    {
+      "file": "equipo-fc-juarez.html",
+      "before": 8087,
+      "after": 9977
+    },
+    {
+      "file": "equipo-leon.html",
+      "before": 8218,
+      "after": 10138
+    },
+    {
+      "file": "equipo-monterrey.html",
+      "before": 8174,
+      "after": 10691
+    },
+    {
+      "file": "equipo-necaxa.html",
+      "before": 8163,
+      "after": 10004
+    },
+    {
+      "file": "equipo-pachuca.html",
+      "before": 8098,
+      "after": 10047
+    },
+    {
+      "file": "equipo-puebla.html",
+      "before": 8052,
+      "after": 9897
+    },
+    {
+      "file": "equipo-pumas-unam.html",
+      "before": 8393,
+      "after": 10242
+    },
+    {
+      "file": "equipo-queretaro.html",
+      "before": 8171,
+      "after": 10757
+    },
+    {
+      "file": "equipo-santos-laguna.html",
+      "before": 8168,
+      "after": 10016
+    },
+    {
+      "file": "equipo-tigres-uanl.html",
+      "before": 8484,
+      "after": 10437
+    },
+    {
+      "file": "equipo-tijuana.html",
+      "before": 8062,
+      "after": 10552
+    },
+    {
+      "file": "equipo-toluca.html",
+      "before": 8181,
+      "after": 9989
+    },
+    {
+      "file": "equipo.html",
+      "before": 5529,
+      "after": 5529
+    },
+    {
+      "file": "equipos-como-usar-ficha.webp",
+      "before": 0,
+      "after": 101722
+    },
+    {
+      "file": "equipos-liga-de-expansion-mx.html",
+      "before": 3122,
+      "after": 3124
+    },
+    {
+      "file": "equipos.html",
+      "before": 19350,
+      "after": 19915
+    },
+    {
+      "file": "estadio-alfonso-lastras.html",
+      "before": 3347,
+      "after": 3351
+    },
+    {
+      "file": "estadio-azteca.html",
+      "before": 3261,
+      "after": 3265
+    },
+    {
+      "file": "estadio-bbva.html",
+      "before": 3250,
+      "after": 3254
+    },
+    {
+      "file": "estadio-caliente.html",
+      "before": 3274,
+      "after": 3278
+    },
+    {
+      "file": "estadio-corona.html",
+      "before": 3272,
+      "after": 3276
+    },
+    {
+      "file": "estadio-corregidora.html",
+      "before": 3300,
+      "after": 3304
+    },
+    {
+      "file": "estadio-cuauhtemoc.html",
+      "before": 3286,
+      "after": 3290
+    },
+    {
+      "file": "estadio-hidalgo.html",
+      "before": 3267,
+      "after": 3271
+    },
+    {
+      "file": "estadio-jalisco.html",
+      "before": 3263,
+      "after": 3267
+    },
+    {
+      "file": "estadio-mazatlan.html",
+      "before": 3326,
+      "after": 3330
+    },
+    {
+      "file": "estadio-nemesio-diez.html",
+      "before": 3300,
+      "after": 3304
+    },
+    {
+      "file": "estadio-nou-camp-leon.html",
+      "before": 3304,
+      "after": 3308
+    },
+    {
+      "file": "estadio-olimpico-universitario.html",
+      "before": 3378,
+      "after": 3382
+    },
+    {
+      "file": "estadio-universitario-tigres.html",
+      "before": 3366,
+      "after": 3370
+    },
+    {
+      "file": "estadio-victoria-necaxa.html",
+      "before": 3321,
+      "after": 3325
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "before": 19026,
+      "after": 19691
+    },
+    {
+      "file": "estadios-guia-para-asistir.webp",
+      "before": 0,
+      "after": 436662
+    },
+    {
+      "file": "estadisticas-liga-mx.html",
+      "before": 7846,
+      "after": 8171
+    },
+    {
+      "file": "extremo-en-futbol.html",
+      "before": 6260,
+      "after": 6585
+    },
+    {
+      "file": "fair-play-liga-mx.html",
+      "before": 6389,
+      "after": 6714
+    },
+    {
+      "file": "falso-nueve.html",
+      "before": 6255,
+      "after": 6580
+    },
+    {
+      "file": "falta-en-futbol.html",
+      "before": 6508,
+      "after": 6833
+    },
+    {
+      "file": "fan-id-liga-mx.html",
+      "before": 7134,
+      "after": 7459
+    },
+    {
+      "file": "final-como-se-define.webp",
+      "before": 0,
+      "after": 113624
+    },
+    {
+      "file": "final-liga-mx.html",
+      "before": 15658,
+      "after": 16323
+    },
+    {
+      "file": "fixtures.js",
+      "before": 2755,
+      "after": 3384
+    },
+    {
+      "file": "fmx-ads.css",
+      "before": 0,
+      "after": 1340
+    },
+    {
+      "file": "fmx-ads.js",
+      "before": 0,
+      "after": 2055
+    },
+    {
+      "file": "formacion-4-3-3.html",
+      "before": 6456,
+      "after": 6781
+    },
+    {
+      "file": "formacion-4-4-2.html",
+      "before": 6527,
+      "after": 6852
+    },
+    {
+      "file": "formato-liguilla-liga-mx-2026.html",
+      "before": 16632,
+      "after": 17297
+    },
+    {
+      "file": "franquicias-liga-mx.html",
+      "before": 6499,
+      "after": 6824
+    },
+    {
+      "file": "fuera-de-juego-liga-mx.html",
+      "before": 6611,
+      "after": 6936
+    },
+    {
+      "file": "futbolmx-social-card.webp",
+      "before": 0,
+      "after": 105846
+    },
+    {
+      "file": "goles-de-visitante-liga-mx.html",
+      "before": 5945,
+      "after": 6270
+    },
+    {
+      "file": "historia-america.html",
+      "before": 4794,
+      "after": 5119
+    },
+    {
+      "file": "historia-atlante.html",
+      "before": 4378,
+      "after": 4703
+    },
+    {
+      "file": "historia-atlas.html",
+      "before": 4756,
+      "after": 5081
+    },
+    {
+      "file": "historia-atletico-san-luis.html",
+      "before": 4520,
+      "after": 4845
+    },
+    {
+      "file": "historia-chivas.html",
+      "before": 4877,
+      "after": 5202
+    },
+    {
+      "file": "historia-cruz-azul.html",
+      "before": 4812,
+      "after": 5137
+    },
+    {
+      "file": "historia-del-futbol-mexicano.html",
+      "before": 9045,
+      "after": 9370
+    },
+    {
+      "file": "historia-guadalajara.html",
+      "before": 4854,
+      "after": 5179
+    },
+    {
+      "file": "historia-juarez.html",
+      "before": 4402,
+      "after": 4727
+    },
+    {
+      "file": "historia-leon.html",
+      "before": 4752,
+      "after": 5077
+    },
+    {
+      "file": "historia-mazatlan.html",
+      "before": 4812,
+      "after": 5137
+    },
+    {
+      "file": "historia-monterrey.html",
+      "before": 4812,
+      "after": 5137
+    },
+    {
+      "file": "historia-necaxa.html",
+      "before": 4770,
+      "after": 5095
+    },
+    {
+      "file": "historia-pachuca.html",
+      "before": 4784,
+      "after": 5109
+    },
+    {
+      "file": "historia-puebla.html",
+      "before": 4367,
+      "after": 4692
+    },
+    {
+      "file": "historia-pumas.html",
+      "before": 4806,
+      "after": 5131
+    },
+    {
+      "file": "historia-queretaro.html",
+      "before": 4408,
+      "after": 4733
+    },
+    {
+      "file": "historia-santos-laguna.html",
+      "before": 4444,
+      "after": 4769
+    },
+    {
+      "file": "historia-tigres.html",
+      "before": 4820,
+      "after": 5145
+    },
+    {
+      "file": "historia-tijuana.html",
+      "before": 4378,
+      "after": 4703
+    },
+    {
+      "file": "historia-toluca.html",
+      "before": 4770,
+      "after": 5095
+    },
+    {
+      "file": "home.js",
+      "before": 4203,
+      "after": 4263
+    },
+    {
+      "file": "index.html",
+      "before": 23051,
+      "after": 26187
+    },
+    {
+      "file": "interior-en-futbol.html",
+      "before": 6373,
+      "after": 6698
+    },
+    {
+      "file": "jornada-10-liga-mx-2026.html",
+      "before": 10235,
+      "after": 11447
+    },
+    {
+      "file": "jornada-11-liga-mx-2026.html",
+      "before": 10259,
+      "after": 11062
+    },
+    {
+      "file": "jornada-12-liga-mx-2026.html",
+      "before": 10580,
+      "after": 11180
+    },
+    {
+      "file": "jornada-13-liga-mx-2026.html",
+      "before": 10554,
+      "after": 11154
+    },
+    {
+      "file": "jornada-14-liga-mx-2026.html",
+      "before": 10554,
+      "after": 12751
+    },
+    {
+      "file": "jornada-15-liga-mx-2026.html",
+      "before": 10552,
+      "after": 14331
+    },
+    {
+      "file": "jornada-16-liga-mx-2026.html",
+      "before": 10545,
+      "after": 10871
+    },
+    {
+      "file": "jornada-17-liga-mx-2026.html",
+      "before": 10558,
+      "after": 10884
+    },
+    {
+      "file": "jornada-8-liga-mx-2026.html",
+      "before": 8351,
+      "after": 8676
+    },
+    {
+      "file": "jornada-9-liga-mx-2026.html",
+      "before": 13795,
+      "after": 14359
+    },
+    {
+      "file": "jornadas-liga-mx-2026.html",
+      "before": 7949,
+      "after": 8274
+    },
+    {
+      "file": "juarez-vs-tigres.html",
+      "before": 9785,
+      "after": 10060
+    },
+    {
+      "file": "juego-de-posicion.html",
+      "before": 6506,
+      "after": 6831
+    },
+    {
+      "file": "jugadores-liga-mx.html",
+      "before": 7104,
+      "after": 7429
+    },
+    {
+      "file": "lateral-en-futbol.html",
+      "before": 6612,
+      "after": 6937
+    },
+    {
+      "file": "leon-vs-atletico-san-luis.html",
+      "before": 9330,
+      "after": 9655
+    },
+    {
+      "file": "libero-en-futbol.html",
+      "before": 6347,
+      "after": 6672
+    },
+    {
+      "file": "liga-de-expansion-mx.html",
+      "before": 13955,
+      "after": 15304
+    },
+    {
+      "file": "liga-expansion-como-consultar.webp",
+      "before": 0,
+      "after": 174734
+    },
+    {
+      "file": "liga-mx-femenil-formato-apertura-2026.webp",
+      "before": 0,
+      "after": 398888
+    },
+    {
+      "file": "liga-mx-femenil.html",
+      "before": 14282,
+      "after": 15710
+    },
+    {
+      "file": "liga-mx-sub-23.html",
+      "before": 6480,
+      "after": 6805
+    },
+    {
+      "file": "liguilla-como-funciona.webp",
+      "before": 0,
+      "after": 391056
+    },
+    {
+      "file": "linea-de-cinco.html",
+      "before": 6302,
+      "after": 6627
+    },
+    {
+      "file": "linea-de-gol-futbol.html",
+      "before": 6514,
+      "after": 6839
+    },
+    {
+      "file": "llaves-liga-mx.html",
+      "before": 6231,
+      "after": 6556
+    },
+    {
+      "file": "local-y-visitante-liga-mx.html",
+      "before": 5965,
+      "after": 6290
+    },
+    {
+      "file": "mano-en-futbol.html",
+      "before": 6599,
+      "after": 6924
+    },
+    {
+      "file": "maximos-goleadores-historicos-liga-mx.html",
+      "before": 7817,
+      "after": 8142
+    },
+    {
+      "file": "maximos-goleadores-pumas.html",
+      "before": 7125,
+      "after": 7450
+    },
+    {
+      "file": "mediocampista-en-futbol.html",
+      "before": 6530,
+      "after": 6855
+    },
+    {
+      "file": "mercado-de-fichajes-liga-mx.html",
+      "before": 6539,
+      "after": 6864
+    },
+    {
+      "file": "metodologia.html",
+      "before": 8677,
+      "after": 10660
+    },
+    {
+      "file": "mls-vs-liga-mx.html",
+      "before": 6339,
+      "after": 6664
+    },
+    {
+      "file": "monterrey-vs-cruz-azul.html",
+      "before": 10407,
+      "after": 10682
+    },
+    {
+      "file": "multipropiedad-liga-mx.html",
+      "before": 6513,
+      "after": 6838
+    },
+    {
+      "file": "pachuca-vs-tijuana.html",
+      "before": 9611,
+      "after": 9886
+    },
+    {
+      "file": "partidos-como-verificar.webp",
+      "before": 0,
+      "after": 77008
+    },
+    {
+      "file": "partidos-liga-de-expansion-mx.html",
+      "before": 3525,
+      "after": 5585
+    },
+    {
+      "file": "partidos-liga-mx-femenil.html",
+      "before": 7712,
+      "after": 8424
+    },
+    {
+      "file": "partidos.html",
+      "before": 11196,
+      "after": 20478
+    },
+    {
+      "file": "penalti-en-futbol.html",
+      "before": 6629,
+      "after": 6954
+    },
+    {
+      "file": "play-in-formato-anterior-vs-2026.webp",
+      "before": 0,
+      "after": 420744
+    },
+    {
+      "file": "play-in-liga-mx.html",
+      "before": 12392,
+      "after": 12957
+    },
+    {
+      "file": "porteria-a-cero.html",
+      "before": 6307,
+      "after": 6632
+    },
+    {
+      "file": "posesion-de-balon.html",
+      "before": 6348,
+      "after": 6673
+    },
+    {
+      "file": "posicion-de-portero.html",
+      "before": 6611,
+      "after": 6936
+    },
+    {
+      "file": "posiciones-de-futbol.html",
+      "before": 7410,
+      "after": 7735
+    },
+    {
+      "file": "presion-alta-futbol.html",
+      "before": 6354,
+      "after": 6679
+    },
+    {
+      "file": "puebla-vs-atlante.html",
+      "before": 9580,
+      "after": 9855
+    },
+    {
+      "file": "puebla-vs-toluca.html",
+      "before": 9397,
+      "after": 9672
+    },
+    {
+      "file": "que-es-la-cantera-en-futbol.html",
+      "before": 7325,
+      "after": 7650
+    },
+    {
+      "file": "que-necesita-un-equipo-para-calificar-liguilla.html",
+      "before": 7175,
+      "after": 7500
+    },
+    {
+      "file": "queretaro-vs-leon.html",
+      "before": 9642,
+      "after": 9917
+    },
+    {
+      "file": "quien-es-el-mejor-equipo-de-la-liga-mx.html",
+      "before": 7214,
+      "after": 7539
+    },
+    {
+      "file": "record-de-puntos-liga-mx.html",
+      "before": 6718,
+      "after": 7043
+    },
+    {
+      "file": "reglamento-liga-mx.html",
+      "before": 6488,
+      "after": 6813
+    },
+    {
+      "file": "reglas-del-futbol.html",
+      "before": 6912,
+      "after": 7237
+    },
+    {
+      "file": "repechaje-liga-mx.html",
+      "before": 3731,
+      "after": 3735
+    },
+    {
+      "file": "resultados-confirmados.webp",
+      "before": 0,
+      "after": 150958
+    },
+    {
+      "file": "resultados-liga-de-expansion-mx.html",
+      "before": 3629,
+      "after": 3920
+    },
+    {
+      "file": "resultados-liga-mx-femenil.html",
+      "before": 7485,
+      "after": 8197
+    },
+    {
+      "file": "resultados.html",
+      "before": 21148,
+      "after": 28473
+    },
+    {
+      "file": "rivalidades-liga-mx.html",
+      "before": 3265,
+      "after": 3269
+    },
+    {
+      "file": "saque-de-banda-futbol.html",
+      "before": 6592,
+      "after": 6917
+    },
+    {
+      "file": "semifinales-liga-mx-femenil.html",
+      "before": 8324,
+      "after": 8649
+    },
+    {
+      "file": "semifinales-liga-mx.html",
+      "before": 6929,
+      "after": 7254
+    },
+    {
+      "file": "simulador.html",
+      "before": 8483,
+      "after": 8808
+    },
+    {
+      "file": "sitemap-prioritario.xml",
+      "before": 1629,
+      "after": 1629
+    },
+    {
+      "file": "sitemap.xml",
+      "before": 23966,
+      "after": 23966
+    },
+    {
+      "file": "styles.css",
+      "before": 21351,
+      "after": 21801
+    },
+    {
+      "file": "superlider-liga-mx.html",
+      "before": 6384,
+      "after": 6709
+    },
+    {
+      "file": "tabla-anual-liga-mx.html",
+      "before": 6811,
+      "after": 7136
+    },
+    {
+      "file": "tabla-como-leer.webp",
+      "before": 0,
+      "after": 50854
+    },
+    {
+      "file": "tabla-de-goleo-liga-mx-femenil.html",
+      "before": 7392,
+      "after": 9968
+    },
+    {
+      "file": "tabla-de-goleo-liga-mx.html",
+      "before": 14267,
+      "after": 16382
+    },
+    {
+      "file": "tabla-femenil-como-leer-posiciones.webp",
+      "before": 0,
+      "after": 353244
+    },
+    {
+      "file": "tabla-goleo-como-leer.webp",
+      "before": 0,
+      "after": 117114
+    },
+    {
+      "file": "tabla-liga-de-expansion-mx.html",
+      "before": 3548,
+      "after": 7000
+    },
+    {
+      "file": "tabla-liga-mx-femenil.html",
+      "before": 18277,
+      "after": 18545
+    },
+    {
+      "file": "tabla-porcentual-liga-mx.html",
+      "before": 6401,
+      "after": 6726
+    },
+    {
+      "file": "tabla.html",
+      "before": 21129,
+      "after": 27617
+    },
+    {
+      "file": "tactica-y-posiciones.html",
+      "before": 7616,
+      "after": 7941
+    },
+    {
+      "file": "tanda-de-penales-liga-mx.html",
+      "before": 6464,
+      "after": 6789
+    },
+    {
+      "file": "tarjetas-amarillas-liga-mx.html",
+      "before": 6595,
+      "after": 6920
+    },
+    {
+      "file": "tarjetas-rojas-liga-mx.html",
+      "before": 6628,
+      "after": 6953
+    },
+    {
+      "file": "tiempo-de-compensacion-futbol.html",
+      "before": 6599,
+      "after": 6924
+    },
+    {
+      "file": "tiempo-extra-liga-mx.html",
+      "before": 6424,
+      "after": 6749
+    },
+    {
+      "file": "tigres-vs-rayados.html",
+      "before": 6810,
+      "after": 7135
+    },
+    {
+      "file": "tiro-de-esquina-futbol.html",
+      "before": 6642,
+      "after": 6967
+    },
+    {
+      "file": "tiro-libre-futbol.html",
+      "before": 6515,
+      "after": 6840
+    },
+    {
+      "file": "toluca-vs-santos.html",
+      "before": 9728,
+      "after": 10003
+    },
+    {
+      "file": "transicion-defensiva.html",
+      "before": 6521,
+      "after": 6846
+    },
+    {
+      "file": "trofeo-liga-mx.html",
+      "before": 6643,
+      "after": 6968
+    },
+    {
+      "file": "ultimos-20-campeones-liga-mx.html",
+      "before": 9129,
+      "after": 9659
+    },
+    {
+      "file": "ventaja-de-posicion-en-la-liguilla.html",
+      "before": 6692,
+      "after": 7017
+    },
+    {
+      "file": "vercel.json",
+      "before": 1483,
+      "after": 3020
+    },
+    {
+      "file": "visitar-estadio-liga-mx.html",
+      "before": 3445,
+      "after": 3449
+    },
+    {
+      "file": "xg-futbol.html",
+      "before": 6264,
+      "after": 6589
+    }
+  ]
+}

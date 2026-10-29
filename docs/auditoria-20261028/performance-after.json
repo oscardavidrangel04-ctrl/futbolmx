@@ -1,0 +1,4084 @@
+{
+  "phase": "after",
+  "conditions": "Local HTTP, Edge headless, 390x844, cold browser contexts, three runs, same machine, real external requests when ads=true; no network throttling. Not field CWV or Lighthouse. Old popunder is production-host gated and does not load locally.",
+  "results": [
+    {
+      "file": "index.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 252,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 157.8999999910593
+      },
+      "final": {
+        "lcp": 252,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 118.19999998807907
+      },
+      "final": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 148,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 115.79999999701977
+      },
+      "final": {
+        "lcp": 148,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 108.8999999910593
+      },
+      "final": {
+        "lcp": 140,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 11,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 40.099999994039536
+      },
+      "final": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 11,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 106.90000000596046
+      },
+      "final": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 99.29999999701977
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/partidos-como-verificar.webp",
+            "bytes": 77308
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 6,
+        "events": [],
+        "resources": [
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 42.5
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 6,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/partidos-como-verificar.webp",
+            "bytes": 77308
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 100.70000000298023
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/partidos-como-verificar.webp",
+            "bytes": 77308
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 1,
+      "ads": false,
+      "initial": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 33.099999994039536
+      },
+      "final": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/estadios-guia-para-asistir.webp",
+            "bytes": 436962
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 2,
+      "ads": false,
+      "initial": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 33.19999998807907
+      },
+      "final": {
+        "lcp": 124,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/estadios-guia-para-asistir.webp",
+            "bytes": 436962
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 3,
+      "ads": false,
+      "initial": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 36
+      },
+      "final": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/estadios-guia-para-asistir.webp",
+            "bytes": 436962
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+          "error": "net::ERR_FAILED"
+        },
+        {
+          "url": "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57551
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248625&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248625741&bpp=2&bdt=199&idt=105&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7571606030265&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95401823%2C95400481%2C95404664%2C95405492%2C95405780%2C95405932%2C95406274%2C122881730&oid=2&pvsid=3198988038931185&tmod=1742307253&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=118",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3198988038931185",
+            "bytes": 13839
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 113.59999999403954
+      },
+      "final": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57551
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248625&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248625741&bpp=2&bdt=199&idt=105&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7571606030265&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95401823%2C95400481%2C95404664%2C95405492%2C95405780%2C95405932%2C95406274%2C122881730&oid=2&pvsid=3198988038931185&tmod=1742307253&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=118",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3198988038931185",
+            "bytes": 13839
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=3198988038931185&bg=!OjmlOVvNAAYraIq0C2g7AEcBe5WfOK1s96090MQJmk0EYppMPWTJZygYfKQxGQyBt2EECTt46dEXD2dS2qfmz6CivfxMfJCleAAkUuMPzyN2ixT7CcI9TgIAAABZUgAAAAJoAQd-ADaxDWE9NhCElN9avOBfWdKk0xdiREeUnCgkEjP1-lrOiPDxxCXIT2UHGGkx687ytmUY72yp6l6ZAo1E1m0BZraLrWHUYrrxPaTEFyBXGGGl-TXVs69bsV_0O54Yj-xZ9cufRf8Iak24QJ2Z2WJlhPp71cqbhYk8CoXHApd7GEYoj3v5-JXahVj9q5kFvJLlOdVxsDnPXyfWijImxi0cUsblD1zj4IP5RsgMXcbD0ZyIJrLP1V6v986Yad9jtJMSaQH3-MtJ2cbPAWU-GsJaOxrGceSzAgqNI1PD-RIviNgP7-p-iD3LbNgJUTUGSWvDiZ6-85zvhDrYMMHBhNn-O6jDzjfBLgkqmPgQfTZcZaH6P2RZdLymotxf0gLGpOacyIL7Wz_IOtJfZcXGAZBKYCbMLrD2kBnOnuwI2L5dB9KuwBef-x7fRoivHlETLvefLo3huksvEqsjQIZAqXG0oT5yyvu69eTy_Rk4EuzuJJaihbEENQLT7RobEckqDfbrg09SB7j5dWTMxNAJzGuBvVk27MDiR5bw3NC4BMXXhNZvAaLdfnFVoXv4OWENEeS5S8qf4Ue0zkTUuD0EZpPl9slKJIW9KuDP0AzbrohBa-ROH18zFblmCZKVG8mpXJS6zCWHj5-LHLHKINeMOf0HW1DAh2N77U7Ob91zfl0hifh7BldgMbflJJAdbAs6Iy6wldpXkhUNgEpE_QdMXrj28D9ecDnBsbZBD-FLsYRz7d7_xxKMldNItIQaU3n_XtBMaB73nohrPlSaVH__W9wN7vdXXQ5QjMaW0DePnHybVstg9kZjwyXL_bwh0acAcgFQhWuRLG6aOonIqZoorCjjw7sogg71ubuqILDv7BJXZp2VWEO_OuUxb13i7VjKY9yxreapPt-zWjZUrHXoU1RlYnjV0pdV-b03YgXlDFjfGxFspQFItezJDg",
+            "bytes": 300
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248625&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248625741&bpp=2&bdt=199&idt=105&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7571606030265&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95401823%2C95400481%2C95404664%2C95405492%2C95405780%2C95405932%2C95406274%2C122881730&oid=2&pvsid=3198988038931185&tmod=1742307253&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=118",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3198988038931185",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=3198988038931185&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?qUEn7A",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=3198988038931185&bg=!OjmlOVvNAAYraIq0C2g7AEcBe5WfOK1s96090MQJmk0EYppMPWTJZygYfKQxGQyBt2EECTt46dEXD2dS2qfmz6CivfxMfJCleAAkUuMPzyN2ixT7CcI9TgIAAABZUgAAAAJoAQd-ADaxDWE9NhCElN9avOBfWdKk0xdiREeUnCgkEjP1-lrOiPDxxCXIT2UHGGkx687ytmUY72yp6l6ZAo1E1m0BZraLrWHUYrrxPaTEFyBXGGGl-TXVs69bsV_0O54Yj-xZ9cufRf8Iak24QJ2Z2WJlhPp71cqbhYk8CoXHApd7GEYoj3v5-JXahVj9q5kFvJLlOdVxsDnPXyfWijImxi0cUsblD1zj4IP5RsgMXcbD0ZyIJrLP1V6v986Yad9jtJMSaQH3-MtJ2cbPAWU-GsJaOxrGceSzAgqNI1PD-RIviNgP7-p-iD3LbNgJUTUGSWvDiZ6-85zvhDrYMMHBhNn-O6jDzjfBLgkqmPgQfTZcZaH6P2RZdLymotxf0gLGpOacyIL7Wz_IOtJfZcXGAZBKYCbMLrD2kBnOnuwI2L5dB9KuwBef-x7fRoivHlETLvefLo3huksvEqsjQIZAqXG0oT5yyvu69eTy_Rk4EuzuJJaihbEENQLT7RobEckqDfbrg09SB7j5dWTMxNAJzGuBvVk27MDiR5bw3NC4BMXXhNZvAaLdfnFVoXv4OWENEeS5S8qf4Ue0zkTUuD0EZpPl9slKJIW9KuDP0AzbrohBa-ROH18zFblmCZKVG8mpXJS6zCWHj5-LHLHKINeMOf0HW1DAh2N77U7Ob91zfl0hifh7BldgMbflJJAdbAs6Iy6wldpXkhUNgEpE_QdMXrj28D9ecDnBsbZBD-FLsYRz7d7_xxKMldNItIQaU3n_XtBMaB73nohrPlSaVH__W9wN7vdXXQ5QjMaW0DePnHybVstg9kZjwyXL_bwh0acAcgFQhWuRLG6aOonIqZoorCjjw7sogg71ubuqILDv7BJXZp2VWEO_OuUxb13i7VjKY9yxreapPt-zWjZUrHXoU1RlYnjV0pdV-b03YgXlDFjfGxFspQFItezJDg",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": []
+    },
+    {
+      "file": "index.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 132,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57545
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248630&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248630606&bpp=2&bdt=200&idt=115&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=587630792886&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404667%2C95405492%2C95405780%2C95406273%2C42533293%2C95390277%2C95405499&oid=2&pvsid=6452634567795281&tmod=1866688842&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=127",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=6452634567795281",
+            "bytes": 13938
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 45.20000000298023
+      },
+      "final": {
+        "lcp": 132,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57545
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248630&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248630606&bpp=2&bdt=200&idt=115&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=587630792886&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404667%2C95405492%2C95405780%2C95406273%2C42533293%2C95390277%2C95405499&oid=2&pvsid=6452634567795281&tmod=1866688842&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=127",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=6452634567795281",
+            "bytes": 13938
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=6452634567795281&bg=!3t2l3b_NAAYraIq0C2g7AEcBe5WfOAJzlWHZi1PFEGoH-k75MGmt8qnsSY4lOkfSICoAfOo1jPRxRROAmZkwKfyhEcfUDLN62jVDyxVHXnX8dK8PFuwhaQIAAABBUgAAAAJoAQd-ADYrZq1jV4yPyORs7AtLr_Q-U9oQEn9x7Qvg9pvkTDiP9_iSMAhx9nG-b_yQAJqjkk1MN0jOdF2ZAomKeRWLn4FOhnYzNKSioXVjhiULKCw5lwTwhNREpn9KX7Z2gYwSHRi6TEY1iT0Kn2Qh173RLc_NRXDvWWJKgXl3QUjWzo3gyW-OplFOnJNEu-Z7oCjoK3q_LmjJUgPAzHiDv-gBP3CBfwjXg0KDekheEYbKkUOAZzjB8dWNQxKXYhaFwfnFqwJvgxadFCjIyotMIm9Cl3NJC78Wxg70j82ajVLkx3Mdf-9-EXj29aY-QH0WdH6G87EoHn84uOYmQ91b9hyvb3SqGI-StHDFznLM6579Zx9ll1AXJWRXfCpN8b5gurqd6sd8AVjNEQgas8kxXUzz9_iOtl8EzOiMLuECgcEgAUR9gk6LtwZzkSYZyK1EdBBAWKp4SdGwkD-HVT1z4-7_AmbfhcgEWjp-SJgAN6L7thwiTtvqe9R1j85XYwoPrnhUwygmb4Xb7jDNgtLRa-KZ7JNK_NwsSFwjAwB2a1oU2JOJyJVAqD3DKd8LDellQ-uPUHIShup9wAZVnGcwPT1l12zTFFovAptfpRyppHnXuxt534inAe0mqZ6QuXbB7u3r5syvhfgjNq7Xkc1tmBnX4OCc57nuY_-zlCdfO-anmsTdBK7ulNMm6n_2qiCakH4QVuuIm8bz7emBqaJdh7XrUyEgURhnvtfJ6Ra-D6fTl6xe7n9W5DtyuFm1O8UMcPa5Ha9tH4QzY-Dk9dB_2kYEQkV3aGiev6Fw1M2v5pVlDE0HlgHVGCDkcyrL6TRG5GFOqs-eV-8AkX3YiwtikjzRZAC4X0vjrZbV7JGQ1v23sgP4AEUA0bTedOpgtrRf2oZEtxRrC1QjIATY4458HXFd-bHAMoXte2NSJPmDXoC1RC67oxFM",
+            "bytes": 300
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248630&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248630606&bpp=2&bdt=200&idt=115&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=587630792886&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404667%2C95405492%2C95405780%2C95406273%2C42533293%2C95390277%2C95405499&oid=2&pvsid=6452634567795281&tmod=1866688842&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=127",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=6452634567795281",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=6452634567795281&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?vP3_Vg",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=6452634567795281&bg=!3t2l3b_NAAYraIq0C2g7AEcBe5WfOAJzlWHZi1PFEGoH-k75MGmt8qnsSY4lOkfSICoAfOo1jPRxRROAmZkwKfyhEcfUDLN62jVDyxVHXnX8dK8PFuwhaQIAAABBUgAAAAJoAQd-ADYrZq1jV4yPyORs7AtLr_Q-U9oQEn9x7Qvg9pvkTDiP9_iSMAhx9nG-b_yQAJqjkk1MN0jOdF2ZAomKeRWLn4FOhnYzNKSioXVjhiULKCw5lwTwhNREpn9KX7Z2gYwSHRi6TEY1iT0Kn2Qh173RLc_NRXDvWWJKgXl3QUjWzo3gyW-OplFOnJNEu-Z7oCjoK3q_LmjJUgPAzHiDv-gBP3CBfwjXg0KDekheEYbKkUOAZzjB8dWNQxKXYhaFwfnFqwJvgxadFCjIyotMIm9Cl3NJC78Wxg70j82ajVLkx3Mdf-9-EXj29aY-QH0WdH6G87EoHn84uOYmQ91b9hyvb3SqGI-StHDFznLM6579Zx9ll1AXJWRXfCpN8b5gurqd6sd8AVjNEQgas8kxXUzz9_iOtl8EzOiMLuECgcEgAUR9gk6LtwZzkSYZyK1EdBBAWKp4SdGwkD-HVT1z4-7_AmbfhcgEWjp-SJgAN6L7thwiTtvqe9R1j85XYwoPrnhUwygmb4Xb7jDNgtLRa-KZ7JNK_NwsSFwjAwB2a1oU2JOJyJVAqD3DKd8LDellQ-uPUHIShup9wAZVnGcwPT1l12zTFFovAptfpRyppHnXuxt534inAe0mqZ6QuXbB7u3r5syvhfgjNq7Xkc1tmBnX4OCc57nuY_-zlCdfO-anmsTdBK7ulNMm6n_2qiCakH4QVuuIm8bz7emBqaJdh7XrUyEgURhnvtfJ6Ra-D6fTl6xe7n9W5DtyuFm1O8UMcPa5Ha9tH4QzY-Dk9dB_2kYEQkV3aGiev6Fw1M2v5pVlDE0HlgHVGCDkcyrL6TRG5GFOqs-eV-8AkX3YiwtikjzRZAC4X0vjrZbV7JGQ1v23sgP4AEUA0bTedOpgtrRf2oZEtxRrC1QjIATY4458HXFd-bHAMoXte2NSJPmDXoC1RC67oxFM"
+      ],
+      "failures": []
+    },
+    {
+      "file": "index.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 152,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248635&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248635371&bpp=2&bdt=180&idt=102&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5754553535659&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400480%2C95404664%2C95405491%2C95405781%2C95406274%2C122881730%2C95405499%2C95340252%2C95340254&oid=2&pvsid=5381744250638124&tmod=205909594&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=114",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=5381744250638124",
+            "bytes": 13948
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+            "bytes": 0
+          }
+        ],
+        "dom": 117
+      },
+      "final": {
+        "lcp": 152,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/futbolmx-social-card.webp",
+            "bytes": 106146
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/home.js",
+            "bytes": 4563
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248635&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248635371&bpp=2&bdt=180&idt=102&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5754553535659&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400480%2C95404664%2C95405491%2C95405781%2C95406274%2C122881730%2C95405499%2C95340252%2C95340254&oid=2&pvsid=5381744250638124&tmod=205909594&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=114",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=5381744250638124",
+            "bytes": 13948
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=5381744250638124&bg=!1tWl1bfNAAYraIq0C2g7AEcBe5WfOC-lBw-RnLgbOmd_iTHIzcnkGPPMjacvSINOr87gNfGBv50_eLvjOpLxxRaTMzD9GCDVh33uB_-ttSMtmGVOTab_mQIAAAAuUgAAAAJoAQd-ADb8dF1-tzuvkaMlwYUTuzAW7mL0rY-espJne0D-f1wGXoAC1cPP6yK6sH98zESJt0XIvkt3cEWZAoTLqu9BS9LC-swJBbMcSCnoVnWLluXCLzBdKTZdC8RT6-n4_aOSRjLUvsKXnmV9tJjYgxFDNWZkgOCEL0khMiueLMaTDmKTA4WvMZAONGIhwxpRFlaKTlRBI0t3ftJ26Fu9B2F251PYKC1WP6RRyYkrnaueIRHK8UC1jFP3q8-HTc33QRtjpeOyd3GPq-xdkkLKvPFd6Vq6Vl0-xM-FkPaU0deS0EdCsa1S1xBRQqEoayr_Ini6ErJTBPfhSIWUErSdhJH1MLDZEbyutZnztC6SBTvaR56deVOPnWKKVZu26erQJzY0mt12tkWd2TnNofIc_eykMM6wqcsDWQLmXyULze3LV1tK5OGYBImPHorKhVl9PPRZOe0bjyCECXuuERQ9fzmL8LxqFpw2MZHnSnuITMT_oLGjUjzDXcY4p6o0p4XXr-FOgS5hKxh_4WRRrB9cQCaEcTWXUEXibjcFT3y8jjtRVq04p7fN2f22SzZOcfu7emMdP9w2Q9a5r79jv9wOBFPgjp5M8zP_A66XNXu_82imiua9Ti9FhAbpN7rIYzKpOAm3ZG3hQZbtlDAXqnlze118YxuBkjsJ35KsEBj8QeCfSNPB6gEpnvoZ3e8sj5oOHkycXbtvUE1Tu9B7WBPcGY9vmOQOt3HqwLemy0ZGSdO33OfuilVT6FsYuWCk9yTHynPe9aKbqiCXPAQXZqhZ0INwd88McjdFDUvGJAOEqvC104XmIP0-hUbVpeg0OGz2d_B5BP871lh4r0nfczRtfSuJ6yyEiDLx7ZHlvC7pjvhR2ldzEb05w2nxqMSylaW2WQaRTNMSYuRg5qc_PgDJuenfEk0oSqbTghOU1nmgStANTQ",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248635&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Findex.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248635371&bpp=2&bdt=180&idt=102&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5754553535659&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400480%2C95404664%2C95405491%2C95405781%2C95406274%2C122881730%2C95405499%2C95340252%2C95340254&oid=2&pvsid=5381744250638124&tmod=205909594&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=114",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=5381744250638124",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=5381744250638124&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?64zTRQ",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=5381744250638124&bg=!1tWl1bfNAAYraIq0C2g7AEcBe5WfOC-lBw-RnLgbOmd_iTHIzcnkGPPMjacvSINOr87gNfGBv50_eLvjOpLxxRaTMzD9GCDVh33uB_-ttSMtmGVOTab_mQIAAAAuUgAAAAJoAQd-ADb8dF1-tzuvkaMlwYUTuzAW7mL0rY-espJne0D-f1wGXoAC1cPP6yK6sH98zESJt0XIvkt3cEWZAoTLqu9BS9LC-swJBbMcSCnoVnWLluXCLzBdKTZdC8RT6-n4_aOSRjLUvsKXnmV9tJjYgxFDNWZkgOCEL0khMiueLMaTDmKTA4WvMZAONGIhwxpRFlaKTlRBI0t3ftJ26Fu9B2F251PYKC1WP6RRyYkrnaueIRHK8UC1jFP3q8-HTc33QRtjpeOyd3GPq-xdkkLKvPFd6Vq6Vl0-xM-FkPaU0deS0EdCsa1S1xBRQqEoayr_Ini6ErJTBPfhSIWUErSdhJH1MLDZEbyutZnztC6SBTvaR56deVOPnWKKVZu26erQJzY0mt12tkWd2TnNofIc_eykMM6wqcsDWQLmXyULze3LV1tK5OGYBImPHorKhVl9PPRZOe0bjyCECXuuERQ9fzmL8LxqFpw2MZHnSnuITMT_oLGjUjzDXcY4p6o0p4XXr-FOgS5hKxh_4WRRrB9cQCaEcTWXUEXibjcFT3y8jjtRVq04p7fN2f22SzZOcfu7emMdP9w2Q9a5r79jv9wOBFPgjp5M8zP_A66XNXu_82imiua9Ti9FhAbpN7rIYzKpOAm3ZG3hQZbtlDAXqnlze118YxuBkjsJ35KsEBj8QeCfSNPB6gEpnvoZ3e8sj5oOHkycXbtvUE1Tu9B7WBPcGY9vmOQOt3HqwLemy0ZGSdO33OfuilVT6FsYuWCk9yTHynPe9aKbqiCXPAQXZqhZ0INwd88McjdFDUvGJAOEqvC104XmIP0-hUbVpeg0OGz2d_B5BP871lh4r0nfczRtfSuJ6yyEiDLx7ZHlvC7pjvhR2ldzEb05w2nxqMSylaW2WQaRTNMSYuRg5qc_PgDJuenfEk0oSqbTghOU1nmgStANTQ",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": [
+        {
+          "url": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "file": "tabla.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 116,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57546
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248640&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248640256&bpp=3&bdt=201&idt=475&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5294783072676&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400480%2C95404664%2C95405492%2C95405781%2C95406273%2C122881730&oid=2&pvsid=4145109160348289&tmod=220888658&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=486",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4145109160348289",
+            "bytes": 13860
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          }
+        ],
+        "dom": 106.59999999403954
+      },
+      "final": {
+        "lcp": 116,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57546
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248640&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248640256&bpp=3&bdt=201&idt=475&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5294783072676&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400480%2C95404664%2C95405492%2C95405781%2C95406273%2C122881730&oid=2&pvsid=4145109160348289&tmod=220888658&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=486",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4145109160348289",
+            "bytes": 13860
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=4145109160348289&bg=!PT6lPlzNAAYraIq0C2g7AEcBe5WfOCmK6JvzzCG6wNWLVKLoC2iorGIMBqKxOtETEaDfgK6J0qmivDiJizv-_BQ2jEFoXG_FHFo5C7OnFRW0sttAg4tR6gIAAABIUgAAAAFoAQd-ADYT0UPvKk7XzBHmHSOoShRA2nihCMp8egYO8wfj09a6HIlZ78BMU_92ffqxOkxB0UidGPNDpcaZAn3FoKNoKHITpjxQDzcO3jNDqTjlp6lvgmfmFwo3z6JMS67li-BOyDnDtai1SENb0aa1XGxt6fNSq2rVwzQn4NG1Bzp2LAxB5OduRkVw94h6YnPhjxclr0Jfgu1NDC9T-yoopTK9lhNQ6AFDamq69VeeYMdXt2bfdkFOKBeMOQeeKme2bpINIltjC7wMo3TvJv8Dtz2LzBdg11rYW-BoPABPDwtWYFDvEDXLQN-vDIyZzrWBzLdPSh8Qt2nVvuHfuEx1SoWL4QTwRP79Qh49qXqrhjhtALJ5y7yxw0T_j66_J_8YOCNPmdHy6b-Vs9Tp9WXljFq8apfbDHGEWLjObuoaeOcAmxRKEdBc0aimMIx8Nyjd1QQgUrNKcqs2K9qfSi1EAHeKnzTEbuL0RsDSUWKqu3vNyb1cCx7l38H-IaONtFnvvQuEqeBq1jPmdWSE7z22rzqwI1r3ztW83Cqo0fvB6rDC5kDjszlsjjZxrQyZ0GnfuI1nSI1Rkit1k63PnqHMlTj9rO2B5JQ38OkaIuIY9BmRBm_FWiFoa8PNajj2CK2CI9uwkGb9rznEgLDpnUUKGxPOM8uyta-_mqfQP0s3XETJchIKCGJbB28RoXCnyFFXozO39KyHeOwNT98G8MFdQIZSx6Hi-WxA1DuOWbdBl5rh-OTT9oeGaYheBoFksXR62rhfD7bWFGWgWtOU5rsKEtpU3Oo1MPy2VpV_jJ47F6QV3xmjVzpC4xUZM7Qr28IGy_5ypEkApLfYGFVo81hOtRgmEPHZ66J3xSw2y9YKT7qS9SiMGOLK7nOkR2TLRooltN9tcf_FbaZPK__5H1gas2puVXky7g_ZtSje",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248640&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248640256&bpp=3&bdt=201&idt=475&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5294783072676&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400480%2C95404664%2C95405492%2C95405781%2C95406273%2C122881730&oid=2&pvsid=4145109160348289&tmod=220888658&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=486",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4145109160348289",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=4145109160348289&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?i3emVA",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=4145109160348289&bg=!PT6lPlzNAAYraIq0C2g7AEcBe5WfOCmK6JvzzCG6wNWLVKLoC2iorGIMBqKxOtETEaDfgK6J0qmivDiJizv-_BQ2jEFoXG_FHFo5C7OnFRW0sttAg4tR6gIAAABIUgAAAAFoAQd-ADYT0UPvKk7XzBHmHSOoShRA2nihCMp8egYO8wfj09a6HIlZ78BMU_92ffqxOkxB0UidGPNDpcaZAn3FoKNoKHITpjxQDzcO3jNDqTjlp6lvgmfmFwo3z6JMS67li-BOyDnDtai1SENb0aa1XGxt6fNSq2rVwzQn4NG1Bzp2LAxB5OduRkVw94h6YnPhjxclr0Jfgu1NDC9T-yoopTK9lhNQ6AFDamq69VeeYMdXt2bfdkFOKBeMOQeeKme2bpINIltjC7wMo3TvJv8Dtz2LzBdg11rYW-BoPABPDwtWYFDvEDXLQN-vDIyZzrWBzLdPSh8Qt2nVvuHfuEx1SoWL4QTwRP79Qh49qXqrhjhtALJ5y7yxw0T_j66_J_8YOCNPmdHy6b-Vs9Tp9WXljFq8apfbDHGEWLjObuoaeOcAmxRKEdBc0aimMIx8Nyjd1QQgUrNKcqs2K9qfSi1EAHeKnzTEbuL0RsDSUWKqu3vNyb1cCx7l38H-IaONtFnvvQuEqeBq1jPmdWSE7z22rzqwI1r3ztW83Cqo0fvB6rDC5kDjszlsjjZxrQyZ0GnfuI1nSI1Rkit1k63PnqHMlTj9rO2B5JQ38OkaIuIY9BmRBm_FWiFoa8PNajj2CK2CI9uwkGb9rznEgLDpnUUKGxPOM8uyta-_mqfQP0s3XETJchIKCGJbB28RoXCnyFFXozO39KyHeOwNT98G8MFdQIZSx6Hi-WxA1DuOWbdBl5rh-OTT9oeGaYheBoFksXR62rhfD7bWFGWgWtOU5rsKEtpU3Oo1MPy2VpV_jJ47F6QV3xmjVzpC4xUZM7Qr28IGy_5ypEkApLfYGFVo81hOtRgmEPHZ66J3xSw2y9YKT7qS9SiMGOLK7nOkR2TLRooltN9tcf_FbaZPK__5H1gas2puVXky7g_ZtSje",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": []
+    },
+    {
+      "file": "tabla.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 13,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248645&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248645106&bpp=2&bdt=176&idt=97&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7502821788987&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404667%2C95405492%2C95405781%2C95406273%2C122881730%2C95390277%2C95405501&oid=2&pvsid=5467843389382124&tmod=2026261115&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=109",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=5467843389382124",
+            "bytes": 13894
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 43.599999994039536
+      },
+      "final": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 13,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248645&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248645106&bpp=2&bdt=176&idt=97&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7502821788987&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404667%2C95405492%2C95405781%2C95406273%2C122881730%2C95390277%2C95405501&oid=2&pvsid=5467843389382124&tmod=2026261115&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=109",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=5467843389382124",
+            "bytes": 13894
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=5467843389382124&bg=!8POl85HNAAYraIq0C2g7AEcBe5WfONXstbY5xhntCR1TOSgHinZMQmu2bJQxOCDKSejr3SLCSKSMlf3z1h2ohoEkHgilBwxwMJ82VqnMkKgRQLXXydpiHQIAAABOUgAAAAJoAQd-ADaiAP0G9-p1nCDqHrFyLNwccyLgfuBXBzXtLz6_WZ0RL_e9qP_Lhu8dFcUy0jjb5nVEp94IldqZAoYiIJtEpJp_qvzD_enIb9UvJyUp1FPJ9W-D1FMVoC34EC8O5zz90BeLoh0jC-Z69T2F5klbz8HKe5kA9dDAzBf-PPQq6ZNvehw0VHjcX-O15C-bggupeYwKDdBRWRBP0BbXJ3j-5vFJHEfSA4Nb7hzMHFtyWUch-eDzAnRw1FK-X-IZVcxAJea6mh5pBaCPy_HAUZ_O-xQAzAPDX-jhyvL1yPlNt9Q4FXoJcJcXMHOa7IRkuos9T-6N0J-_g5Kidi697vHlUdPEc_Y3cZ8UGTOfyTrbQ7_iuAYANiJh1JC5MMQBbWmpzZN6Uv7by5aKXBa--g0igxhAzvQz4qktsJ1XSRkhwtSEgCBziC_-0XI4mgDwmzzwuh2hQEQ4CcEWs9phCVqsVBxxq_10_llegYj8aZKT8NBT7hFxdhQPy8HswlqdDy_UjCAM8p0ED591KWeeFqejkYLhZHZHDsamS18yILsXX4YaqARHl5Z3XakcYAruREMq1Z7l53aHooAlIX-SPuoeCZtpO_qOIeeG-LVlgWSkSqQifYgzHl9bf7Ox2M_vgjJWNPnR8B5F7NTUOeNj5b4jbcPUzq2gsqJ0f__3NABdei8doM69WjOAv3Te6uIUIPzD3ECkKy5bhbIUjq6TMVQYnPxcN4yyV7bRtGMiXjkSEOrxJdeVjhxLmdlfmgG7SRGGfY1b6lA9-bzXkBUQaSuYRAX0Dab0eaHgy65RAqq2hRM3aNh27gPOGCO4UKbznx740mQOQdYL-MY-58vLkqIr60w--47Okr3JIi3eXJMDj05eC6S3T9fwo_pnRz2kcb8xgCtU1mwajLtvGwl8tngPG4IAoyIkpOYJ-HObf99vZtUK",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248645&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248645106&bpp=2&bdt=176&idt=97&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7502821788987&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404667%2C95405492%2C95405781%2C95406273%2C122881730%2C95390277%2C95405501&oid=2&pvsid=5467843389382124&tmod=2026261115&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=109",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=5467843389382124",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=5467843389382124&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?xYjo9g",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=5467843389382124&bg=!8POl85HNAAYraIq0C2g7AEcBe5WfONXstbY5xhntCR1TOSgHinZMQmu2bJQxOCDKSejr3SLCSKSMlf3z1h2ohoEkHgilBwxwMJ82VqnMkKgRQLXXydpiHQIAAABOUgAAAAJoAQd-ADaiAP0G9-p1nCDqHrFyLNwccyLgfuBXBzXtLz6_WZ0RL_e9qP_Lhu8dFcUy0jjb5nVEp94IldqZAoYiIJtEpJp_qvzD_enIb9UvJyUp1FPJ9W-D1FMVoC34EC8O5zz90BeLoh0jC-Z69T2F5klbz8HKe5kA9dDAzBf-PPQq6ZNvehw0VHjcX-O15C-bggupeYwKDdBRWRBP0BbXJ3j-5vFJHEfSA4Nb7hzMHFtyWUch-eDzAnRw1FK-X-IZVcxAJea6mh5pBaCPy_HAUZ_O-xQAzAPDX-jhyvL1yPlNt9Q4FXoJcJcXMHOa7IRkuos9T-6N0J-_g5Kidi697vHlUdPEc_Y3cZ8UGTOfyTrbQ7_iuAYANiJh1JC5MMQBbWmpzZN6Uv7by5aKXBa--g0igxhAzvQz4qktsJ1XSRkhwtSEgCBziC_-0XI4mgDwmzzwuh2hQEQ4CcEWs9phCVqsVBxxq_10_llegYj8aZKT8NBT7hFxdhQPy8HswlqdDy_UjCAM8p0ED591KWeeFqejkYLhZHZHDsamS18yILsXX4YaqARHl5Z3XakcYAruREMq1Z7l53aHooAlIX-SPuoeCZtpO_qOIeeG-LVlgWSkSqQifYgzHl9bf7Ox2M_vgjJWNPnR8B5F7NTUOeNj5b4jbcPUzq2gsqJ0f__3NABdei8doM69WjOAv3Te6uIUIPzD3ECkKy5bhbIUjq6TMVQYnPxcN4yyV7bRtGMiXjkSEOrxJdeVjhxLmdlfmgG7SRGGfY1b6lA9-bzXkBUQaSuYRAX0Dab0eaHgy65RAqq2hRM3aNh27gPOGCO4UKbznx740mQOQdYL-MY-58vLkqIr60w--47Okr3JIi3eXJMDj05eC6S3T9fwo_pnRz2kcb8xgCtU1mwajLtvGwl8tngPG4IAoyIkpOYJ-HObf99vZtUK",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": []
+    },
+    {
+      "file": "tabla.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248650&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=1&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248649931&bpp=3&bdt=206&idt=100&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3908806307971&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404669%2C95405491%2C95405780%2C95406274%2C44801779%2C95405499&oid=2&pvsid=6722504640752689&tmod=1901186173&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=112",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=6722504640752689",
+            "bytes": 13794
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 110.90000000596046
+      },
+      "final": {
+        "lcp": 144,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/standings.js",
+            "bytes": 1326
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248650&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=1&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248649931&bpp=3&bdt=206&idt=100&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3908806307971&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404669%2C95405491%2C95405780%2C95406274%2C44801779%2C95405499&oid=2&pvsid=6722504640752689&tmod=1901186173&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=112",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=6722504640752689",
+            "bytes": 13794
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=6722504640752689&bg=!KimlKUvNAAYraIq0C2g7AEcBe5WfOPzfT5xZHP5W31j-Ts5mplliE3qcqoUXKwI0c_anlTevW_fw5RXazCVX6XWERN4v6F5A96A-VUWR4x0F_AsTfEYcLwIAAABQUgAAAANoAQd-ADb3A-eEvgb6iUATevyqpXrxCNpmtP2pCgIzJmwRN1wbi1o3KDBzJU6l4Chx6XLqj9VgakMqeiGZAoaBf2dg6PxVXV2aQOVD52mNpPis_rIAc6v2tK81jLqKtkaxlr6bUDkyC0B1y-3IzDpwe1CejJglNRGK3YyOio_jnw4vviLsdJHsJMu2W68YZ5PDv5DfeynVZvqsZCPVwHQY3U7ysLQ7OK6XRFO9g40IEZ2En5ga6v75mONHgFNBVPgmFBNvQgcsJfTsYVpihqgZVfAP1ZaDZrMKUpVzWoGwnmlgM_7VPI6CCGJcFEqcP4xZyL3UWx8U1tpe9-VkE_jwazcYjXLD355yV1K0_IRixfmweCMEGTU7sypLEJ7P9DPNcKOUQ-TV2Tx-I_fvDWNi0hcjXtITqsKeIvKg8zYvYfsiASnRN3XPR69szoVaztaQJEEiV2YN0BOzVHbA1_WO8oXopNRUOV3O-8FSj62hR7F9dxBnhpYGUiVpgpTw83pm3S1P91TIAs7K1kRyoVvlKkCxKpQJl7WBHjZF6fG_VDyVp2_q67sfd8oUrQhGb2mHM5a4UCaTGWjWCOFNp9DzHy2uWEnfau-6ofTZu0LhvU9U6WN2bs9swekRHGg66ADt8woa_-DVdJ54EprlSGNCXBTxZAm4Azs5vtVDUpKlXhI8cCoOQ4m2_VFkILPZ1KwRMI0V6jkAwhQlIu_wUcABL2tfyNnbRQVnR78pWZXoLGlkv2W8cXmntYM14DUI8zgGf1u0r6xVCKDijezLPkbEOnjrP1_yx-sXlZupDzl_K7T9qy5vWlTiSihO6CBQIx_BuQ8smmF0tyx3LH7RUFFyGWrgtmwi-bCGBtE5lcN7yvZJKxk-hiFTz-RF150jnkWwG_0Ivl9DPW_SzYfVZsvG1g8paTtxC0pz8NddvViwkcx9t99-",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248650&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Ftabla.html&pra=5&aiof=14&asro=1&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248649931&bpp=3&bdt=206&idt=100&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3908806307971&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404669%2C95405491%2C95405780%2C95406274%2C44801779%2C95405499&oid=2&pvsid=6722504640752689&tmod=1901186173&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=112",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=6722504640752689",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=6722504640752689&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?O8Rwqw",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=6722504640752689&bg=!KimlKUvNAAYraIq0C2g7AEcBe5WfOPzfT5xZHP5W31j-Ts5mplliE3qcqoUXKwI0c_anlTevW_fw5RXazCVX6XWERN4v6F5A96A-VUWR4x0F_AsTfEYcLwIAAABQUgAAAANoAQd-ADb3A-eEvgb6iUATevyqpXrxCNpmtP2pCgIzJmwRN1wbi1o3KDBzJU6l4Chx6XLqj9VgakMqeiGZAoaBf2dg6PxVXV2aQOVD52mNpPis_rIAc6v2tK81jLqKtkaxlr6bUDkyC0B1y-3IzDpwe1CejJglNRGK3YyOio_jnw4vviLsdJHsJMu2W68YZ5PDv5DfeynVZvqsZCPVwHQY3U7ysLQ7OK6XRFO9g40IEZ2En5ga6v75mONHgFNBVPgmFBNvQgcsJfTsYVpihqgZVfAP1ZaDZrMKUpVzWoGwnmlgM_7VPI6CCGJcFEqcP4xZyL3UWx8U1tpe9-VkE_jwazcYjXLD355yV1K0_IRixfmweCMEGTU7sypLEJ7P9DPNcKOUQ-TV2Tx-I_fvDWNi0hcjXtITqsKeIvKg8zYvYfsiASnRN3XPR69szoVaztaQJEEiV2YN0BOzVHbA1_WO8oXopNRUOV3O-8FSj62hR7F9dxBnhpYGUiVpgpTw83pm3S1P91TIAs7K1kRyoVvlKkCxKpQJl7WBHjZF6fG_VDyVp2_q67sfd8oUrQhGb2mHM5a4UCaTGWjWCOFNp9DzHy2uWEnfau-6ofTZu0LhvU9U6WN2bs9swekRHGg66ADt8woa_-DVdJ54EprlSGNCXBTxZAm4Azs5vtVDUpKlXhI8cCoOQ4m2_VFkILPZ1KwRMI0V6jkAwhQlIu_wUcABL2tfyNnbRQVnR78pWZXoLGlkv2W8cXmntYM14DUI8zgGf1u0r6xVCKDijezLPkbEOnjrP1_yx-sXlZupDzl_K7T9qy5vWlTiSihO6CBQIx_BuQ8smmF0tyx3LH7RUFFyGWrgtmwi-bCGBtE5lcN7yvZJKxk-hiFTz-RF150jnkWwG_0Ivl9DPW_SzYfVZsvG1g8paTtxC0pz8NddvViwkcx9t99-",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": []
+    },
+    {
+      "file": "partidos.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 3,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248654&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248654724&bpp=2&bdt=149&idt=96&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=8305233516069&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404663%2C95405492%2C95405780%2C95406273%2C95406875&oid=2&pvsid=4909620445259328&tmod=248788793&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=108",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4909620445259328",
+            "bytes": 13902
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 43.400000005960464
+      },
+      "final": {
+        "lcp": 128,
+        "cls": 0,
+        "longTasks": 3,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248654&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248654724&bpp=2&bdt=149&idt=96&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=8305233516069&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404663%2C95405492%2C95405780%2C95406273%2C95406875&oid=2&pvsid=4909620445259328&tmod=248788793&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=108",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4909620445259328",
+            "bytes": 13902
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=4909620445259328&bg=!ExClEHLNAAYraIq0C2g7AEcBe5WfOERigIby7dwGD0EdrcK-agKh5qwSTuZgNTbTQAHYx4pliLOknrCkix8rGuIeLfRZ3ep4S_K7Gvo4D6ZtYFRB59hWCAIAAABBUgAAAAJoAQd-ADakq6eYdRKl_LjMyz6ALW3vSQ8DbymvZD5j2ybMw5GiObndSUr3BlcA8uk_p355cefTDfRRcfsKABUoCaXCstr0g2w7flkqABjQIcg1XKqZAo7vkz6hvlEZ_zAAm5WbZD0raHpkLDPWm1alSyx2In99QVS-IjbKUDPNPruBMix77sEgqaldsVZDtgdWW0nDdxEKV4HAzdqkKCWOhx9z6TF6g0cyw3rZHzNPgNJY0TFeQZ0FRwMSvj7yKNtjRhrwrTE3aZs27xPkHx8RMMVJAWPqjp5-kXF3MvtOI5ySsPIpwK5xea8W8eFMsgK-JHCIBpw9Tket2xTEBkuHL-55Dsd08Xa5XMDEOWSE4dBnjv3GPzRTYixPvX220lNdtbyp61D-Vb2Zid6IedXvZhLsTC5oWfC54IRKueQFUsRI1mmzLa_HfxZ67KRlg1A6kcJt36RtxjLsU-DhtOwJYEzz0NoTBUyJ03ShPp8L8seZn4jsIX-2553poh0n380ybqQlTGrSDsO_a4ZBnqbNnxM4wbrx61IJTpDzW19ZMYqE4hGW8aHGYzKvzB95e2ijaOGFnSV6CrS2Jq8Oi60aChPgEn2fR93vWckDp37xmVsf_GYqMdpvFQMKMKDTCH0LAsmb5BFwOmSVH0LgRr3WQfjI444bf7e_cUR8fzUZOUTTG-lN01F_xrxOA0YdIqpvH4DHRgSa7i5VOPmPGJtcXFRm-67-ZUohF5nbSDLItpbKqoP0-dSjZSvnbNWW2bH9KJcajYl_Irh-Vlqqw-3-vQrLzfsMBqPQ20Bm7w9O5HvoxYetjXDIciCR7DKMPSCdbo9UoevFN5IEhV_h6rMXO9ztG1szlX0vCjMvvtI6BYmnlfmkZAOPJblTGOs6SSEu-L-lgKdugf7QN2G9ThRM2N3ujvj4lBa1ivK_gbr7tpgFEEh7MSF7ysSgV3sJGiORIs7e7uJSSh2L-j4cDbfHyq6TPmM",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/partidos-como-verificar.webp",
+            "bytes": 77308
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248654&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248654724&bpp=2&bdt=149&idt=96&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=8305233516069&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404663%2C95405492%2C95405780%2C95406273%2C95406875&oid=2&pvsid=4909620445259328&tmod=248788793&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=108",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4909620445259328",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=4909620445259328&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?fKnYNQ",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=4909620445259328&bg=!ExClEHLNAAYraIq0C2g7AEcBe5WfOERigIby7dwGD0EdrcK-agKh5qwSTuZgNTbTQAHYx4pliLOknrCkix8rGuIeLfRZ3ep4S_K7Gvo4D6ZtYFRB59hWCAIAAABBUgAAAAJoAQd-ADakq6eYdRKl_LjMyz6ALW3vSQ8DbymvZD5j2ybMw5GiObndSUr3BlcA8uk_p355cefTDfRRcfsKABUoCaXCstr0g2w7flkqABjQIcg1XKqZAo7vkz6hvlEZ_zAAm5WbZD0raHpkLDPWm1alSyx2In99QVS-IjbKUDPNPruBMix77sEgqaldsVZDtgdWW0nDdxEKV4HAzdqkKCWOhx9z6TF6g0cyw3rZHzNPgNJY0TFeQZ0FRwMSvj7yKNtjRhrwrTE3aZs27xPkHx8RMMVJAWPqjp5-kXF3MvtOI5ySsPIpwK5xea8W8eFMsgK-JHCIBpw9Tket2xTEBkuHL-55Dsd08Xa5XMDEOWSE4dBnjv3GPzRTYixPvX220lNdtbyp61D-Vb2Zid6IedXvZhLsTC5oWfC54IRKueQFUsRI1mmzLa_HfxZ67KRlg1A6kcJt36RtxjLsU-DhtOwJYEzz0NoTBUyJ03ShPp8L8seZn4jsIX-2553poh0n380ybqQlTGrSDsO_a4ZBnqbNnxM4wbrx61IJTpDzW19ZMYqE4hGW8aHGYzKvzB95e2ijaOGFnSV6CrS2Jq8Oi60aChPgEn2fR93vWckDp37xmVsf_GYqMdpvFQMKMKDTCH0LAsmb5BFwOmSVH0LgRr3WQfjI444bf7e_cUR8fzUZOUTTG-lN01F_xrxOA0YdIqpvH4DHRgSa7i5VOPmPGJtcXFRm-67-ZUohF5nbSDLItpbKqoP0-dSjZSvnbNWW2bH9KJcajYl_Irh-Vlqqw-3-vQrLzfsMBqPQ20Bm7w9O5HvoxYetjXDIciCR7DKMPSCdbo9UoevFN5IEhV_h6rMXO9ztG1szlX0vCjMvvtI6BYmnlfmkZAOPJblTGOs6SSEu-L-lgKdugf7QN2G9ThRM2N3ujvj4lBa1ivK_gbr7tpgFEEh7MSF7ysSgV3sJGiORIs7e7uJSSh2L-j4cDbfHyq6TPmM"
+      ],
+      "failures": []
+    },
+    {
+      "file": "partidos.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248659&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248659572&bpp=2&bdt=220&idt=103&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=2264690684750&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404664%2C95405492%2C95405780%2C95406273%2C42533294%2C95406875%2C95340253%2C95340255&oid=2&pvsid=3152756365797712&tmod=1894950529&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=114",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3152756365797712",
+            "bytes": 14038
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+            "bytes": 0
+          }
+        ],
+        "dom": 101
+      },
+      "final": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248659&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248659572&bpp=2&bdt=220&idt=103&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=2264690684750&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404664%2C95405492%2C95405780%2C95406273%2C42533294%2C95406875%2C95340253%2C95340255&oid=2&pvsid=3152756365797712&tmod=1894950529&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=114",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3152756365797712",
+            "bytes": 14038
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=3152756365797712&bg=!KimlKUvNAAYraIq0C2g7AEcBe5WfOKtEq_HKlAhw9kNoy0YAmhGQdws_s3eG3W5nm92Xea3MG_NLOzs24X-axGFuHfFOZ1Oqx77FxOnXrse2S1DuyPDazQIAAABGUgAAAAJoAQd-ADakFuTlhEbUa6jfFrZiIhhBP6l019ZedwbG3pi4o6Ou3ZMuWelJRjG_U9z-_vGnRhEM5ed_RIoKAIoEr2Nkh_xdH2IUhdX8XVM35ruL9L0bwCNnVs5QaXx6wB5M51zWnfVgTpVKbNEctT2E8pRGaItc5FXXa7fWJtjxJHy91UTPKb8sck2tRCEVP5CTk9uNqY1TfAa6yLIsKt3gnkEn5rvmnmiXNas1b-fhvu-DN6Rep4k0RVlEpQ-e-MPliSVFIbWkbuiZAoj6AZaUP5z52Zbya4crgY_PSrthVxtfsGzS8OBJbvyb8_9JBD6gPd9YpYp63eQTBdTwpqfePPyxSQ7U6J5RLXjeONkAqAVBrYbVJZDkTIF84YxJroxLWOSmgxCYvjTXAUY4MhNk9NCJK4QQsuojnzGVbcU9iOMhyh_PssQMZ9BybhhmBbLjhAYLHomqrYNNpmYZndBL6rxWBRLT_9Hb2XbMy6VAxJ08NmelGFuHIYbON_lCmFfTzdUmSiu253d6gD9P4qez1Oh4gkCMQZ780APodwbL-SzOVCioHncgDMJP_No7Y6pNUtvNfLYeabmQ4B1hTSjjhcqH_cTwRlpXQwbQbl2Z-xoWvx3jGXUGmvOnhJrlRHJ0svGy0MDowe0A9z8n6z8UsQOI7ih_--eWOA_LdxbCaPHMRW3LfZRo6_2G_pewgWYVSfI8xCdtbTy-FeObV0PGK6cnhL0a5-R7XcrIgipV1o9KZVBeIHXiPnoOE0lK6Akt1o8bdn6IRwyiBv-43kn45RHC6UKXSorEy0z6_socZXr1hfqItVSCVumTnIB_kkAXVZD3Mhh8JXEa56emiyOOArNHrNb41fn6HbUmzxNc35CJFnuzkgo4sSZpTv_XNrEo3Tw1qcVS8OEaTKMqd3NfEGJfzNy39H5mHcM-Uosj11WwQNI1voX6FOVBLeuUnyNQS3ehZBMX9k6Hx7_DKjVi3QDg7lc0rqbaoiNjNhYvbgDbAw2crL9Ezx87r0zUeqGcHi_Sb8ZCN2YKNuVLgSD23SHscuc4MDAFqhSYsMEYk5N1IBA_ST_qH5mo9MwmJwQYxfB22eUJacXBT2uMca1vKd2r4sda6ciDnuRi03Ds_6LuRIM",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/partidos-como-verificar.webp",
+            "bytes": 77308
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248659&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248659572&bpp=2&bdt=220&idt=103&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=2264690684750&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404664%2C95405492%2C95405780%2C95406273%2C42533294%2C95406875%2C95340253%2C95340255&oid=2&pvsid=3152756365797712&tmod=1894950529&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=114",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3152756365797712",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=3152756365797712&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?B-t6hw",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=3152756365797712&bg=!KimlKUvNAAYraIq0C2g7AEcBe5WfOKtEq_HKlAhw9kNoy0YAmhGQdws_s3eG3W5nm92Xea3MG_NLOzs24X-axGFuHfFOZ1Oqx77FxOnXrse2S1DuyPDazQIAAABGUgAAAAJoAQd-ADakFuTlhEbUa6jfFrZiIhhBP6l019ZedwbG3pi4o6Ou3ZMuWelJRjG_U9z-_vGnRhEM5ed_RIoKAIoEr2Nkh_xdH2IUhdX8XVM35ruL9L0bwCNnVs5QaXx6wB5M51zWnfVgTpVKbNEctT2E8pRGaItc5FXXa7fWJtjxJHy91UTPKb8sck2tRCEVP5CTk9uNqY1TfAa6yLIsKt3gnkEn5rvmnmiXNas1b-fhvu-DN6Rep4k0RVlEpQ-e-MPliSVFIbWkbuiZAoj6AZaUP5z52Zbya4crgY_PSrthVxtfsGzS8OBJbvyb8_9JBD6gPd9YpYp63eQTBdTwpqfePPyxSQ7U6J5RLXjeONkAqAVBrYbVJZDkTIF84YxJroxLWOSmgxCYvjTXAUY4MhNk9NCJK4QQsuojnzGVbcU9iOMhyh_PssQMZ9BybhhmBbLjhAYLHomqrYNNpmYZndBL6rxWBRLT_9Hb2XbMy6VAxJ08NmelGFuHIYbON_lCmFfTzdUmSiu253d6gD9P4qez1Oh4gkCMQZ780APodwbL-SzOVCioHncgDMJP_No7Y6pNUtvNfLYeabmQ4B1hTSjjhcqH_cTwRlpXQwbQbl2Z-xoWvx3jGXUGmvOnhJrlRHJ0svGy0MDowe0A9z8n6z8UsQOI7ih_--eWOA_LdxbCaPHMRW3LfZRo6_2G_pewgWYVSfI8xCdtbTy-FeObV0PGK6cnhL0a5-R7XcrIgipV1o9KZVBeIHXiPnoOE0lK6Akt1o8bdn6IRwyiBv-43kn45RHC6UKXSorEy0z6_socZXr1hfqItVSCVumTnIB_kkAXVZD3Mhh8JXEa56emiyOOArNHrNb41fn6HbUmzxNc35CJFnuzkgo4sSZpTv_XNrEo3Tw1qcVS8OEaTKMqd3NfEGJfzNy39H5mHcM-Uosj11WwQNI1voX6FOVBLeuUnyNQS3ehZBMX9k6Hx7_DKjVi3QDg7lc0rqbaoiNjNhYvbgDbAw2crL9Ezx87r0zUeqGcHi_Sb8ZCN2YKNuVLgSD23SHscuc4MDAFqhSYsMEYk5N1IBA_ST_qH5mo9MwmJwQYxfB22eUJacXBT2uMca1vKd2r4sda6ciDnuRi03Ds_6LuRIM"
+      ],
+      "failures": [
+        {
+          "url": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "file": "partidos.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248664&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248664347&bpp=2&bdt=160&idt=103&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5304938672178&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404663%2C95405491%2C95405780%2C95406274%2C122881731%2C95407167&oid=2&pvsid=1056321970683358&tmod=240050500&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=115",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=1056321970683358",
+            "bytes": 13941
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 100.70000000298023
+      },
+      "final": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fixtures.js",
+            "bytes": 3684
+          },
+          {
+            "url": "http://127.0.0.1:55952/demo.js",
+            "bytes": 32641
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248664&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248664347&bpp=2&bdt=160&idt=103&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5304938672178&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404663%2C95405491%2C95405780%2C95406274%2C122881731%2C95407167&oid=2&pvsid=1056321970683358&tmod=240050500&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=115",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=1056321970683358",
+            "bytes": 13941
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=1056321970683358&bg=!z8ylzK7NAAYraIq0C2g7AEcBe5WfODm_TtcsvpmmVMuWk7xCKwAIBRLEhBwigYjHdHCK7rF8v5KhOexu4sfIKzgm-L7Jd_V9St1fwjH5QvxH0OhtHnDT_QIAAABTUgAAAAJoAQd-ADb8bGflWI1AbTssrli6zXw61sUtvTfuoZfNNlXwPZXG61IYNsoErW5xE7R0DPcHxcw5WKmsSDCZAoTzBNecEemNlkH3NkeXAkazDPsI7pK_mSQvpvvAhsW6gyk3d3ngLfXrmIR3g8VGvefNcOgKNk9tSTcegYixnv6Ugakfyn7Bvv_cOmbbmbW8yaK4Gp1tFzoaWWRBorf8mJZGZMLZivPwbmog8MA8Rh6Tt1iuU_XLOyCQn1tjoIG3fpWXphcyhTEE6tSNuaTYHz2_b7DdWT6xsbe_bErlhB_Uawd2-8Y7uGtVXK6mA3ZJ225Zry2qvSHnbgXybsqUcq6Z-UEsDXXFcJtBijWW19mntPMJ3_7LDYCoYT23rp2Qs5DZzd5oOu5zuvK9AjsNy1_tnR7WtU725l_d7VWePDGdwkaDzRYctYz_exFlFkjiHg6thS419isIjvwfJO3h8rP1wDRAwPQz0iBEpYtioDvUXSMWvlnvmT7qKaQV0Ax2c4Hpfrv9NKzb5Opo1PCrrpyl7HpmZmBpHU1FiezlJUbuKjPB65ViZuPpACaOf84znnvdE5cLtAv6nHm-BUnvOQNa8hgQ3PlOj_5m0TBFiosal272qyC6bubnt4AaY9rWzPPvTeFbr2bVCVN1kj4MwLzz011jpue7eKuIIWGfJC06E92uztCyxIoEDDgOdMW0dRP7-xGSoygGuHscAheQT-OtAuuBosZydEXEv3os-BqVxdm8Da5C_DjwdzEbd3LtkGayguS9rrSbY3N8nDix4arX7YF8GMmXNNptK3gh85H8QnwsY4Ka8fObTFvedDMXh1kz6tl3XpcuGdO8ydyWkG9tb9-Ypzkkd5ggzq3957rjbhmCReer6Nj8LtPh39WVQG01GoT-K45VkNDRJSi0b9FiFpHZ_hvijYCgXMG8vpPC99GttA",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/partidos-como-verificar.webp",
+            "bytes": 77308
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248664&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Fpartidos.html&pra=5&aiof=14&asro=0&aimartd=4&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248664347&bpp=2&bdt=160&idt=103&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5304938672178&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404663%2C95405491%2C95405780%2C95406274%2C122881731%2C95407167&oid=2&pvsid=1056321970683358&tmod=240050500&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=115",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=1056321970683358",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=1056321970683358&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?xw84lw",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=1056321970683358&bg=!z8ylzK7NAAYraIq0C2g7AEcBe5WfODm_TtcsvpmmVMuWk7xCKwAIBRLEhBwigYjHdHCK7rF8v5KhOexu4sfIKzgm-L7Jd_V9St1fwjH5QvxH0OhtHnDT_QIAAABTUgAAAAJoAQd-ADb8bGflWI1AbTssrli6zXw61sUtvTfuoZfNNlXwPZXG61IYNsoErW5xE7R0DPcHxcw5WKmsSDCZAoTzBNecEemNlkH3NkeXAkazDPsI7pK_mSQvpvvAhsW6gyk3d3ngLfXrmIR3g8VGvefNcOgKNk9tSTcegYixnv6Ugakfyn7Bvv_cOmbbmbW8yaK4Gp1tFzoaWWRBorf8mJZGZMLZivPwbmog8MA8Rh6Tt1iuU_XLOyCQn1tjoIG3fpWXphcyhTEE6tSNuaTYHz2_b7DdWT6xsbe_bErlhB_Uawd2-8Y7uGtVXK6mA3ZJ225Zry2qvSHnbgXybsqUcq6Z-UEsDXXFcJtBijWW19mntPMJ3_7LDYCoYT23rp2Qs5DZzd5oOu5zuvK9AjsNy1_tnR7WtU725l_d7VWePDGdwkaDzRYctYz_exFlFkjiHg6thS419isIjvwfJO3h8rP1wDRAwPQz0iBEpYtioDvUXSMWvlnvmT7qKaQV0Ax2c4Hpfrv9NKzb5Opo1PCrrpyl7HpmZmBpHU1FiezlJUbuKjPB65ViZuPpACaOf84znnvdE5cLtAv6nHm-BUnvOQNa8hgQ3PlOj_5m0TBFiosal272qyC6bubnt4AaY9rWzPPvTeFbr2bVCVN1kj4MwLzz011jpue7eKuIIWGfJC06E92uztCyxIoEDDgOdMW0dRP7-xGSoygGuHscAheQT-OtAuuBosZydEXEv3os-BqVxdm8Da5C_DjwdzEbd3LtkGayguS9rrSbY3N8nDix4arX7YF8GMmXNNptK3gh85H8QnwsY4Ka8fObTFvedDMXh1kz6tl3XpcuGdO8ydyWkG9tb9-Ypzkkd5ggzq3957rjbhmCReer6Nj8LtPh39WVQG01GoT-K45VkNDRJSi0b9FiFpHZ_hvijYCgXMG8vpPC99GttA"
+      ],
+      "failures": []
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 1,
+      "ads": true,
+      "initial": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248669&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248669194&bpp=2&bdt=155&idt=87&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=4155566250639&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404664%2C95405492%2C95405779%2C95406274&oid=2&pvsid=4375870542378662&tmod=418806660&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=98",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4375870542378662",
+            "bytes": 14004
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 90.5
+      },
+      "final": {
+        "lcp": 120,
+        "cls": 0,
+        "longTasks": 0,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57547
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248669&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248669194&bpp=2&bdt=155&idt=87&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=4155566250639&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404664%2C95405492%2C95405779%2C95406274&oid=2&pvsid=4375870542378662&tmod=418806660&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=98",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4375870542378662",
+            "bytes": 14004
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/estadios-guia-para-asistir.webp",
+            "bytes": 436962
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=4375870542378662&bg=!s7ClsNLNAAYraIq0C2g7AEcBe5WfOOT80mmHWFhDO7goLJGjugNmk1M3z5ifXvi0AkoMNCadf9bfzxyk_kIeIc2VNIVTp_MBoi-JSLGUo0HBNc7WJ1XmGAIAAABeUgAAAAJoAQd-ADYcSZPhPmdAkdKux_JQ96gd8CUHpK8WKytHxNHygJ3iQ3a12zV3gLSNP1_ehZd9VWaJAhE53yUKAIVmITBQNbc-W5ytQXtr4UvHrovdbrKwQEfaRk0-YcWiPNvBxbLwogYGo1ACT2QsnP50Nbzkwtg4PWwI3NSiCD85etRyTUMs4SdIfRFas3NKVOApCX-4_KDKtN-A9I0kTUPlgOm6WFMfF-QShplDtQlvD6dtZDsskwoSGm3Ztt0UA5NUwxiEmQKLb0kJzBZJRY_DgiRESJcZMF4y-BkydSAhFWUnXClMPAYsTupCW8cED-rUtTSScPuQ7UzBpOfzc3_fOMdG9HxI3Q3AJFg4LOJexfeeKK9qys57biUz-WB0XVURL3OHKtzL63tzvdQJrrgR5uPu8nYUT_r1s8cMz8ctMJ_6vDWcSLPUdMvgEJclGp0M3jdPu_sOHFu6NpceMhfoA4G_KXzmT7QC1tfhkVnOYaLo0ElNh4qH3uSmLEj-FPcTEjSp66DbBTjVRGq9jhuk2G1otVkZEYcWrAERAwjxJVxtfYSoar56QbKN2rsToCMN1NaG711sBOWpx-FyfqEQzDjVluWmOcWBe9UzTTK3oegRR3xP33KxA8orUxj-ec8ZU5YX5gMCSMYMGwktbNt6Prv9qU8QYYtf1HsgVe-uOo9NKBiD75dO0I_wZCJRfMvuIEkw5CVcSQ_Wguv2Vc2zf22ltIwpyROHbvVgQ-063q7gCW0U5AtCFPphAphsGCTFe3Bu-bXjdGAU33hJxiGPgu9bElmKF-Dn7c3bBUXtxIsx1zTPQ5qNIgwixocEZ758CbNur0IlWZtX33GsGyvpSni4ADxQ4ex8dBIXtbgVaOuZTpE_Hr7yFxb1M4AlBuOxx9PVeMURXs_w-HA2SY9cZUwNC0W8GuzXqu5H2FpWdKGlnkB8S4vrLvUsmHEnYBc_X6CW2DWNwRXMNSGLq3KsXvAU5YuKO7MY0_P7IDJ7Au59KPI9JUoLn29rX8_cHZmaRC0UPVmSFFoXrhTbxpTCu_eC8Ujpgt3JtieqyvfJM2UfmlM7vLuSLa9whp7iTDiNwyaS3SZErMLyPhD0DY2UOkaj1k4neIyv4CyDtpDhErEd",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248669&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248669194&bpp=2&bdt=155&idt=87&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=4155566250639&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404664%2C95405492%2C95405779%2C95406274&oid=2&pvsid=4375870542378662&tmod=418806660&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=98",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=4375870542378662",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=4375870542378662&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?1Da4qg",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=4375870542378662&bg=!s7ClsNLNAAYraIq0C2g7AEcBe5WfOOT80mmHWFhDO7goLJGjugNmk1M3z5ifXvi0AkoMNCadf9bfzxyk_kIeIc2VNIVTp_MBoi-JSLGUo0HBNc7WJ1XmGAIAAABeUgAAAAJoAQd-ADYcSZPhPmdAkdKux_JQ96gd8CUHpK8WKytHxNHygJ3iQ3a12zV3gLSNP1_ehZd9VWaJAhE53yUKAIVmITBQNbc-W5ytQXtr4UvHrovdbrKwQEfaRk0-YcWiPNvBxbLwogYGo1ACT2QsnP50Nbzkwtg4PWwI3NSiCD85etRyTUMs4SdIfRFas3NKVOApCX-4_KDKtN-A9I0kTUPlgOm6WFMfF-QShplDtQlvD6dtZDsskwoSGm3Ztt0UA5NUwxiEmQKLb0kJzBZJRY_DgiRESJcZMF4y-BkydSAhFWUnXClMPAYsTupCW8cED-rUtTSScPuQ7UzBpOfzc3_fOMdG9HxI3Q3AJFg4LOJexfeeKK9qys57biUz-WB0XVURL3OHKtzL63tzvdQJrrgR5uPu8nYUT_r1s8cMz8ctMJ_6vDWcSLPUdMvgEJclGp0M3jdPu_sOHFu6NpceMhfoA4G_KXzmT7QC1tfhkVnOYaLo0ElNh4qH3uSmLEj-FPcTEjSp66DbBTjVRGq9jhuk2G1otVkZEYcWrAERAwjxJVxtfYSoar56QbKN2rsToCMN1NaG711sBOWpx-FyfqEQzDjVluWmOcWBe9UzTTK3oegRR3xP33KxA8orUxj-ec8ZU5YX5gMCSMYMGwktbNt6Prv9qU8QYYtf1HsgVe-uOo9NKBiD75dO0I_wZCJRfMvuIEkw5CVcSQ_Wguv2Vc2zf22ltIwpyROHbvVgQ-063q7gCW0U5AtCFPphAphsGCTFe3Bu-bXjdGAU33hJxiGPgu9bElmKF-Dn7c3bBUXtxIsx1zTPQ5qNIgwixocEZ758CbNur0IlWZtX33GsGyvpSni4ADxQ4ex8dBIXtbgVaOuZTpE_Hr7yFxb1M4AlBuOxx9PVeMURXs_w-HA2SY9cZUwNC0W8GuzXqu5H2FpWdKGlnkB8S4vrLvUsmHEnYBc_X6CW2DWNwRXMNSGLq3KsXvAU5YuKO7MY0_P7IDJ7Au59KPI9JUoLn29rX8_cHZmaRC0UPVmSFFoXrhTbxpTCu_eC8Ujpgt3JtieqyvfJM2UfmlM7vLuSLa9whp7iTDiNwyaS3SZErMLyPhD0DY2UOkaj1k4neIyv4CyDtpDhErEd",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": []
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 2,
+      "ads": true,
+      "initial": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 5,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248674&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248674037&bpp=2&bdt=161&idt=91&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5835449435254&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404669%2C95405491%2C95405781%2C95405931%2C95406273%2C95405500%2C95407149&oid=2&pvsid=3248148408341346&tmod=1636221615&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=104",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3248148408341346",
+            "bytes": 13924
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 39.900000005960464
+      },
+      "final": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": 5,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57548
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248674&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248674037&bpp=2&bdt=161&idt=91&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5835449435254&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404669%2C95405491%2C95405781%2C95405931%2C95406273%2C95405500%2C95407149&oid=2&pvsid=3248148408341346&tmod=1636221615&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=104",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3248148408341346",
+            "bytes": 13924
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/estadios-guia-para-asistir.webp",
+            "bytes": 436962
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=3248148408341346&bg=!jo2lje_NAAYraIq0C2g7AEcBe5WfOF993Jw2_vyAxuTEN7X-EQOvivIGuPYl2MptDvzZIfO9KUtfHZnMZ_aPsnHLkU8cOb-tMYHq-2YoWlI83mjeZR0ZBAIAAABTUgAAAAJoAQd-ADZmDyArCX4cWgsrsfRauM0tanQG3zEbQJX153-UxKcMzpZ_oLDFVq4uwhng9Lv7oaeRyarxCUQKAAbRhRjETyCZApJHPyRYHRbcIqLGaF63P0PXj55ZsPnrh7m47sPmzZ9_BC8puyYzo14iqAWmIEFoBTjw2WuRJl33Tcds8OXD5TXqppIgYs0kXrBFhMP7W5iTE6c6VLrk4fYdFj9TejpdijmOZwxhWUJLis2vDi9B5OETWISHaEPjS8fhuD5Tbvr4s6oBqHZusYi0czggh7bjBxkQy-nyGTPDMKVJnmD0Mx3D72t6ogYbFwg6_6rIvoP6-XyV77-fQsErZ4e23F8V_bnxdv1QsEyffyAzpfwMyy5XOTARqF4hhj3ALXsCzDxuX4k6uBIn0GAY5_fbfRzYHVBdBmdM-iZAGVaSK6ZJhWJn-sEa6S8cLQ4stpypa0891xAPmVAJWRdt_a4bYfxcSPI8h_Ab2sbHIxb3QRJz4ar_B0F6zBqd6YOgXEDyHAO9WaPJ2KEP8FvPCxBKdPDqF6taDfM6__bSAmipllOZ1VIbpku6LaYhko_AnCwqRajlGURzJbWDe3xPDuS4D1qMSn_i-sEB6Bfv_yBXadL8qX9mClcJiifTVFQSkWAyRBPmf4pir1ggEC4chK54s49jAamoVKhn6OWwztcM0Ym4QdhR96EhbKXRcWpSxlEbTy61W4AW5M68TkWcaWTh3TK1qA_w9r8vPCcLQJcFojHopHOfKwkNNQt6QBDnNOO9nmDMSCaP2WG-wQ8hMZP9blc6upe2hrAG2Me7cLcm67sxqpsWytqMFH7qKqqEXbE_zM6KPX7fvAf7ewWedEKkvZ5bIS1ZLfAOxSSooicMnIYyk_cKatH4Z46-JkRKw9GAVg4jrDr4ldJTfmg1QjBKgkzpXN49GvPNsg23xkBnsZ8CAEuogPPYo_3tjp-B7i8Pq7_O9nAL",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248674&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248674037&bpp=2&bdt=161&idt=91&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5835449435254&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95404669%2C95405491%2C95405781%2C95405931%2C95406273%2C95405500%2C95407149&oid=2&pvsid=3248148408341346&tmod=1636221615&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=104",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=3248148408341346",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=3248148408341346&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?bEi-Mg",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=3248148408341346&bg=!jo2lje_NAAYraIq0C2g7AEcBe5WfOF993Jw2_vyAxuTEN7X-EQOvivIGuPYl2MptDvzZIfO9KUtfHZnMZ_aPsnHLkU8cOb-tMYHq-2YoWlI83mjeZR0ZBAIAAABTUgAAAAJoAQd-ADZmDyArCX4cWgsrsfRauM0tanQG3zEbQJX153-UxKcMzpZ_oLDFVq4uwhng9Lv7oaeRyarxCUQKAAbRhRjETyCZApJHPyRYHRbcIqLGaF63P0PXj55ZsPnrh7m47sPmzZ9_BC8puyYzo14iqAWmIEFoBTjw2WuRJl33Tcds8OXD5TXqppIgYs0kXrBFhMP7W5iTE6c6VLrk4fYdFj9TejpdijmOZwxhWUJLis2vDi9B5OETWISHaEPjS8fhuD5Tbvr4s6oBqHZusYi0czggh7bjBxkQy-nyGTPDMKVJnmD0Mx3D72t6ogYbFwg6_6rIvoP6-XyV77-fQsErZ4e23F8V_bnxdv1QsEyffyAzpfwMyy5XOTARqF4hhj3ALXsCzDxuX4k6uBIn0GAY5_fbfRzYHVBdBmdM-iZAGVaSK6ZJhWJn-sEa6S8cLQ4stpypa0891xAPmVAJWRdt_a4bYfxcSPI8h_Ab2sbHIxb3QRJz4ar_B0F6zBqd6YOgXEDyHAO9WaPJ2KEP8FvPCxBKdPDqF6taDfM6__bSAmipllOZ1VIbpku6LaYhko_AnCwqRajlGURzJbWDe3xPDuS4D1qMSn_i-sEB6Bfv_yBXadL8qX9mClcJiifTVFQSkWAyRBPmf4pir1ggEC4chK54s49jAamoVKhn6OWwztcM0Ym4QdhR96EhbKXRcWpSxlEbTy61W4AW5M68TkWcaWTh3TK1qA_w9r8vPCcLQJcFojHopHOfKwkNNQt6QBDnNOO9nmDMSCaP2WG-wQ8hMZP9blc6upe2hrAG2Me7cLcm67sxqpsWytqMFH7qKqqEXbE_zM6KPX7fvAf7ewWedEKkvZ5bIS1ZLfAOxSSooicMnIYyk_cKatH4Z46-JkRKw9GAVg4jrDr4ldJTfmg1QjBKgkzpXN49GvPNsg23xkBnsZ8CAEuogPPYo_3tjp-B7i8Pq7_O9nAL",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": []
+    },
+    {
+      "file": "estadios-de-liga-mx.html",
+      "run": 3,
+      "ads": true,
+      "initial": {
+        "lcp": 132,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [],
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57549
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248678&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248678834&bpp=2&bdt=157&idt=110&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7932653929605&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404669%2C95405492%2C95405780%2C95405932%2C95406274%2C95408156%2C122881731&oid=2&pvsid=2597680292295304&tmod=1750768618&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=122",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=2597680292295304",
+            "bytes": 13937
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          }
+        ],
+        "dom": 35.79999999701977
+      },
+      "final": {
+        "lcp": 132,
+        "cls": 0,
+        "longTasks": 4,
+        "events": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "overflow": false,
+        "resources": [
+          {
+            "url": "http://127.0.0.1:55952/styles.css",
+            "bytes": 22101
+          },
+          {
+            "url": "http://127.0.0.1:55952/aliexpress-affiliate.css",
+            "bytes": 1758
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.css",
+            "bytes": 1449
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-page-nav.css",
+            "bytes": 1015
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.css",
+            "bytes": 1640
+          },
+          {
+            "url": "http://127.0.0.1:55952/common.js",
+            "bytes": 3045
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+            "bytes": 57549
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-query-tools.js",
+            "bytes": 1693
+          },
+          {
+            "url": "http://127.0.0.1:55952/fmx-ads.js",
+            "bytes": 2355
+          },
+          {
+            "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+            "bytes": 168817
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+            "bytes": 4187
+          },
+          {
+            "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248678&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248678834&bpp=2&bdt=157&idt=110&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7932653929605&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404669%2C95405492%2C95405780%2C95405932%2C95406274%2C95408156%2C122881731&oid=2&pvsid=2597680292295304&tmod=1750768618&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=122",
+            "bytes": 346
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=2597680292295304",
+            "bytes": 13937
+          },
+          {
+            "url": "http://127.0.0.1:55952/favicon.ico",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+            "bytes": 0
+          },
+          {
+            "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+            "bytes": 0
+          },
+          {
+            "url": "https://www.google.com/recaptcha/api2/aframe",
+            "bytes": 0
+          },
+          {
+            "url": "http://127.0.0.1:55952/estadios-guia-para-asistir.webp",
+            "bytes": 436962
+          },
+          {
+            "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=2597680292295304&bg=!l5SllPbNAAYraIq0C2g7AEcBe5WfOC4XRGSmwg1d5-7b4Hxmp647uKJliYWGhNdSMVCRBXutir3-z_MCmqYP6MoXYZ7OrD3vGPwq8Ot8pj-CveaGtsiwzAIAAABQUgAAAAJoAQd-ADacjuyG4kD34LLaaRXngHvttibYFGb7kDz4UvQPZMt50iUR9MfCsJPhUdoJswm-KdMsJUg9MdCZAn6j8GFAuY-KbkGrRtc_0zVsuryxwmTLewdl1H_QUPLT3z24YZzymANERsyCzWg-CvTpp2GQicfJ029xpgfT58nsKexErLpDeiBLTB2sauPnF2aK0HJQC6d145WS2XiJvkOaUfXJUq8RkagR0MmrAhNvVcsd6fvmXTRfRuufRrkQK5VFXyt-5VFLWT-WlZnczLUnjNlAJk640Q-Bt5RAcRdPi1sHf6Auzx7GQFWDDVQ3v5nPIFXUZh31IGxar-8LAX83vH05spYsno4C_Q2UaGlrgjSslYxWQ6ppVGOBR6L9whIy-r3anjUDcTX6ikAi44pq-V0_Jp2dLm-FN4D5msYbk6Gzl5-VAFy9v_rg5BskQ89PIph3mlnK9pVr4W9KY6n4XejiilLS9ihan-IA4eJ0tFJaFtIwzZIAOxARbwKq0_XUR1wPAoo9df3z4tOirvrWQM_m49VacesKDdn6xkLq4jT_7KtU1gr44KdAAv-urPqYGnQrq-rp-rXho12n65QHjs8uGRDyhikslQOzAls_u1LVZZ4AteYOehHVNn_Ka2jQHtr3D_J4kceagj-zbK4Xtn-NZUSF2ez-1kXDfOZZjUQGTwLJimzGq3AnpdZXenJH4cQXSiUyN64ysSTxT3yzwhobV_zxY5FTwb4TGreE5rGkjPxBuvd9_ijVuN4g-_EFv1IhCnI4r6mdqAl8NEU6bnk4trEG6wcF_coi1waEaVgww59i_LRVnYY3N5HPeW6cqSFVE15OgZI8y6451WmcGDPfCWVVgVtcsA1l61DAv644iQ6R8tEXcJxA49bzjc9JsCyH5_nbe8qFSioV5-Pjlo5IOdgYb5n0H5X7Mw",
+            "bytes": 300
+          },
+          {
+            "url": "http://127.0.0.1:55952/ads/mobile.html",
+            "bytes": 1265
+          }
+        ]
+      },
+      "external": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1606770348282610",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202610260101/show_ads_impl_fy2021.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248678&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=http%3A%2F%2F127.0.0.1%3A55952%2Festadios-de-liga-mx.html&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248678834&bpp=2&bdt=157&idt=110&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7932653929605&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95400481%2C95404669%2C95405492%2C95405780%2C95405932%2C95406274%2C95408156%2C122881731&oid=2&pvsid=2597680292295304&tmod=1750768618&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=122",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261028&st=env&sjk=2597680292295304",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/USqDBxxaEB81OiiQK_4M73OMxxzDlOjcXMsYnMsZeLg.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261028&jk=2597680292295304&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?yTCyAA",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261028&jk=2597680292295304&bg=!l5SllPbNAAYraIq0C2g7AEcBe5WfOC4XRGSmwg1d5-7b4Hxmp647uKJliYWGhNdSMVCRBXutir3-z_MCmqYP6MoXYZ7OrD3vGPwq8Ot8pj-CveaGtsiwzAIAAABQUgAAAAJoAQd-ADacjuyG4kD34LLaaRXngHvttibYFGb7kDz4UvQPZMt50iUR9MfCsJPhUdoJswm-KdMsJUg9MdCZAn6j8GFAuY-KbkGrRtc_0zVsuryxwmTLewdl1H_QUPLT3z24YZzymANERsyCzWg-CvTpp2GQicfJ029xpgfT58nsKexErLpDeiBLTB2sauPnF2aK0HJQC6d145WS2XiJvkOaUfXJUq8RkagR0MmrAhNvVcsd6fvmXTRfRuufRrkQK5VFXyt-5VFLWT-WlZnczLUnjNlAJk640Q-Bt5RAcRdPi1sHf6Auzx7GQFWDDVQ3v5nPIFXUZh31IGxar-8LAX83vH05spYsno4C_Q2UaGlrgjSslYxWQ6ppVGOBR6L9whIy-r3anjUDcTX6ikAi44pq-V0_Jp2dLm-FN4D5msYbk6Gzl5-VAFy9v_rg5BskQ89PIph3mlnK9pVr4W9KY6n4XejiilLS9ihan-IA4eJ0tFJaFtIwzZIAOxARbwKq0_XUR1wPAoo9df3z4tOirvrWQM_m49VacesKDdn6xkLq4jT_7KtU1gr44KdAAv-urPqYGnQrq-rp-rXho12n65QHjs8uGRDyhikslQOzAls_u1LVZZ4AteYOehHVNn_Ka2jQHtr3D_J4kceagj-zbK4Xtn-NZUSF2ez-1kXDfOZZjUQGTwLJimzGq3AnpdZXenJH4cQXSiUyN64ysSTxT3yzwhobV_zxY5FTwb4TGreE5rGkjPxBuvd9_ijVuN4g-_EFv1IhCnI4r6mdqAl8NEU6bnk4trEG6wcF_coi1waEaVgww59i_LRVnYY3N5HPeW6cqSFVE15OgZI8y6451WmcGDPfCWVVgVtcsA1l61DAv644iQ6R8tEXcJxA49bzjc9JsCyH5_nbe8qFSioV5-Pjlo5IOdgYb5n0H5X7Mw",
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762"
+      ],
+      "failures": []
+    }
+  ]
+}

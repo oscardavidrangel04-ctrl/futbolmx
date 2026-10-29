@@ -1,0 +1,7963 @@
+{
+  "cutoff": "2026-10-27",
+  "sources": {
+    "men": {
+      "url": "https://ligamx.net/",
+      "observedAt": "2026-10-27",
+      "sha256": "9a665037c1f0dc43744e45ec5be6db355815caaca1a3a4aa80a4d1a59cbe12f6",
+      "standings": [
+        {
+          "rank": 1,
+          "name": "América",
+          "officialId": "1",
+          "played": 13,
+          "win": 8,
+          "draw": 3,
+          "lose": 2,
+          "gf": 33,
+          "ga": 18,
+          "gd": 15,
+          "points": 27,
+          "home": {
+            "played": 6,
+            "win": 3,
+            "draw": 2,
+            "lose": 1,
+            "gf": 12,
+            "ga": 5,
+            "gd": 7,
+            "points": 11
+          },
+          "away": {
+            "played": 7,
+            "win": 5,
+            "draw": 1,
+            "lose": 1,
+            "gf": 21,
+            "ga": 13,
+            "gd": 8,
+            "points": 16
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Cruz Azul",
+          "officialId": "12566",
+          "played": 14,
+          "win": 8,
+          "draw": 2,
+          "lose": 4,
+          "gf": 32,
+          "ga": 23,
+          "gd": 9,
+          "points": 26,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 17,
+            "ga": 12,
+            "gd": 5,
+            "points": 13
+          },
+          "away": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 15,
+            "ga": 11,
+            "gd": 4,
+            "points": 13
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Guadalajara",
+          "officialId": "7",
+          "played": 14,
+          "win": 7,
+          "draw": 5,
+          "lose": 2,
+          "gf": 21,
+          "ga": 12,
+          "gd": 9,
+          "points": 26,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 11,
+            "ga": 7,
+            "gd": 4,
+            "points": 13
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 4,
+            "lose": 0,
+            "gf": 10,
+            "ga": 5,
+            "gd": 5,
+            "points": 13
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Atlas",
+          "officialId": "10445",
+          "played": 14,
+          "win": 7,
+          "draw": 3,
+          "lose": 4,
+          "gf": 25,
+          "ga": 26,
+          "gd": -1,
+          "points": 24,
+          "home": {
+            "played": 8,
+            "win": 2,
+            "draw": 3,
+            "lose": 3,
+            "gf": 12,
+            "ga": 17,
+            "gd": -5,
+            "points": 9
+          },
+          "away": {
+            "played": 6,
+            "win": 5,
+            "draw": 0,
+            "lose": 1,
+            "gf": 13,
+            "ga": 9,
+            "gd": 4,
+            "points": 15
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Toluca",
+          "officialId": "17",
+          "played": 14,
+          "win": 6,
+          "draw": 5,
+          "lose": 3,
+          "gf": 29,
+          "ga": 19,
+          "gd": 10,
+          "points": 23,
+          "home": {
+            "played": 7,
+            "win": 3,
+            "draw": 2,
+            "lose": 2,
+            "gf": 18,
+            "ga": 11,
+            "gd": 7,
+            "points": 11
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 3,
+            "lose": 1,
+            "gf": 11,
+            "ga": 8,
+            "gd": 3,
+            "points": 12
+          }
+        },
+        {
+          "rank": 6,
+          "name": "León",
+          "officialId": "9",
+          "played": 14,
+          "win": 6,
+          "draw": 4,
+          "lose": 4,
+          "gf": 21,
+          "ga": 18,
+          "gd": 3,
+          "points": 22,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 13,
+            "ga": 10,
+            "gd": 3,
+            "points": 13
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 3,
+            "lose": 2,
+            "gf": 8,
+            "ga": 8,
+            "gd": 0,
+            "points": 9
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Monterrey",
+          "officialId": "14",
+          "played": 13,
+          "win": 6,
+          "draw": 2,
+          "lose": 5,
+          "gf": 23,
+          "ga": 18,
+          "gd": 5,
+          "points": 20,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 13,
+            "ga": 8,
+            "gd": 5,
+            "points": 13
+          },
+          "away": {
+            "played": 6,
+            "win": 2,
+            "draw": 1,
+            "lose": 3,
+            "gf": 10,
+            "ga": 10,
+            "gd": 0,
+            "points": 7
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Tijuana",
+          "officialId": "5",
+          "played": 13,
+          "win": 5,
+          "draw": 5,
+          "lose": 3,
+          "gf": 21,
+          "ga": 17,
+          "gd": 4,
+          "points": 20,
+          "home": {
+            "played": 8,
+            "win": 5,
+            "draw": 1,
+            "lose": 2,
+            "gf": 14,
+            "ga": 7,
+            "gd": 7,
+            "points": 16
+          },
+          "away": {
+            "played": 5,
+            "win": 0,
+            "draw": 4,
+            "lose": 1,
+            "gf": 7,
+            "ga": 10,
+            "gd": -3,
+            "points": 4
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Gallos Blancos de Querétaro",
+          "officialId": "13668",
+          "played": 13,
+          "win": 6,
+          "draw": 2,
+          "lose": 5,
+          "gf": 17,
+          "ga": 18,
+          "gd": -1,
+          "points": 20,
+          "home": {
+            "played": 6,
+            "win": 2,
+            "draw": 1,
+            "lose": 3,
+            "gf": 8,
+            "ga": 9,
+            "gd": -1,
+            "points": 7
+          },
+          "away": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 9,
+            "ga": 9,
+            "gd": 0,
+            "points": 13
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Santos Laguna",
+          "officialId": "14102",
+          "played": 14,
+          "win": 6,
+          "draw": 1,
+          "lose": 7,
+          "gf": 20,
+          "ga": 20,
+          "gd": 0,
+          "points": 19,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 10,
+            "ga": 3,
+            "gd": 7,
+            "points": 13
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 0,
+            "lose": 5,
+            "gf": 10,
+            "ga": 17,
+            "gd": -7,
+            "points": 6
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Atlético de San Luis",
+          "officialId": "11220",
+          "played": 14,
+          "win": 5,
+          "draw": 4,
+          "lose": 5,
+          "gf": 19,
+          "ga": 22,
+          "gd": -3,
+          "points": 19,
+          "home": {
+            "played": 7,
+            "win": 2,
+            "draw": 2,
+            "lose": 3,
+            "gf": 9,
+            "ga": 11,
+            "gd": -2,
+            "points": 8
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 2,
+            "lose": 2,
+            "gf": 10,
+            "ga": 11,
+            "gd": -1,
+            "points": 11
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Pumas",
+          "officialId": "18",
+          "played": 14,
+          "win": 4,
+          "draw": 5,
+          "lose": 5,
+          "gf": 20,
+          "ga": 23,
+          "gd": -3,
+          "points": 17,
+          "home": {
+            "played": 7,
+            "win": 1,
+            "draw": 4,
+            "lose": 2,
+            "gf": 10,
+            "ga": 12,
+            "gd": -2,
+            "points": 7
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 1,
+            "lose": 3,
+            "gf": 10,
+            "ga": 11,
+            "gd": -1,
+            "points": 10
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Pachuca",
+          "officialId": "11",
+          "played": 14,
+          "win": 4,
+          "draw": 4,
+          "lose": 6,
+          "gf": 22,
+          "ga": 19,
+          "gd": 3,
+          "points": 16,
+          "home": {
+            "played": 6,
+            "win": 0,
+            "draw": 3,
+            "lose": 3,
+            "gf": 10,
+            "ga": 13,
+            "gd": -3,
+            "points": 3
+          },
+          "away": {
+            "played": 8,
+            "win": 4,
+            "draw": 1,
+            "lose": 3,
+            "gf": 12,
+            "ga": 6,
+            "gd": 6,
+            "points": 13
+          }
+        },
+        {
+          "rank": 14,
+          "name": "Puebla",
+          "officialId": "11550",
+          "played": 14,
+          "win": 4,
+          "draw": 4,
+          "lose": 6,
+          "gf": 16,
+          "ga": 21,
+          "gd": -5,
+          "points": 16,
+          "home": {
+            "played": 6,
+            "win": 1,
+            "draw": 3,
+            "lose": 2,
+            "gf": 7,
+            "ga": 10,
+            "gd": -3,
+            "points": 6
+          },
+          "away": {
+            "played": 8,
+            "win": 3,
+            "draw": 1,
+            "lose": 4,
+            "gf": 9,
+            "ga": 11,
+            "gd": -2,
+            "points": 10
+          }
+        },
+        {
+          "rank": 15,
+          "name": "Tigres",
+          "officialId": "16",
+          "played": 14,
+          "win": 3,
+          "draw": 6,
+          "lose": 5,
+          "gf": 15,
+          "ga": 19,
+          "gd": -4,
+          "points": 15,
+          "home": {
+            "played": 6,
+            "win": 3,
+            "draw": 2,
+            "lose": 1,
+            "gf": 9,
+            "ga": 7,
+            "gd": 2,
+            "points": 11
+          },
+          "away": {
+            "played": 8,
+            "win": 0,
+            "draw": 4,
+            "lose": 4,
+            "gf": 6,
+            "ga": 12,
+            "gd": -6,
+            "points": 4
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Atlante",
+          "officialId": "14257",
+          "played": 14,
+          "win": 3,
+          "draw": 5,
+          "lose": 6,
+          "gf": 14,
+          "ga": 20,
+          "gd": -6,
+          "points": 14,
+          "home": {
+            "played": 7,
+            "win": 1,
+            "draw": 3,
+            "lose": 3,
+            "gf": 7,
+            "ga": 10,
+            "gd": -3,
+            "points": 6
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 2,
+            "lose": 3,
+            "gf": 7,
+            "ga": 10,
+            "gd": -3,
+            "points": 8
+          }
+        },
+        {
+          "rank": 17,
+          "name": "Necaxa",
+          "officialId": "29",
+          "played": 14,
+          "win": 2,
+          "draw": 4,
+          "lose": 8,
+          "gf": 16,
+          "ga": 27,
+          "gd": -11,
+          "points": 10,
+          "home": {
+            "played": 8,
+            "win": 2,
+            "draw": 1,
+            "lose": 5,
+            "gf": 9,
+            "ga": 15,
+            "gd": -6,
+            "points": 7
+          },
+          "away": {
+            "played": 6,
+            "win": 0,
+            "draw": 3,
+            "lose": 3,
+            "gf": 7,
+            "ga": 12,
+            "gd": -5,
+            "points": 3
+          }
+        },
+        {
+          "rank": 18,
+          "name": "FC Juárez",
+          "officialId": "11790",
+          "played": 14,
+          "win": 1,
+          "draw": 2,
+          "lose": 11,
+          "gf": 9,
+          "ga": 33,
+          "gd": -24,
+          "points": 5,
+          "home": {
+            "played": 7,
+            "win": 1,
+            "draw": 1,
+            "lose": 5,
+            "gf": 5,
+            "ga": 12,
+            "gd": -7,
+            "points": 4
+          },
+          "away": {
+            "played": 7,
+            "win": 0,
+            "draw": 1,
+            "lose": 6,
+            "gf": 4,
+            "ga": 21,
+            "gd": -17,
+            "points": 1
+          }
+        }
+      ],
+      "scorers": [
+        {
+          "rank": 1,
+          "name": "José Salomón Rondón",
+          "club": "Pachuca",
+          "goals": 13,
+          "minutes": 1168
+        },
+        {
+          "rank": 2,
+          "name": "Henry Josué Martín",
+          "club": "América",
+          "goals": 8,
+          "minutes": 925
+        },
+        {
+          "rank": 3,
+          "name": "Olavio Vieira Dos Santos Junior",
+          "club": "Pumas",
+          "goals": 8,
+          "minutes": 980
+        },
+        {
+          "rank": 4,
+          "name": "Juan Francisco Brunetta",
+          "club": "Tigres",
+          "goals": 8,
+          "minutes": 1116
+        },
+        {
+          "rank": 5,
+          "name": "Federico Sebastián Viñas",
+          "club": "Toluca",
+          "goals": 7,
+          "minutes": 652
+        },
+        {
+          "rank": 6,
+          "name": "Julián Simón Carranza",
+          "club": "Necaxa",
+          "goals": 7,
+          "minutes": 1013
+        },
+        {
+          "rank": 7,
+          "name": "Lucas Ariel Ocampos",
+          "club": "Monterrey",
+          "goals": 6,
+          "minutes": 860
+        },
+        {
+          "rank": 8,
+          "name": "Oscar Eduardo Estupiñan",
+          "club": "FC Juárez",
+          "goals": 6,
+          "minutes": 1103
+        },
+        {
+          "rank": 9,
+          "name": "Miguel Ángel Borja",
+          "club": "América",
+          "goals": 5,
+          "minutes": 241
+        },
+        {
+          "rank": 10,
+          "name": "Paul Brian Rodríguez",
+          "club": "América",
+          "goals": 5,
+          "minutes": 690
+        },
+        {
+          "rank": 11,
+          "name": "Gabriel Mathias Fernández",
+          "club": "Cruz Azul",
+          "goals": 5,
+          "minutes": 601
+        },
+        {
+          "rank": 12,
+          "name": "Nicolás Alejandro Ibáñez",
+          "club": "Cruz Azul",
+          "goals": 5,
+          "minutes": 892
+        },
+        {
+          "rank": 13,
+          "name": "Ricardo Marín",
+          "club": "Guadalajara",
+          "goals": 5,
+          "minutes": 868
+        },
+        {
+          "rank": 14,
+          "name": "Roberto Carlos Alvarado",
+          "club": "Guadalajara",
+          "goals": 5,
+          "minutes": 1169
+        },
+        {
+          "rank": 15,
+          "name": "Luis Andre Leite",
+          "club": "Atlas",
+          "goals": 5,
+          "minutes": 989
+        },
+        {
+          "rank": 16,
+          "name": "José Alfonso Alvarado",
+          "club": "León",
+          "goals": 5,
+          "minutes": 494
+        },
+        {
+          "rank": 17,
+          "name": "Diego Martín Rossi",
+          "club": "Monterrey",
+          "goals": 5,
+          "minutes": 838
+        },
+        {
+          "rank": 18,
+          "name": "Gilberto Rafael Mora",
+          "club": "Tijuana",
+          "goals": 5,
+          "minutes": 496
+        },
+        {
+          "rank": 19,
+          "name": "Santiago Damian Homenchenko",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 5,
+          "minutes": 990
+        },
+        {
+          "rank": 20,
+          "name": "Ali Ávila",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 5,
+          "minutes": 1151
+        },
+        {
+          "rank": 21,
+          "name": "Tahiel Adrián Jiménez",
+          "club": "Santos Laguna",
+          "goals": 5,
+          "minutes": 274
+        },
+        {
+          "rank": 22,
+          "name": "Andrés Anarbol Montaño",
+          "club": "Cruz Azul",
+          "goals": 4,
+          "minutes": 375
+        },
+        {
+          "rank": 23,
+          "name": "Florian Gonzalo De Jesús Monzon",
+          "club": "Atlas",
+          "goals": 4,
+          "minutes": 952
+        },
+        {
+          "rank": 24,
+          "name": "Joao Paulo Dias",
+          "club": "Toluca",
+          "goals": 4,
+          "minutes": 590
+        },
+        {
+          "rank": 25,
+          "name": "Helio Junio Nunes",
+          "club": "Toluca",
+          "goals": 4,
+          "minutes": 808
+        },
+        {
+          "rank": 26,
+          "name": "Diber Armando Cambindo",
+          "club": "León",
+          "goals": 4,
+          "minutes": 798
+        },
+        {
+          "rank": 27,
+          "name": "Daniel Felipe Arcila",
+          "club": "León",
+          "goals": 4,
+          "minutes": 927
+        },
+        {
+          "rank": 28,
+          "name": "Hugo Jean- Marc M Cuypers",
+          "club": "Monterrey",
+          "goals": 4,
+          "minutes": 892
+        },
+        {
+          "rank": 29,
+          "name": "José Ignacio Rivero",
+          "club": "Tijuana",
+          "goals": 4,
+          "minutes": 581
+        },
+        {
+          "rank": 30,
+          "name": "Mourad Daoudi",
+          "club": "Tijuana",
+          "goals": 4,
+          "minutes": 720
+        },
+        {
+          "rank": 31,
+          "name": "Mateo Agustin Coronel",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 4,
+          "minutes": 945
+        },
+        {
+          "rank": 32,
+          "name": "Rafael Nicolas Llorente",
+          "club": "Atlético de San Luis",
+          "goals": 4,
+          "minutes": 1078
+        },
+        {
+          "rank": 33,
+          "name": "Robert Osmar Morales",
+          "club": "Pumas",
+          "goals": 4,
+          "minutes": 1154
+        },
+        {
+          "rank": 34,
+          "name": "Oscar Andrés Perea",
+          "club": "América",
+          "goals": 3,
+          "minutes": 321
+        },
+        {
+          "rank": 35,
+          "name": "Osinachi Christian Ebere",
+          "club": "Cruz Azul",
+          "goals": 3,
+          "minutes": 408
+        },
+        {
+          "rank": 36,
+          "name": "Ángel Jeremy Márquez",
+          "club": "Cruz Azul",
+          "goals": 3,
+          "minutes": 878
+        },
+        {
+          "rank": 37,
+          "name": "Agustín Palavecino",
+          "club": "Cruz Azul",
+          "goals": 3,
+          "minutes": 950
+        },
+        {
+          "rank": 38,
+          "name": "Santiago Sandoval",
+          "club": "Guadalajara",
+          "goals": 3,
+          "minutes": 715
+        },
+        {
+          "rank": 39,
+          "name": "Ryan Yacine Mmaee",
+          "club": "Atlas",
+          "goals": 3,
+          "minutes": 693
+        },
+        {
+          "rank": 40,
+          "name": "Ernesto Alexis Vega",
+          "club": "Toluca",
+          "goals": 3,
+          "minutes": 789
+        },
+        {
+          "rank": 41,
+          "name": "Ismael Díaz De León",
+          "club": "León",
+          "goals": 3,
+          "minutes": 637
+        },
+        {
+          "rank": 42,
+          "name": "Elias Manoel Alves De Paula",
+          "club": "Tijuana",
+          "goals": 3,
+          "minutes": 141
+        },
+        {
+          "rank": 43,
+          "name": "Eduardo Daniel Aguirre",
+          "club": "Santos Laguna",
+          "goals": 3,
+          "minutes": 556
+        },
+        {
+          "rank": 44,
+          "name": "Ezequiel Eduardo Bullaude",
+          "club": "Santos Laguna",
+          "goals": 3,
+          "minutes": 1166
+        },
+        {
+          "rank": 45,
+          "name": "David Rodríguez",
+          "club": "Atlético de San Luis",
+          "goals": 3,
+          "minutes": 1081
+        },
+        {
+          "rank": 46,
+          "name": "Sebastien Antoine Luc Salles-lamonge",
+          "club": "Atlético de San Luis",
+          "goals": 3,
+          "minutes": 1223
+        },
+        {
+          "rank": 47,
+          "name": "Eduardo Mustre",
+          "club": "Puebla",
+          "goals": 3,
+          "minutes": 498
+        },
+        {
+          "rank": 48,
+          "name": "Rodrigo Sebastián Aguirre",
+          "club": "Tigres",
+          "goals": 3,
+          "minutes": 852
+        },
+        {
+          "rank": 49,
+          "name": "Luis Ángel Calzadilla",
+          "club": "Atlante",
+          "goals": 3,
+          "minutes": 1082
+        },
+        {
+          "rank": 50,
+          "name": "Owen De Jesús González",
+          "club": "Necaxa",
+          "goals": 3,
+          "minutes": 553
+        },
+        {
+          "rank": 51,
+          "name": "Erick Daniel Sánchez",
+          "club": "América",
+          "goals": 2,
+          "minutes": 923
+        },
+        {
+          "rank": 52,
+          "name": "José Antonio Paradela",
+          "club": "Cruz Azul",
+          "goals": 2,
+          "minutes": 746
+        },
+        {
+          "rank": 53,
+          "name": "Bryan Alonso González",
+          "club": "Guadalajara",
+          "goals": 2,
+          "minutes": 511
+        },
+        {
+          "rank": 54,
+          "name": "José Luis Martín",
+          "club": "Atlas",
+          "goals": 2,
+          "minutes": 135
+        },
+        {
+          "rank": 55,
+          "name": "Kevin Andrés Zenón",
+          "club": "Atlas",
+          "goals": 2,
+          "minutes": 402
+        },
+        {
+          "rank": 56,
+          "name": "Luis Henrique De Barros",
+          "club": "Atlas",
+          "goals": 2,
+          "minutes": 519
+        },
+        {
+          "rank": 57,
+          "name": "Edgar Zaldivar",
+          "club": "Atlas",
+          "goals": 2,
+          "minutes": 611
+        },
+        {
+          "rank": 58,
+          "name": "Manuel Vicente Capasso",
+          "club": "Atlas",
+          "goals": 2,
+          "minutes": 821
+        },
+        {
+          "rank": 59,
+          "name": "Jordi Cortizo",
+          "club": "León",
+          "goals": 2,
+          "minutes": 702
+        },
+        {
+          "rank": 60,
+          "name": "Roberto Carlos de la Rosa",
+          "club": "Monterrey",
+          "goals": 2,
+          "minutes": 188
+        },
+        {
+          "rank": 61,
+          "name": "Jesús Manuel Corona",
+          "club": "Monterrey",
+          "goals": 2,
+          "minutes": 726
+        },
+        {
+          "rank": 62,
+          "name": "Esteban Lozano",
+          "club": "Santos Laguna",
+          "goals": 2,
+          "minutes": 347
+        },
+        {
+          "rank": 63,
+          "name": "Francisco José Villalba",
+          "club": "Santos Laguna",
+          "goals": 2,
+          "minutes": 981
+        },
+        {
+          "rank": 64,
+          "name": "Felipe Andrés Mora",
+          "club": "Atlético de San Luis",
+          "goals": 2,
+          "minutes": 540
+        },
+        {
+          "rank": 65,
+          "name": "Oscar Uriel Macías",
+          "club": "Atlético de San Luis",
+          "goals": 2,
+          "minutes": 1141
+        },
+        {
+          "rank": 66,
+          "name": "Alán Ernesto Bautista",
+          "club": "Pachuca",
+          "goals": 2,
+          "minutes": 704
+        },
+        {
+          "rank": 67,
+          "name": "Oussama Idrissi",
+          "club": "Pachuca",
+          "goals": 2,
+          "minutes": 1005
+        },
+        {
+          "rank": 68,
+          "name": "Mathías Adrian Tomas",
+          "club": "Puebla",
+          "goals": 2,
+          "minutes": 524
+        },
+        {
+          "rank": 69,
+          "name": "Facundo Ezequiel Almada",
+          "club": "Puebla",
+          "goals": 2,
+          "minutes": 1260
+        },
+        {
+          "rank": 70,
+          "name": "Guillermo Martínez",
+          "club": "Tigres",
+          "goals": 2,
+          "minutes": 354
+        },
+        {
+          "rank": 71,
+          "name": "Martin Nicolas Sarrafiore",
+          "club": "Atlante",
+          "goals": 2,
+          "minutes": 858
+        },
+        {
+          "rank": 72,
+          "name": "Luis Fernando Puente",
+          "club": "Atlante",
+          "goals": 2,
+          "minutes": 1000
+        },
+        {
+          "rank": 73,
+          "name": "Eugenio Pizzuto",
+          "club": "Atlante",
+          "goals": 2,
+          "minutes": 1135
+        },
+        {
+          "rank": 74,
+          "name": "Jhojan Esmaider Julio Palacios",
+          "club": "Atlante",
+          "goals": 2,
+          "minutes": 1221
+        },
+        {
+          "rank": 75,
+          "name": "Juan David Valencia",
+          "club": "Necaxa",
+          "goals": 2,
+          "minutes": 336
+        },
+        {
+          "rank": 76,
+          "name": "Matias Roman Espindola",
+          "club": "Necaxa",
+          "goals": 2,
+          "minutes": 613
+        },
+        {
+          "rank": 77,
+          "name": "Alejandro Cárdenas",
+          "club": "América",
+          "goals": 1,
+          "minutes": 140
+        },
+        {
+          "rank": 78,
+          "name": "Diego Osvaldo Arriaga",
+          "club": "América",
+          "goals": 1,
+          "minutes": 169
+        },
+        {
+          "rank": 79,
+          "name": "Ícaro Geovane Da Conceição",
+          "club": "América",
+          "goals": 1,
+          "minutes": 278
+        },
+        {
+          "rank": 80,
+          "name": "Carlos Álvarez",
+          "club": "América",
+          "goals": 1,
+          "minutes": 289
+        },
+        {
+          "rank": 81,
+          "name": "Santiago Ignacio Bueno",
+          "club": "América",
+          "goals": 1,
+          "minutes": 360
+        },
+        {
+          "rank": 82,
+          "name": "Alejandro Zendejas",
+          "club": "América",
+          "goals": 1,
+          "minutes": 388
+        },
+        {
+          "rank": 83,
+          "name": "Isaías Violante",
+          "club": "América",
+          "goals": 1,
+          "minutes": 490
+        },
+        {
+          "rank": 84,
+          "name": "Kevin Nahin Álvarez",
+          "club": "América",
+          "goals": 1,
+          "minutes": 585
+        },
+        {
+          "rank": 85,
+          "name": "Raphael Cavalcante",
+          "club": "América",
+          "goals": 1,
+          "minutes": 589
+        },
+        {
+          "rank": 86,
+          "name": "Cristian Alexis Borja",
+          "club": "América",
+          "goals": 1,
+          "minutes": 605
+        },
+        {
+          "rank": 87,
+          "name": "Rogelio Andrés González",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 306
+        },
+        {
+          "rank": 88,
+          "name": "Luka Romero",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 505
+        },
+        {
+          "rank": 89,
+          "name": "Willer Emilio Ditta",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 833
+        },
+        {
+          "rank": 90,
+          "name": "Erik Antonio Lira",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 838
+        },
+        {
+          "rank": 91,
+          "name": "Jesús Gilberto Orozco",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 954
+        },
+        {
+          "rank": 92,
+          "name": "Carlos Alberto Rodríguez",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 1035
+        },
+        {
+          "rank": 93,
+          "name": "Omar Antonio Campos",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 1085
+        },
+        {
+          "rank": 94,
+          "name": "Jordan Carrillo",
+          "club": "Guadalajara",
+          "goals": 1,
+          "minutes": 344
+        },
+        {
+          "rank": 95,
+          "name": "Ángel Baltazar Sepúlveda",
+          "club": "Guadalajara",
+          "goals": 1,
+          "minutes": 430
+        },
+        {
+          "rank": 96,
+          "name": "Richard Ledezma",
+          "club": "Guadalajara",
+          "goals": 1,
+          "minutes": 684
+        },
+        {
+          "rank": 97,
+          "name": "Diego Campillo",
+          "club": "Guadalajara",
+          "goals": 1,
+          "minutes": 1017
+        },
+        {
+          "rank": 98,
+          "name": "Aldo Paúl Rocha",
+          "club": "Atlas",
+          "goals": 1,
+          "minutes": 329
+        },
+        {
+          "rank": 99,
+          "name": "Arturo Alfonso González",
+          "club": "Atlas",
+          "goals": 1,
+          "minutes": 592
+        },
+        {
+          "rank": 100,
+          "name": "Elías Enrique Montiel",
+          "club": "Atlas",
+          "goals": 1,
+          "minutes": 1010
+        },
+        {
+          "rank": 101,
+          "name": "Edgar Iván López",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 58
+        },
+        {
+          "rank": 102,
+          "name": "Oswaldo Michel Virgen",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 82
+        },
+        {
+          "rank": 103,
+          "name": "Erick Gabriel Gutiérrez",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 466
+        },
+        {
+          "rank": 104,
+          "name": "Jesús Ricardo Angulo",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 598
+        },
+        {
+          "rank": 105,
+          "name": "Jorge Roberto Díaz",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 628
+        },
+        {
+          "rank": 106,
+          "name": "Everardo López",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 766
+        },
+        {
+          "rank": 107,
+          "name": "Jesús Daniel Gallardo",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 880
+        },
+        {
+          "rank": 108,
+          "name": "Juan Pablo Domínguez",
+          "club": "León",
+          "goals": 1,
+          "minutes": 315
+        },
+        {
+          "rank": 109,
+          "name": "Iván Jared Moreno",
+          "club": "León",
+          "goals": 1,
+          "minutes": 1008
+        },
+        {
+          "rank": 110,
+          "name": "Jorge Agustin Rodriguez",
+          "club": "Monterrey",
+          "goals": 1,
+          "minutes": 386
+        },
+        {
+          "rank": 111,
+          "name": "César Garza",
+          "club": "Monterrey",
+          "goals": 1,
+          "minutes": 471
+        },
+        {
+          "rank": 112,
+          "name": "Luca Nicolas Orellano",
+          "club": "Monterrey",
+          "goals": 1,
+          "minutes": 685
+        },
+        {
+          "rank": 113,
+          "name": "Orbelín Pineda",
+          "club": "Monterrey",
+          "goals": 1,
+          "minutes": 812
+        },
+        {
+          "rank": 114,
+          "name": "Francisco Agustín González",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 445
+        },
+        {
+          "rank": 115,
+          "name": "Jonathan Yael Padilla",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 579
+        },
+        {
+          "rank": 116,
+          "name": "Ramiro Árciga",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 891
+        },
+        {
+          "rank": 117,
+          "name": "Jesús Alejandro Gómez",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 1088
+        },
+        {
+          "rank": 118,
+          "name": "Adonis Stalin Preciado",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 1093
+        },
+        {
+          "rank": 119,
+          "name": "Denilson Saaid Muñoz",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 176
+        },
+        {
+          "rank": 120,
+          "name": "Iker Benito",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 442
+        },
+        {
+          "rank": 121,
+          "name": "Carlo Adriano García",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 1074
+        },
+        {
+          "rank": 122,
+          "name": "Javier Güemez",
+          "club": "Santos Laguna",
+          "goals": 1,
+          "minutes": 74
+        },
+        {
+          "rank": 123,
+          "name": "Lucas Gabriel Di Yorio",
+          "club": "Santos Laguna",
+          "goals": 1,
+          "minutes": 153
+        },
+        {
+          "rank": 124,
+          "name": "Kevin Alexander Palacios",
+          "club": "Santos Laguna",
+          "goals": 1,
+          "minutes": 406
+        },
+        {
+          "rank": 125,
+          "name": "Franco Emanuel Pardo",
+          "club": "Santos Laguna",
+          "goals": 1,
+          "minutes": 1148
+        },
+        {
+          "rank": 126,
+          "name": "Luis Ronaldo Nájera",
+          "club": "Atlético de San Luis",
+          "goals": 1,
+          "minutes": 130
+        },
+        {
+          "rank": 127,
+          "name": "Benjamín Ignacio Galdames",
+          "club": "Atlético de San Luis",
+          "goals": 1,
+          "minutes": 180
+        },
+        {
+          "rank": 128,
+          "name": "Eduardo Águila",
+          "club": "Atlético de San Luis",
+          "goals": 1,
+          "minutes": 1260
+        },
+        {
+          "rank": 129,
+          "name": "Francisco Sebastián Córdova",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 178
+        },
+        {
+          "rank": 130,
+          "name": "Ángel Amhed Azuaje",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 264
+        },
+        {
+          "rank": 131,
+          "name": "César Saúl Huerta",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 328
+        },
+        {
+          "rank": 132,
+          "name": "Luciano Ramón Herrera",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 543
+        },
+        {
+          "rank": 133,
+          "name": "Víctor Manuel Arteaga",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 872
+        },
+        {
+          "rank": 134,
+          "name": "Pedro Jeampierre Vite",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 983
+        },
+        {
+          "rank": 135,
+          "name": "Rodrigo López",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 1196
+        },
+        {
+          "rank": 136,
+          "name": "Robert Kenedy Nunes",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 434
+        },
+        {
+          "rank": 137,
+          "name": "Francisco Eduardo Venegas",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 979
+        },
+        {
+          "rank": 138,
+          "name": "Eduardo Gabriel Dos Santos",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 1111
+        },
+        {
+          "rank": 139,
+          "name": "Carlos Agustín Moreno",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 1260
+        },
+        {
+          "rank": 140,
+          "name": "Eduardo Alonso Armenta",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 151
+        },
+        {
+          "rank": 141,
+          "name": "Luifer Enrique Hernández",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 363
+        },
+        {
+          "rank": 142,
+          "name": "Omar Fernando Moreno",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 409
+        },
+        {
+          "rank": 143,
+          "name": "Ignacio Daniel Maestro",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 422
+        },
+        {
+          "rank": 144,
+          "name": "Carlos Alberto Baltazar",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 566
+        },
+        {
+          "rank": 145,
+          "name": "Kevin Andrés Velasco",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 591
+        },
+        {
+          "rank": 146,
+          "name": "Fernando Monárrez",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 1149
+        },
+        {
+          "rank": 147,
+          "name": "Jonathan Ozziel Herrera",
+          "club": "Tigres",
+          "goals": 1,
+          "minutes": 461
+        },
+        {
+          "rank": 148,
+          "name": "Emiliano Gómez",
+          "club": "Tigres",
+          "goals": 1,
+          "minutes": 565
+        },
+        {
+          "rank": 149,
+          "name": "Diego Alexander Sánchez",
+          "club": "Tigres",
+          "goals": 1,
+          "minutes": 737
+        },
+        {
+          "rank": 150,
+          "name": "Fernando Gorriarán",
+          "club": "Tigres",
+          "goals": 1,
+          "minutes": 1150
+        },
+        {
+          "rank": 151,
+          "name": "Juan Nicólas Carrera",
+          "club": "Atlante",
+          "goals": 1,
+          "minutes": 1004
+        },
+        {
+          "rank": 152,
+          "name": "Eduardo Santiago Tercero",
+          "club": "Atlante",
+          "goals": 1,
+          "minutes": 1188
+        },
+        {
+          "rank": 153,
+          "name": "Walter Alberto Portales",
+          "club": "Atlante",
+          "goals": 1,
+          "minutes": 1198
+        },
+        {
+          "rank": 154,
+          "name": "Miguel Misael Pedroza",
+          "club": "Necaxa",
+          "goals": 1,
+          "minutes": 75
+        },
+        {
+          "rank": 155,
+          "name": "Miguel Emilio Rodríguez",
+          "club": "Necaxa",
+          "goals": 1,
+          "minutes": 690
+        },
+        {
+          "rank": 156,
+          "name": "Luca Leovino Martínez",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 203
+        },
+        {
+          "rank": 157,
+          "name": "Rodrigo Dourado",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 550
+        },
+        {
+          "rank": 158,
+          "name": "Jose Luis Rodriguez",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 997
+        }
+      ],
+      "matches": [
+        {
+          "officialMatchId": "155068",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "30/10",
+          "time": "19:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Club Atlético de San Luis",
+              "officialId": "11220"
+            },
+            {
+              "side": "visit",
+              "name": "Atlas",
+              "officialId": "10445"
+            }
+          ],
+          "venue": "Libertad Financiera",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155068/eyJpZENsdWJsb2NhbCI6IjExMjIwIiwiaWRDbHVidmlzaXRhIjoiMTA0NDUiLCJpZFBhcnRpZG8iOiIxNTUwNjgifQ==/minuto-a-minuto-club-atletico-de-san-luis-vs-atlas-jornada-15-estadio-libertad-financiera-nd"
+        },
+        {
+          "officialMatchId": "155069",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "30/10",
+          "time": "19:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "FC Juárez",
+              "officialId": "11790"
+            },
+            {
+              "side": "visit",
+              "name": "Gallos Blancos de Querétaro",
+              "officialId": "13668"
+            }
+          ],
+          "venue": "Olímpico Benito Juárez",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155069/eyJpZENsdWJsb2NhbCI6IjExNzkwIiwiaWRDbHVidmlzaXRhIjoiMTM2NjgiLCJpZFBhcnRpZG8iOiIxNTUwNjkifQ==/minuto-a-minuto-fc-juarez-vs-gallos-blancos-de-queretaro-jornada-15-estadio-olimpico-benito-juarez-nd"
+        },
+        {
+          "officialMatchId": "155071",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "30/10",
+          "time": "21:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Puebla F.C.",
+              "officialId": "11550"
+            },
+            {
+              "side": "visit",
+              "name": "Universidad Nacional",
+              "officialId": "18"
+            }
+          ],
+          "venue": "Cuauhtémoc",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155071/eyJpZENsdWJsb2NhbCI6IjExNTUwIiwiaWRDbHVidmlzaXRhIjoiMTgiLCJpZFBhcnRpZG8iOiIxNTUwNzEifQ==/minuto-a-minuto-puebla-fc-vs-universidad-nacional-jornada-15-estadio-cuauhtemoc-nd"
+        },
+        {
+          "officialMatchId": "155073",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "17:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Pachuca",
+              "officialId": "11"
+            },
+            {
+              "side": "visit",
+              "name": "Tigres de la U.A.N.L.",
+              "officialId": "16"
+            }
+          ],
+          "venue": "Hidalgo",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155073/eyJpZENsdWJsb2NhbCI6IjExIiwiaWRDbHVidmlzaXRhIjoiMTYiLCJpZFBhcnRpZG8iOiIxNTUwNzMifQ==/minuto-a-minuto-pachuca-vs-tigres-de-la-uanl-jornada-15-estadio-hidalgo-nd"
+        },
+        {
+          "officialMatchId": "155075",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "19:05 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Monterrey",
+              "officialId": "14"
+            },
+            {
+              "side": "visit",
+              "name": "Tijuana",
+              "officialId": "5"
+            }
+          ],
+          "venue": "Estadio BBVA",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155075/eyJpZENsdWJsb2NhbCI6IjE0IiwiaWRDbHVidmlzaXRhIjoiNSIsImlkUGFydGlkbyI6IjE1NTA3NSJ9/minuto-a-minuto-monterrey-vs-tijuana-jornada-15-estadio-bbva-nd"
+        },
+        {
+          "officialMatchId": "155074",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "19:07 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Guadalajara",
+              "officialId": "7"
+            },
+            {
+              "side": "visit",
+              "name": "Atlante",
+              "officialId": "14257"
+            }
+          ],
+          "venue": "Estadio AKRON",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155074/eyJpZENsdWJsb2NhbCI6IjciLCJpZENsdWJ2aXNpdGEiOiIxNDI1NyIsImlkUGFydGlkbyI6IjE1NTA3NCJ9/minuto-a-minuto-guadalajara-vs-atlante-jornada-15-estadio-akron-nd"
+        },
+        {
+          "officialMatchId": "155076",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "21:10 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "América",
+              "officialId": "1"
+            },
+            {
+              "side": "visit",
+              "name": "Toluca",
+              "officialId": "17"
+            }
+          ],
+          "venue": "Banorte",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155076/eyJpZENsdWJsb2NhbCI6IjEiLCJpZENsdWJ2aXNpdGEiOiIxNyIsImlkUGFydGlkbyI6IjE1NTA3NiJ9/minuto-a-minuto-america-vs-toluca-jornada-15-estadio-banorte-nd"
+        },
+        {
+          "officialMatchId": "155078",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "01/11",
+          "time": "17:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Santos Laguna",
+              "officialId": "14102"
+            },
+            {
+              "side": "visit",
+              "name": "Necaxa",
+              "officialId": "29"
+            }
+          ],
+          "venue": "TSM Corona",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155078/eyJpZENsdWJsb2NhbCI6IjE0MTAyIiwiaWRDbHVidmlzaXRhIjoiMjkiLCJpZFBhcnRpZG8iOiIxNTUwNzgifQ==/minuto-a-minuto-santos-laguna-vs-necaxa-jornada-15-estadio-tsm-corona-nd"
+        },
+        {
+          "officialMatchId": "155079",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "01/11",
+          "time": "19:10 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Cruz Azul",
+              "officialId": "12566"
+            },
+            {
+              "side": "visit",
+              "name": "León",
+              "officialId": "9"
+            }
+          ],
+          "venue": "Banorte",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155079/eyJpZENsdWJsb2NhbCI6IjEyNTY2IiwiaWRDbHVidmlzaXRhIjoiOSIsImlkUGFydGlkbyI6IjE1NTA3OSJ9/minuto-a-minuto-cruz-azul-vs-leon-jornada-15-estadio-banorte-nd"
+        },
+        {
+          "officialMatchId": "155080",
+          "round": "Jornada 7",
+          "status": "Por Jugar",
+          "date": "28/10",
+          "time": "21:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "América",
+              "officialId": "1"
+            },
+            {
+              "side": "visit",
+              "name": "Tijuana",
+              "officialId": "5"
+            }
+          ],
+          "venue": "Banorte",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155080/eyJpZENsdWJsb2NhbCI6IjEiLCJpZENsdWJ2aXNpdGEiOiI1IiwiaWRQYXJ0aWRvIjoiMTU1MDgwIn0=/minuto-a-minuto--vs---estadio--"
+        },
+        {
+          "officialMatchId": "155072",
+          "round": "Jornada 7",
+          "status": "Por Jugar",
+          "date": "14/11",
+          "time": "17:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "officialId": "13668"
+            },
+            {
+              "side": "visit",
+              "name": "Monterrey",
+              "officialId": "14"
+            }
+          ],
+          "venue": "La Corregidora",
+          "source": "https://ligamx.net/",
+          "matchUrl": "cancha/mxm/155072/eyJpZENsdWJsb2NhbCI6IjEzNjY4IiwiaWRDbHVidmlzaXRhIjoiMTQiLCJpZFBhcnRpZG8iOiIxNTUwNzIifQ==/minuto-a-minuto--vs---estadio--"
+        }
+      ]
+    },
+    "women": {
+      "url": "https://ligafemenil.mx/",
+      "observedAt": "2026-10-27",
+      "sha256": "7090057997d31afab6498f5374b8e5c3efee41f009f6502df0703d55f7467970",
+      "standings": [],
+      "groups": [
+        {
+          "group": "A",
+          "rank": 1,
+          "name": "Rayadas",
+          "officialId": "11185",
+          "played": 12,
+          "gd": 27,
+          "points": 31,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 2,
+          "name": "Tigres",
+          "officialId": "11186",
+          "played": 12,
+          "gd": 24,
+          "points": 29,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 3,
+          "name": "FC Juárez",
+          "officialId": "11795",
+          "played": 12,
+          "gd": 9,
+          "points": 27,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 4,
+          "name": "Toluca",
+          "officialId": "11187",
+          "played": 12,
+          "gd": 10,
+          "points": 26,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 5,
+          "name": "León",
+          "officialId": "11243",
+          "played": 12,
+          "gd": 1,
+          "points": 19,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 6,
+          "name": "Santos Laguna Femenil",
+          "officialId": "13712",
+          "played": 12,
+          "gd": -8,
+          "points": 16,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 7,
+          "name": "Cruz Azul",
+          "officialId": "11181",
+          "played": 12,
+          "gd": -10,
+          "points": 15,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 8,
+          "name": "Atlante",
+          "officialId": "14274",
+          "played": 12,
+          "gd": -10,
+          "points": 7,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "A",
+          "rank": 9,
+          "name": "Gallos Blancos de Querétaro",
+          "officialId": "13873",
+          "played": 12,
+          "gd": -15,
+          "points": 6,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 1,
+          "name": "América",
+          "officialId": "11191",
+          "played": 12,
+          "gd": 42,
+          "points": 31,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 2,
+          "name": "Guadalajara",
+          "officialId": "11182",
+          "played": 12,
+          "gd": 18,
+          "points": 27,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 3,
+          "name": "Atlético de San Luis",
+          "officialId": "11778",
+          "played": 12,
+          "gd": -1,
+          "points": 19,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 4,
+          "name": "Pumas",
+          "officialId": "11188",
+          "played": 12,
+          "gd": 2,
+          "points": 17,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 5,
+          "name": "Atlas Femenil",
+          "officialId": "13711",
+          "played": 12,
+          "gd": -7,
+          "points": 16,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 6,
+          "name": "Pachuca",
+          "officialId": "11184",
+          "played": 12,
+          "gd": 3,
+          "points": 13,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 7,
+          "name": "Tijuana",
+          "officialId": "11180",
+          "played": 12,
+          "gd": -11,
+          "points": 11,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 8,
+          "name": "Puebla",
+          "officialId": "11543",
+          "played": 12,
+          "gd": -27,
+          "points": 4,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        },
+        {
+          "group": "B",
+          "rank": 9,
+          "name": "Necaxa",
+          "officialId": "11189",
+          "played": 12,
+          "gd": -47,
+          "points": 0,
+          "win": null,
+          "draw": null,
+          "lose": null,
+          "gf": null,
+          "ga": null
+        }
+      ],
+      "scorers": [
+        {
+          "rank": 1,
+          "name": "Geyse Da Silva",
+          "club": "América",
+          "goals": 20,
+          "minutes": 963
+        },
+        {
+          "rank": 2,
+          "name": "Enyerliannys Higuera",
+          "club": "Atlético de San Luis",
+          "goals": 14,
+          "minutes": 1032
+        },
+        {
+          "rank": 3,
+          "name": "Chrestinah Thembi Kgatlana",
+          "club": "Tigres",
+          "goals": 10,
+          "minutes": 679
+        },
+        {
+          "rank": 4,
+          "name": "Eugenie Anne Claudine Le Sommer",
+          "club": "Toluca",
+          "goals": 10,
+          "minutes": 974
+        },
+        {
+          "rank": 5,
+          "name": "Lucía García",
+          "club": "Rayadas",
+          "goals": 9,
+          "minutes": 758
+        },
+        {
+          "rank": 6,
+          "name": "Stephanie Mariana Ribeiro",
+          "club": "Pumas",
+          "goals": 9,
+          "minutes": 930
+        },
+        {
+          "rank": 7,
+          "name": "Aisha Keshy Solórzano",
+          "club": "FC Juárez",
+          "goals": 8,
+          "minutes": 1011
+        },
+        {
+          "rank": 8,
+          "name": "Irene Guerrero",
+          "club": "América",
+          "goals": 7,
+          "minutes": 726
+        },
+        {
+          "rank": 9,
+          "name": "Diana Rosario Ordoñez",
+          "club": "Tigres",
+          "goals": 7,
+          "minutes": 732
+        },
+        {
+          "rank": 10,
+          "name": "Maricarmen Reyes",
+          "club": "Tigres",
+          "goals": 7,
+          "minutes": 775
+        },
+        {
+          "rank": 11,
+          "name": "Alicia Cervantes",
+          "club": "Guadalajara",
+          "goals": 7,
+          "minutes": 991
+        },
+        {
+          "rank": 12,
+          "name": "Verónica Charlyn Corral",
+          "club": "Pachuca",
+          "goals": 7,
+          "minutes": 1020
+        },
+        {
+          "rank": 13,
+          "name": "Priscila Flor Da Silva",
+          "club": "América",
+          "goals": 6,
+          "minutes": 610
+        },
+        {
+          "rank": 14,
+          "name": "Aerial Lynndonna Chavarin",
+          "club": "Rayadas",
+          "goals": 6,
+          "minutes": 536
+        },
+        {
+          "rank": 15,
+          "name": "Jermaine Seoposenwe",
+          "club": "Rayadas",
+          "goals": 6,
+          "minutes": 866
+        },
+        {
+          "rank": 16,
+          "name": "Kader Hancar",
+          "club": "Tijuana",
+          "goals": 6,
+          "minutes": 952
+        },
+        {
+          "rank": 17,
+          "name": "Angelique Montserrat Saldivar",
+          "club": "América",
+          "goals": 5,
+          "minutes": 378
+        },
+        {
+          "rank": 18,
+          "name": "Diana Laura García",
+          "club": "Rayadas",
+          "goals": 5,
+          "minutes": 855
+        },
+        {
+          "rank": 19,
+          "name": "Denise Castro",
+          "club": "Guadalajara",
+          "goals": 5,
+          "minutes": 531
+        },
+        {
+          "rank": 20,
+          "name": "Nayely Nahomi Bolaños",
+          "club": "León",
+          "goals": 5,
+          "minutes": 945
+        },
+        {
+          "rank": 21,
+          "name": "Scarlett Nefer Camberos",
+          "club": "América",
+          "goals": 4,
+          "minutes": 892
+        },
+        {
+          "rank": 22,
+          "name": "Valeria Del Campo",
+          "club": "Rayadas",
+          "goals": 4,
+          "minutes": 929
+        },
+        {
+          "rank": 23,
+          "name": "Joseline Montoya",
+          "club": "Guadalajara",
+          "goals": 4,
+          "minutes": 543
+        },
+        {
+          "rank": 24,
+          "name": "Jasmine Alexis Casarez",
+          "club": "Guadalajara",
+          "goals": 4,
+          "minutes": 949
+        },
+        {
+          "rank": 25,
+          "name": "Amandine Henry",
+          "club": "Toluca",
+          "goals": 4,
+          "minutes": 876
+        },
+        {
+          "rank": 26,
+          "name": "Rebeca Ivonne Contreras",
+          "club": "Atlético de San Luis",
+          "goals": 4,
+          "minutes": 956
+        },
+        {
+          "rank": 27,
+          "name": "Aitana Martinez",
+          "club": "Atlas Femenil",
+          "goals": 4,
+          "minutes": 658
+        },
+        {
+          "rank": 28,
+          "name": "Daniela Calderón",
+          "club": "Cruz Azul",
+          "goals": 4,
+          "minutes": 754
+        },
+        {
+          "rank": 29,
+          "name": "Ana Lucia Martínez",
+          "club": "Cruz Azul",
+          "goals": 4,
+          "minutes": 927
+        },
+        {
+          "rank": 30,
+          "name": "Trudi Sudan Carter",
+          "club": "Tijuana",
+          "goals": 4,
+          "minutes": 979
+        },
+        {
+          "rank": 31,
+          "name": "Yoselyn Abigail López",
+          "club": "Puebla",
+          "goals": 4,
+          "minutes": 766
+        },
+        {
+          "rank": 32,
+          "name": "Gabriela Antonia García",
+          "club": "América",
+          "goals": 3,
+          "minutes": 927
+        },
+        {
+          "rank": 33,
+          "name": "Marcela Restrepo",
+          "club": "Rayadas",
+          "goals": 3,
+          "minutes": 914
+        },
+        {
+          "rank": 34,
+          "name": "Alexia Fernanda Delgado",
+          "club": "Tigres",
+          "goals": 3,
+          "minutes": 861
+        },
+        {
+          "rank": 35,
+          "name": "Manuela Pavi",
+          "club": "Toluca",
+          "goals": 3,
+          "minutes": 159
+        },
+        {
+          "rank": 36,
+          "name": "Priscila Chinchilla",
+          "club": "Pumas",
+          "goals": 3,
+          "minutes": 1020
+        },
+        {
+          "rank": 37,
+          "name": "Nayeli Isela Diaz",
+          "club": "Santos Laguna Femenil",
+          "goals": 3,
+          "minutes": 420
+        },
+        {
+          "rank": 38,
+          "name": "Enekia Kasonga Lunyamila",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 3,
+          "minutes": 471
+        },
+        {
+          "rank": 39,
+          "name": "Brina Laine Micheels",
+          "club": "Puebla",
+          "goals": 3,
+          "minutes": 571
+        },
+        {
+          "rank": 40,
+          "name": "Alexa Soto",
+          "club": "América",
+          "goals": 2,
+          "minutes": 292
+        },
+        {
+          "rank": 41,
+          "name": "Jana Alexandra Gutiérrez",
+          "club": "América",
+          "goals": 2,
+          "minutes": 895
+        },
+        {
+          "rank": 42,
+          "name": "Valerie Vargas",
+          "club": "Rayadas",
+          "goals": 2,
+          "minutes": 389
+        },
+        {
+          "rank": 43,
+          "name": "Alison Hecnary González",
+          "club": "Tigres",
+          "goals": 2,
+          "minutes": 135
+        },
+        {
+          "rank": 44,
+          "name": "Mariza Nascimento",
+          "club": "Tigres",
+          "goals": 2,
+          "minutes": 964
+        },
+        {
+          "rank": 45,
+          "name": "María Guadalupe Sánchez",
+          "club": "Tigres",
+          "goals": 2,
+          "minutes": 1072
+        },
+        {
+          "rank": 46,
+          "name": "Adriana Iturbide",
+          "club": "Guadalajara",
+          "goals": 2,
+          "minutes": 149
+        },
+        {
+          "rank": 47,
+          "name": "Mayra Alejandra Pelayo-bernal",
+          "club": "Guadalajara",
+          "goals": 2,
+          "minutes": 358
+        },
+        {
+          "rank": 48,
+          "name": "Christian Carolina Jaramillo",
+          "club": "Guadalajara",
+          "goals": 2,
+          "minutes": 788
+        },
+        {
+          "rank": 49,
+          "name": "Farlyn Fernanda Caicedo",
+          "club": "FC Juárez",
+          "goals": 2,
+          "minutes": 601
+        },
+        {
+          "rank": 50,
+          "name": "Kayla Laurynn Fernandez",
+          "club": "Toluca",
+          "goals": 2,
+          "minutes": 81
+        },
+        {
+          "rank": 51,
+          "name": "Eva Sofia Jakobsson",
+          "club": "Toluca",
+          "goals": 2,
+          "minutes": 431
+        },
+        {
+          "rank": 52,
+          "name": "Faustine Valerie Robert",
+          "club": "Toluca",
+          "goals": 2,
+          "minutes": 865
+        },
+        {
+          "rank": 53,
+          "name": "Liliana Taylor Fernandez",
+          "club": "Toluca",
+          "goals": 2,
+          "minutes": 945
+        },
+        {
+          "rank": 54,
+          "name": "Itzell Alemán",
+          "club": "León",
+          "goals": 2,
+          "minutes": 390
+        },
+        {
+          "rank": 55,
+          "name": "Chelsea Lien",
+          "club": "León",
+          "goals": 2,
+          "minutes": 712
+        },
+        {
+          "rank": 56,
+          "name": "Kristal Rubi Soto",
+          "club": "León",
+          "goals": 2,
+          "minutes": 793
+        },
+        {
+          "rank": 57,
+          "name": "Valeria Razo",
+          "club": "León",
+          "goals": 2,
+          "minutes": 966
+        },
+        {
+          "rank": 58,
+          "name": "Amina Omowunmi Bello",
+          "club": "Atlético de San Luis",
+          "goals": 2,
+          "minutes": 930
+        },
+        {
+          "rank": 59,
+          "name": "Daniela Delgado",
+          "club": "Atlético de San Luis",
+          "goals": 2,
+          "minutes": 1030
+        },
+        {
+          "rank": 60,
+          "name": "Dorian Montserrat Hernández",
+          "club": "Pumas",
+          "goals": 2,
+          "minutes": 504
+        },
+        {
+          "rank": 61,
+          "name": "Ana Mendoza",
+          "club": "Pumas",
+          "goals": 2,
+          "minutes": 874
+        },
+        {
+          "rank": 62,
+          "name": "Cristina María Torres",
+          "club": "Pumas",
+          "goals": 2,
+          "minutes": 970
+        },
+        {
+          "rank": 63,
+          "name": "Renata Fernanda Huerta",
+          "club": "Atlas Femenil",
+          "goals": 2,
+          "minutes": 482
+        },
+        {
+          "rank": 64,
+          "name": "Uchenna Grace Kanu",
+          "club": "Cruz Azul",
+          "goals": 2,
+          "minutes": 360
+        },
+        {
+          "rank": 65,
+          "name": "Marcia Paola García",
+          "club": "Pachuca",
+          "goals": 2,
+          "minutes": 196
+        },
+        {
+          "rank": 66,
+          "name": "Chinwendu Verónica Ihezuo",
+          "club": "Pachuca",
+          "goals": 2,
+          "minutes": 509
+        },
+        {
+          "rank": 67,
+          "name": "Aline Gomes",
+          "club": "Pachuca",
+          "goals": 2,
+          "minutes": 963
+        },
+        {
+          "rank": 68,
+          "name": "Ricshya Jennira Rossandra Walker",
+          "club": "Atlante",
+          "goals": 2,
+          "minutes": 726
+        },
+        {
+          "rank": 69,
+          "name": "Niomi Grimaldo",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 2,
+          "minutes": 489
+        },
+        {
+          "rank": 70,
+          "name": "Abigail Lopez",
+          "club": "Puebla",
+          "goals": 2,
+          "minutes": 962
+        },
+        {
+          "rank": 71,
+          "name": "Xcaret Pineda",
+          "club": "América",
+          "goals": 1,
+          "minutes": 304
+        },
+        {
+          "rank": 72,
+          "name": "Aylin Ariana Aviléz",
+          "club": "América",
+          "goals": 1,
+          "minutes": 326
+        },
+        {
+          "rank": 73,
+          "name": "Nancy Guadalupe Antonio",
+          "club": "América",
+          "goals": 1,
+          "minutes": 656
+        },
+        {
+          "rank": 74,
+          "name": "Kimberly Vanessa Rodríguez",
+          "club": "América",
+          "goals": 1,
+          "minutes": 978
+        },
+        {
+          "rank": 75,
+          "name": "Lindsey Kimberley Thomas",
+          "club": "Rayadas",
+          "goals": 1,
+          "minutes": 126
+        },
+        {
+          "rank": 76,
+          "name": "Fátima Servín",
+          "club": "Rayadas",
+          "goals": 1,
+          "minutes": 418
+        },
+        {
+          "rank": 77,
+          "name": "Alexandra Guadalupe Godínez",
+          "club": "Rayadas",
+          "goals": 1,
+          "minutes": 645
+        },
+        {
+          "rank": 78,
+          "name": "Daiane Limeira Santos Silva",
+          "club": "Rayadas",
+          "goals": 1,
+          "minutes": 872
+        },
+        {
+          "rank": 79,
+          "name": "Deiry Loreli Ramírez",
+          "club": "Tigres",
+          "goals": 1,
+          "minutes": 32
+        },
+        {
+          "rank": 80,
+          "name": "Mia Isabella Villalpando",
+          "club": "Tigres",
+          "goals": 1,
+          "minutes": 362
+        },
+        {
+          "rank": 81,
+          "name": "Greta Alejandra Espinoza",
+          "club": "Tigres",
+          "goals": 1,
+          "minutes": 456
+        },
+        {
+          "rank": 82,
+          "name": "Gabriela Valenzuela",
+          "club": "Guadalajara",
+          "goals": 1,
+          "minutes": 570
+        },
+        {
+          "rank": 83,
+          "name": "Samantha López",
+          "club": "Guadalajara",
+          "goals": 1,
+          "minutes": 694
+        },
+        {
+          "rank": 84,
+          "name": "Blanca María Solís",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 28
+        },
+        {
+          "rank": 85,
+          "name": "Miah Alexia Zuazua",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 104
+        },
+        {
+          "rank": 86,
+          "name": "Dayana Milan Martin",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 186
+        },
+        {
+          "rank": 87,
+          "name": "Cinthya Peraza",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 382
+        },
+        {
+          "rank": 88,
+          "name": "Norma Luz Irene Duarte",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 454
+        },
+        {
+          "rank": 89,
+          "name": "Giselle Espinoza",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 739
+        },
+        {
+          "rank": 90,
+          "name": "Aurelie Anne Sophie Kaci",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 769
+        },
+        {
+          "rank": 91,
+          "name": "Rocío Gálvez",
+          "club": "FC Juárez",
+          "goals": 1,
+          "minutes": 1055
+        },
+        {
+          "rank": 92,
+          "name": "Sonia Vázquez",
+          "club": "Toluca",
+          "goals": 1,
+          "minutes": 376
+        },
+        {
+          "rank": 93,
+          "name": "Karen Daniela Jasso",
+          "club": "León",
+          "goals": 1,
+          "minutes": 32
+        },
+        {
+          "rank": 94,
+          "name": "Joselyn De La Rosa",
+          "club": "León",
+          "goals": 1,
+          "minutes": 229
+        },
+        {
+          "rank": 95,
+          "name": "Sindia Anahi Arteaga",
+          "club": "León",
+          "goals": 1,
+          "minutes": 333
+        },
+        {
+          "rank": 96,
+          "name": "Daniela Alexandra Arias",
+          "club": "León",
+          "goals": 1,
+          "minutes": 618
+        },
+        {
+          "rank": 97,
+          "name": "Marissa Unique García",
+          "club": "León",
+          "goals": 1,
+          "minutes": 756
+        },
+        {
+          "rank": 98,
+          "name": "Solange Lemos",
+          "club": "León",
+          "goals": 1,
+          "minutes": 806
+        },
+        {
+          "rank": 99,
+          "name": "Fernanda Paz Pinilla",
+          "club": "León",
+          "goals": 1,
+          "minutes": 1002
+        },
+        {
+          "rank": 100,
+          "name": "Alexa Daniela Herrera",
+          "club": "Atlético de San Luis",
+          "goals": 1,
+          "minutes": 55
+        },
+        {
+          "rank": 101,
+          "name": "Michelle Guadalupe Gutiérrez",
+          "club": "Atlético de San Luis",
+          "goals": 1,
+          "minutes": 847
+        },
+        {
+          "rank": 102,
+          "name": "Emily Gielnik",
+          "club": "Pumas",
+          "goals": 1,
+          "minutes": 254
+        },
+        {
+          "rank": 103,
+          "name": "Karla Georgina López",
+          "club": "Atlas Femenil",
+          "goals": 1,
+          "minutes": 77
+        },
+        {
+          "rank": 104,
+          "name": "Cynthia Isabel Ramirez",
+          "club": "Atlas Femenil",
+          "goals": 1,
+          "minutes": 308
+        },
+        {
+          "rank": 105,
+          "name": "Noemí Guadalupe Villalobos",
+          "club": "Atlas Femenil",
+          "goals": 1,
+          "minutes": 543
+        },
+        {
+          "rank": 106,
+          "name": "Karen Valeria Flores",
+          "club": "Atlas Femenil",
+          "goals": 1,
+          "minutes": 693
+        },
+        {
+          "rank": 107,
+          "name": "Maritza Dardane Maldonado",
+          "club": "Atlas Femenil",
+          "goals": 1,
+          "minutes": 708
+        },
+        {
+          "rank": 108,
+          "name": "Sanjuana De Jesús Muñoz",
+          "club": "Atlas Femenil",
+          "goals": 1,
+          "minutes": 864
+        },
+        {
+          "rank": 109,
+          "name": "Vanessa Maria Penuna",
+          "club": "Atlas Femenil",
+          "goals": 1,
+          "minutes": 931
+        },
+        {
+          "rank": 110,
+          "name": "Celeste Guevara",
+          "club": "Santos Laguna Femenil",
+          "goals": 1,
+          "minutes": 71
+        },
+        {
+          "rank": 111,
+          "name": "Ahtziri Méndez",
+          "club": "Santos Laguna Femenil",
+          "goals": 1,
+          "minutes": 172
+        },
+        {
+          "rank": 112,
+          "name": "Samantha Kassandra Calvillo",
+          "club": "Santos Laguna Femenil",
+          "goals": 1,
+          "minutes": 640
+        },
+        {
+          "rank": 113,
+          "name": "Gineva López",
+          "club": "Santos Laguna Femenil",
+          "goals": 1,
+          "minutes": 835
+        },
+        {
+          "rank": 114,
+          "name": "Ivonne Areli González",
+          "club": "Santos Laguna Femenil",
+          "goals": 1,
+          "minutes": 1027
+        },
+        {
+          "rank": 115,
+          "name": "Carol Fernanda Soto",
+          "club": "Santos Laguna Femenil",
+          "goals": 1,
+          "minutes": 1035
+        },
+        {
+          "rank": 116,
+          "name": "Sasha Mae Pickard",
+          "club": "Santos Laguna Femenil",
+          "goals": 1,
+          "minutes": 1080
+        },
+        {
+          "rank": 117,
+          "name": "Liliana Rodríguez",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 90
+        },
+        {
+          "rank": 118,
+          "name": "Ivonne Gutiérrez",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 520
+        },
+        {
+          "rank": 119,
+          "name": "Belén De Jesús Cruz",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 732
+        },
+        {
+          "rank": 120,
+          "name": "Brenda Damaris Ceren",
+          "club": "Cruz Azul",
+          "goals": 1,
+          "minutes": 739
+        },
+        {
+          "rank": 121,
+          "name": "Mackenzee Marie Vance",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 242
+        },
+        {
+          "rank": 122,
+          "name": "Eudimilla De Sousa",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 267
+        },
+        {
+          "rank": 123,
+          "name": "Allison Rose Veloz",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 285
+        },
+        {
+          "rank": 124,
+          "name": "Ella Ryan Sanchez",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 657
+        },
+        {
+          "rank": 125,
+          "name": "Nina Dominique Nicosia",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 784
+        },
+        {
+          "rank": 126,
+          "name": "Yirleidis Quejada",
+          "club": "Pachuca",
+          "goals": 1,
+          "minutes": 1035
+        },
+        {
+          "rank": 127,
+          "name": "Jaquelín García",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 268
+        },
+        {
+          "rank": 128,
+          "name": "Claudia Fabiola Ibarra",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 459
+        },
+        {
+          "rank": 129,
+          "name": "Dana Gabrielle Sandoval",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 479
+        },
+        {
+          "rank": 130,
+          "name": "Daniela Carrandi",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 624
+        },
+        {
+          "rank": 131,
+          "name": "Amogelang Masego Motau",
+          "club": "Tijuana",
+          "goals": 1,
+          "minutes": 709
+        },
+        {
+          "rank": 132,
+          "name": "Alexia Nayeli Villanueva",
+          "club": "Atlante",
+          "goals": 1,
+          "minutes": 604
+        },
+        {
+          "rank": 133,
+          "name": "Conni Isabel Herrera",
+          "club": "Atlante",
+          "goals": 1,
+          "minutes": 828
+        },
+        {
+          "rank": 134,
+          "name": "Andrea González",
+          "club": "Atlante",
+          "goals": 1,
+          "minutes": 868
+        },
+        {
+          "rank": 135,
+          "name": "Elizabeth Jayline Estrada",
+          "club": "Atlante",
+          "goals": 1,
+          "minutes": 996
+        },
+        {
+          "rank": 136,
+          "name": "Victoria Sarahí Ceceña",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 565
+        },
+        {
+          "rank": 137,
+          "name": "Nathaly Sofía Martínez",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 649
+        },
+        {
+          "rank": 138,
+          "name": "Dilary Heredia",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 853
+        },
+        {
+          "rank": 139,
+          "name": "María Fátima Barone",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 926
+        },
+        {
+          "rank": 140,
+          "name": "Allie Suzanne George",
+          "club": "Gallos Blancos de Querétaro",
+          "goals": 1,
+          "minutes": 1026
+        },
+        {
+          "rank": 141,
+          "name": "Juliet Nalukenge",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 686
+        },
+        {
+          "rank": 142,
+          "name": "Lia Shoenstatt Martínez",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 769
+        },
+        {
+          "rank": 143,
+          "name": "Laura Herrera",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 895
+        },
+        {
+          "rank": 144,
+          "name": "Yulexi Diaz",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 942
+        },
+        {
+          "rank": 145,
+          "name": "María Alejandra Peraza",
+          "club": "Puebla",
+          "goals": 1,
+          "minutes": 1035
+        },
+        {
+          "rank": 146,
+          "name": "Winibian Judit Peralta",
+          "club": "Necaxa",
+          "goals": 1,
+          "minutes": 441
+        },
+        {
+          "rank": 147,
+          "name": "Ani Terzian Jensen",
+          "club": "Necaxa",
+          "goals": 1,
+          "minutes": 501
+        },
+        {
+          "rank": 148,
+          "name": "Trinidad Lizeth Quiroz",
+          "club": "Necaxa",
+          "goals": 1,
+          "minutes": 977
+        }
+      ],
+      "matches": []
+    },
+    "expansion": {
+      "url": "https://ligabbvaexpansion.mx/",
+      "observedAt": "2026-10-27",
+      "sha256": "57911b92bef9d24d6635d8cbfe9b22ce02ec6d731c2065f4febf3899df854073",
+      "standings": [
+        {
+          "rank": 1,
+          "name": "Club Atlético La Paz",
+          "officialId": "12578",
+          "played": 14,
+          "win": 8,
+          "draw": 3,
+          "lose": 3,
+          "gf": 33,
+          "ga": 18,
+          "gd": 15,
+          "points": 27,
+          "home": {
+            "played": 7,
+            "win": 3,
+            "draw": 2,
+            "lose": 2,
+            "gf": 12,
+            "ga": 7,
+            "gd": 5,
+            "points": 11
+          },
+          "away": {
+            "played": 7,
+            "win": 5,
+            "draw": 1,
+            "lose": 1,
+            "gf": 21,
+            "ga": 11,
+            "gd": 10,
+            "points": 16
+          }
+        },
+        {
+          "rank": 2,
+          "name": "U. de G.",
+          "officialId": "33",
+          "played": 14,
+          "win": 8,
+          "draw": 3,
+          "lose": 3,
+          "gf": 31,
+          "ga": 19,
+          "gd": 12,
+          "points": 27,
+          "home": {
+            "played": 6,
+            "win": 2,
+            "draw": 2,
+            "lose": 2,
+            "gf": 15,
+            "ga": 11,
+            "gd": 4,
+            "points": 8
+          },
+          "away": {
+            "played": 8,
+            "win": 6,
+            "draw": 1,
+            "lose": 1,
+            "gf": 16,
+            "ga": 8,
+            "gd": 8,
+            "points": 19
+          }
+        },
+        {
+          "rank": 3,
+          "name": "CA Morelia",
+          "officialId": "12060",
+          "played": 14,
+          "win": 8,
+          "draw": 2,
+          "lose": 4,
+          "gf": 25,
+          "ga": 16,
+          "gd": 9,
+          "points": 26,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 17,
+            "ga": 10,
+            "gd": 7,
+            "points": 13
+          },
+          "away": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 8,
+            "ga": 6,
+            "gd": 2,
+            "points": 13
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Piratas FC",
+          "officialId": "14266",
+          "played": 14,
+          "win": 7,
+          "draw": 3,
+          "lose": 4,
+          "gf": 26,
+          "ga": 14,
+          "gd": 12,
+          "points": 24,
+          "home": {
+            "played": 6,
+            "win": 5,
+            "draw": 0,
+            "lose": 1,
+            "gf": 14,
+            "ga": 3,
+            "gd": 11,
+            "points": 15
+          },
+          "away": {
+            "played": 8,
+            "win": 2,
+            "draw": 3,
+            "lose": 3,
+            "gf": 12,
+            "ga": 11,
+            "gd": 1,
+            "points": 9
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Venados",
+          "officialId": "10732",
+          "played": 14,
+          "win": 7,
+          "draw": 3,
+          "lose": 4,
+          "gf": 31,
+          "ga": 25,
+          "gd": 6,
+          "points": 24,
+          "home": {
+            "played": 7,
+            "win": 6,
+            "draw": 1,
+            "lose": 0,
+            "gf": 21,
+            "ga": 8,
+            "gd": 13,
+            "points": 19
+          },
+          "away": {
+            "played": 7,
+            "win": 1,
+            "draw": 2,
+            "lose": 4,
+            "gf": 10,
+            "ga": 17,
+            "gd": -7,
+            "points": 5
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Cancún FC",
+          "officialId": "12584",
+          "played": 14,
+          "win": 6,
+          "draw": 4,
+          "lose": 4,
+          "gf": 26,
+          "ga": 18,
+          "gd": 8,
+          "points": 22,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 14,
+            "ga": 5,
+            "gd": 9,
+            "points": 13
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 3,
+            "lose": 2,
+            "gf": 12,
+            "ga": 13,
+            "gd": -1,
+            "points": 9
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Durango",
+          "officialId": "14295",
+          "played": 14,
+          "win": 6,
+          "draw": 3,
+          "lose": 5,
+          "gf": 18,
+          "ga": 14,
+          "gd": 4,
+          "points": 21,
+          "home": {
+            "played": 6,
+            "win": 3,
+            "draw": 1,
+            "lose": 2,
+            "gf": 13,
+            "ga": 8,
+            "gd": 5,
+            "points": 10
+          },
+          "away": {
+            "played": 8,
+            "win": 3,
+            "draw": 2,
+            "lose": 3,
+            "gf": 5,
+            "ga": 6,
+            "gd": -1,
+            "points": 11
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Tlaxcala",
+          "officialId": "11592",
+          "played": 14,
+          "win": 5,
+          "draw": 4,
+          "lose": 5,
+          "gf": 27,
+          "ga": 27,
+          "gd": 0,
+          "points": 19,
+          "home": {
+            "played": 7,
+            "win": 5,
+            "draw": 0,
+            "lose": 2,
+            "gf": 18,
+            "ga": 11,
+            "gd": 7,
+            "points": 15
+          },
+          "away": {
+            "played": 7,
+            "win": 0,
+            "draw": 4,
+            "lose": 3,
+            "gf": 9,
+            "ga": 16,
+            "gd": -7,
+            "points": 4
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Alebrijes",
+          "officialId": "11780",
+          "played": 14,
+          "win": 6,
+          "draw": 1,
+          "lose": 7,
+          "gf": 14,
+          "ga": 25,
+          "gd": -11,
+          "points": 19,
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "gf": 8,
+            "ga": 8,
+            "gd": 0,
+            "points": 13
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 0,
+            "lose": 5,
+            "gf": 6,
+            "ga": 17,
+            "gd": -11,
+            "points": 6
+          }
+        },
+        {
+          "rank": 10,
+          "name": "Mineros Zacatecas",
+          "officialId": "12061",
+          "played": 14,
+          "win": 5,
+          "draw": 3,
+          "lose": 6,
+          "gf": 26,
+          "ga": 25,
+          "gd": 1,
+          "points": 18,
+          "home": {
+            "played": 8,
+            "win": 4,
+            "draw": 2,
+            "lose": 2,
+            "gf": 18,
+            "ga": 10,
+            "gd": 8,
+            "points": 14
+          },
+          "away": {
+            "played": 6,
+            "win": 1,
+            "draw": 1,
+            "lose": 4,
+            "gf": 8,
+            "ga": 15,
+            "gd": -7,
+            "points": 4
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Tapatío",
+          "officialId": "12058",
+          "played": 14,
+          "win": 5,
+          "draw": 2,
+          "lose": 7,
+          "gf": 24,
+          "ga": 27,
+          "gd": -3,
+          "points": 17,
+          "home": {
+            "played": 8,
+            "win": 4,
+            "draw": 1,
+            "lose": 3,
+            "gf": 17,
+            "ga": 12,
+            "gd": 5,
+            "points": 13
+          },
+          "away": {
+            "played": 6,
+            "win": 1,
+            "draw": 1,
+            "lose": 4,
+            "gf": 7,
+            "ga": 15,
+            "gd": -8,
+            "points": 4
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Correcaminos",
+          "officialId": "21",
+          "played": 14,
+          "win": 4,
+          "draw": 4,
+          "lose": 6,
+          "gf": 21,
+          "ga": 24,
+          "gd": -3,
+          "points": 16,
+          "home": {
+            "played": 7,
+            "win": 2,
+            "draw": 3,
+            "lose": 2,
+            "gf": 9,
+            "ga": 8,
+            "gd": 1,
+            "points": 9
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 1,
+            "lose": 4,
+            "gf": 12,
+            "ga": 16,
+            "gd": -4,
+            "points": 7
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Dorados",
+          "officialId": "3111",
+          "played": 14,
+          "win": 4,
+          "draw": 4,
+          "lose": 6,
+          "gf": 23,
+          "ga": 29,
+          "gd": -6,
+          "points": 16,
+          "home": {
+            "played": 8,
+            "win": 1,
+            "draw": 3,
+            "lose": 4,
+            "gf": 9,
+            "ga": 16,
+            "gd": -7,
+            "points": 6
+          },
+          "away": {
+            "played": 6,
+            "win": 3,
+            "draw": 1,
+            "lose": 2,
+            "gf": 14,
+            "ga": 13,
+            "gd": 1,
+            "points": 10
+          }
+        },
+        {
+          "rank": 14,
+          "name": "JAIBA BRAVA",
+          "officialId": "14260",
+          "played": 14,
+          "win": 4,
+          "draw": 3,
+          "lose": 7,
+          "gf": 15,
+          "ga": 23,
+          "gd": -8,
+          "points": 15,
+          "home": {
+            "played": 7,
+            "win": 3,
+            "draw": 3,
+            "lose": 1,
+            "gf": 11,
+            "ga": 8,
+            "gd": 3,
+            "points": 12
+          },
+          "away": {
+            "played": 7,
+            "win": 1,
+            "draw": 0,
+            "lose": 6,
+            "gf": 4,
+            "ga": 15,
+            "gd": -11,
+            "points": 3
+          }
+        },
+        {
+          "rank": 15,
+          "name": "Cruz Azul Hidalgo",
+          "officialId": "14259",
+          "played": 14,
+          "win": 3,
+          "draw": 5,
+          "lose": 6,
+          "gf": 17,
+          "ga": 22,
+          "gd": -5,
+          "points": 14,
+          "home": {
+            "played": 6,
+            "win": 2,
+            "draw": 2,
+            "lose": 2,
+            "gf": 12,
+            "ga": 7,
+            "gd": 5,
+            "points": 8
+          },
+          "away": {
+            "played": 8,
+            "win": 1,
+            "draw": 3,
+            "lose": 4,
+            "gf": 5,
+            "ga": 15,
+            "gd": -10,
+            "points": 6
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Tepatitlán FC",
+          "officialId": "12064",
+          "played": 14,
+          "win": 2,
+          "draw": 1,
+          "lose": 11,
+          "gf": 10,
+          "ga": 41,
+          "gd": -31,
+          "points": 7,
+          "home": {
+            "played": 8,
+            "win": 2,
+            "draw": 1,
+            "lose": 5,
+            "gf": 8,
+            "ga": 19,
+            "gd": -11,
+            "points": 7
+          },
+          "away": {
+            "played": 6,
+            "win": 0,
+            "draw": 0,
+            "lose": 6,
+            "gf": 2,
+            "ga": 22,
+            "gd": -20,
+            "points": 0
+          }
+        }
+      ],
+      "scorers": [
+        {
+          "rank": 1,
+          "name": "Sleyther De Jesús Lora",
+          "club": "Venados",
+          "goals": 18,
+          "minutes": 1228
+        },
+        {
+          "rank": 2,
+          "name": "Martín Barragán",
+          "club": "Club Atlético La Paz",
+          "goals": 10,
+          "minutes": 1137
+        },
+        {
+          "rank": 3,
+          "name": "José Gabriel Rodríguez",
+          "club": "Cancún FC",
+          "goals": 10,
+          "minutes": 1118
+        },
+        {
+          "rank": 4,
+          "name": "Christopher Brayan Trejo",
+          "club": "Cancún FC",
+          "goals": 9,
+          "minutes": 1151
+        },
+        {
+          "rank": 5,
+          "name": "Erick Emanuel Robles",
+          "club": "Tlaxcala",
+          "goals": 9,
+          "minutes": 759
+        },
+        {
+          "rank": 6,
+          "name": "Ángel Manuel Robles",
+          "club": "Club Atlético La Paz",
+          "goals": 7,
+          "minutes": 904
+        },
+        {
+          "rank": 7,
+          "name": "Vladimir Moragrega",
+          "club": "Tapatío",
+          "goals": 7,
+          "minutes": 668
+        },
+        {
+          "rank": 8,
+          "name": "Luis Salvador Razo",
+          "club": "U. de G.",
+          "goals": 6,
+          "minutes": 876
+        },
+        {
+          "rank": 9,
+          "name": "José Alonso Flores",
+          "club": "CA Morelia",
+          "goals": 6,
+          "minutes": 534
+        },
+        {
+          "rank": 10,
+          "name": "Ruben Del Campo",
+          "club": "CA Morelia",
+          "goals": 6,
+          "minutes": 997
+        },
+        {
+          "rank": 11,
+          "name": "Daniel Álvarez",
+          "club": "Tlaxcala",
+          "goals": 6,
+          "minutes": 843
+        },
+        {
+          "rank": 12,
+          "name": "Oscar Daniel Coronel",
+          "club": "Dorados",
+          "goals": 6,
+          "minutes": 405
+        },
+        {
+          "rank": 13,
+          "name": "Jesús Alberto Ocejo",
+          "club": "JAIBA BRAVA",
+          "goals": 6,
+          "minutes": 750
+        },
+        {
+          "rank": 14,
+          "name": "Ulíses Ignacio Jaimes",
+          "club": "Club Atlético La Paz",
+          "goals": 5,
+          "minutes": 612
+        },
+        {
+          "rank": 15,
+          "name": "Oscar Gil",
+          "club": "U. de G.",
+          "goals": 5,
+          "minutes": 1014
+        },
+        {
+          "rank": 16,
+          "name": "Omar Ernesto Soto",
+          "club": "Piratas FC",
+          "goals": 5,
+          "minutes": 905
+        },
+        {
+          "rank": 17,
+          "name": "Daniel Villaseca",
+          "club": "Tapatío",
+          "goals": 5,
+          "minutes": 821
+        },
+        {
+          "rank": 18,
+          "name": "Jacobo Reyes",
+          "club": "Venados",
+          "goals": 4,
+          "minutes": 1113
+        },
+        {
+          "rank": 19,
+          "name": "José Ismael Reyes",
+          "club": "Durango",
+          "goals": 4,
+          "minutes": 716
+        },
+        {
+          "rank": 20,
+          "name": "Christian Henrique Mota De Oliveira",
+          "club": "Tlaxcala",
+          "goals": 4,
+          "minutes": 503
+        },
+        {
+          "rank": 21,
+          "name": "Jesús Alessandro Bustos",
+          "club": "Alebrijes",
+          "goals": 4,
+          "minutes": 691
+        },
+        {
+          "rank": 22,
+          "name": "Luis Alonso Sandoval",
+          "club": "Mineros Zacatecas",
+          "goals": 4,
+          "minutes": 831
+        },
+        {
+          "rank": 23,
+          "name": "José Andrés Ávila",
+          "club": "Mineros Zacatecas",
+          "goals": 4,
+          "minutes": 1132
+        },
+        {
+          "rank": 24,
+          "name": "Bryan Mendoza",
+          "club": "Correcaminos",
+          "goals": 4,
+          "minutes": 706
+        },
+        {
+          "rank": 25,
+          "name": "Jorge Ferrer",
+          "club": "Club Atlético La Paz",
+          "goals": 3,
+          "minutes": 312
+        },
+        {
+          "rank": 26,
+          "name": "Juan Jesús Brigido",
+          "club": "U. de G.",
+          "goals": 3,
+          "minutes": 869
+        },
+        {
+          "rank": 27,
+          "name": "Alejandro De Jesús Bravo",
+          "club": "U. de G.",
+          "goals": 3,
+          "minutes": 901
+        },
+        {
+          "rank": 28,
+          "name": "Jahaziel Marchand",
+          "club": "U. de G.",
+          "goals": 3,
+          "minutes": 1140
+        },
+        {
+          "rank": 29,
+          "name": "Sergio Adrián Hernández",
+          "club": "U. de G.",
+          "goals": 3,
+          "minutes": 1174
+        },
+        {
+          "rank": 30,
+          "name": "Michell Adalberto Rodríguez",
+          "club": "CA Morelia",
+          "goals": 3,
+          "minutes": 569
+        },
+        {
+          "rank": 31,
+          "name": "Ibe Doumbouya",
+          "club": "Piratas FC",
+          "goals": 3,
+          "minutes": 322
+        },
+        {
+          "rank": 32,
+          "name": "Daniel Lajud",
+          "club": "Piratas FC",
+          "goals": 3,
+          "minutes": 469
+        },
+        {
+          "rank": 33,
+          "name": "Diego Andrés Cruz",
+          "club": "Piratas FC",
+          "goals": 3,
+          "minutes": 996
+        },
+        {
+          "rank": 34,
+          "name": "Karel Christopher Campos",
+          "club": "Cancún FC",
+          "goals": 3,
+          "minutes": 988
+        },
+        {
+          "rank": 35,
+          "name": "Ismael Govea",
+          "club": "Tlaxcala",
+          "goals": 3,
+          "minutes": 1166
+        },
+        {
+          "rank": 36,
+          "name": "Erick Fernando Carballo",
+          "club": "Mineros Zacatecas",
+          "goals": 3,
+          "minutes": 467
+        },
+        {
+          "rank": 37,
+          "name": "Jesús Hernández",
+          "club": "Tapatío",
+          "goals": 3,
+          "minutes": 431
+        },
+        {
+          "rank": 38,
+          "name": "Gael García",
+          "club": "Tapatío",
+          "goals": 3,
+          "minutes": 703
+        },
+        {
+          "rank": 39,
+          "name": "Duvan Felipe Mina",
+          "club": "Correcaminos",
+          "goals": 3,
+          "minutes": 872
+        },
+        {
+          "rank": 40,
+          "name": "Omar Islas",
+          "club": "Correcaminos",
+          "goals": 3,
+          "minutes": 1089
+        },
+        {
+          "rank": 41,
+          "name": "Jhan Carlos Rengifo",
+          "club": "Dorados",
+          "goals": 3,
+          "minutes": 587
+        },
+        {
+          "rank": 42,
+          "name": "Leonardo Salvador Vargas",
+          "club": "Dorados",
+          "goals": 3,
+          "minutes": 868
+        },
+        {
+          "rank": 43,
+          "name": "Fernando González",
+          "club": "Dorados",
+          "goals": 3,
+          "minutes": 1034
+        },
+        {
+          "rank": 44,
+          "name": "Emmanuel Sánchez",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 3,
+          "minutes": 1022
+        },
+        {
+          "rank": 45,
+          "name": "Alan Eduardo Torres",
+          "club": "Club Atlético La Paz",
+          "goals": 2,
+          "minutes": 1187
+        },
+        {
+          "rank": 46,
+          "name": "Ulises Zurita",
+          "club": "Club Atlético La Paz",
+          "goals": 2,
+          "minutes": 1240
+        },
+        {
+          "rank": 47,
+          "name": "Kevin Jared Loera",
+          "club": "U. de G.",
+          "goals": 2,
+          "minutes": 338
+        },
+        {
+          "rank": 48,
+          "name": "Daniel Alejandro Zamora",
+          "club": "CA Morelia",
+          "goals": 2,
+          "minutes": 818
+        },
+        {
+          "rank": 49,
+          "name": "Mauro Nathanael Nambo",
+          "club": "CA Morelia",
+          "goals": 2,
+          "minutes": 969
+        },
+        {
+          "rank": 50,
+          "name": "René López",
+          "club": "CA Morelia",
+          "goals": 2,
+          "minutes": 1152
+        },
+        {
+          "rank": 51,
+          "name": "Diego Eduardo de Buen",
+          "club": "CA Morelia",
+          "goals": 2,
+          "minutes": 1178
+        },
+        {
+          "rank": 52,
+          "name": "José Guadalupe Hernández",
+          "club": "Piratas FC",
+          "goals": 2,
+          "minutes": 383
+        },
+        {
+          "rank": 53,
+          "name": "Christian Vladimir Fernández",
+          "club": "Piratas FC",
+          "goals": 2,
+          "minutes": 641
+        },
+        {
+          "rank": 54,
+          "name": "Uziel Amin García",
+          "club": "Piratas FC",
+          "goals": 2,
+          "minutes": 792
+        },
+        {
+          "rank": 55,
+          "name": "Juan De Dios Gamboa",
+          "club": "Piratas FC",
+          "goals": 2,
+          "minutes": 1172
+        },
+        {
+          "rank": 56,
+          "name": "Thiago Gael Gigena",
+          "club": "Cancún FC",
+          "goals": 2,
+          "minutes": 193
+        },
+        {
+          "rank": 57,
+          "name": "Luis Eduardo Gutiérrez",
+          "club": "Durango",
+          "goals": 2,
+          "minutes": 498
+        },
+        {
+          "rank": 58,
+          "name": "Juan David Angulo",
+          "club": "Durango",
+          "goals": 2,
+          "minutes": 887
+        },
+        {
+          "rank": 59,
+          "name": "Jesús Alonso Escoboza",
+          "club": "Durango",
+          "goals": 2,
+          "minutes": 1038
+        },
+        {
+          "rank": 60,
+          "name": "Eric David Cantú",
+          "club": "Durango",
+          "goals": 2,
+          "minutes": 1205
+        },
+        {
+          "rank": 61,
+          "name": "José Luis Osmar Múñoz",
+          "club": "Durango",
+          "goals": 2,
+          "minutes": 1260
+        },
+        {
+          "rank": 62,
+          "name": "Diego Emmanuel Martínez",
+          "club": "Alebrijes",
+          "goals": 2,
+          "minutes": 477
+        },
+        {
+          "rank": 63,
+          "name": "Adrián Justo",
+          "club": "Alebrijes",
+          "goals": 2,
+          "minutes": 742
+        },
+        {
+          "rank": 64,
+          "name": "Bubakarry Fadika",
+          "club": "Alebrijes",
+          "goals": 2,
+          "minutes": 791
+        },
+        {
+          "rank": 65,
+          "name": "Andrey Marcos Andrade",
+          "club": "Alebrijes",
+          "goals": 2,
+          "minutes": 1058
+        },
+        {
+          "rank": 66,
+          "name": "Oscar Mazatán",
+          "club": "Mineros Zacatecas",
+          "goals": 2,
+          "minutes": 616
+        },
+        {
+          "rank": 67,
+          "name": "Justing Enrique Cano",
+          "club": "Mineros Zacatecas",
+          "goals": 2,
+          "minutes": 831
+        },
+        {
+          "rank": 68,
+          "name": "Kevin Uriel Magaña",
+          "club": "Mineros Zacatecas",
+          "goals": 2,
+          "minutes": 1095
+        },
+        {
+          "rank": 69,
+          "name": "Cruz Iván Medina",
+          "club": "Tapatío",
+          "goals": 2,
+          "minutes": 397
+        },
+        {
+          "rank": 70,
+          "name": "Joaquín De Jesús Estopier",
+          "club": "Correcaminos",
+          "goals": 2,
+          "minutes": 358
+        },
+        {
+          "rank": 71,
+          "name": "Brandon Omar Ordorica",
+          "club": "Dorados",
+          "goals": 2,
+          "minutes": 258
+        },
+        {
+          "rank": 72,
+          "name": "Daniel Guadalupe López",
+          "club": "JAIBA BRAVA",
+          "goals": 2,
+          "minutes": 642
+        },
+        {
+          "rank": 73,
+          "name": "Cristian Daniel Cruz",
+          "club": "JAIBA BRAVA",
+          "goals": 2,
+          "minutes": 822
+        },
+        {
+          "rank": 74,
+          "name": "Ian Said Ramírez",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 2,
+          "minutes": 365
+        },
+        {
+          "rank": 75,
+          "name": "Louis Víctor Estrada Derbez",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 2,
+          "minutes": 500
+        },
+        {
+          "rank": 76,
+          "name": "Christian Jared Valdivia",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 2,
+          "minutes": 579
+        },
+        {
+          "rank": 77,
+          "name": "Sergio De Los Ríos",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 2,
+          "minutes": 1095
+        },
+        {
+          "rank": 78,
+          "name": "Julio César Cruz",
+          "club": "Tepatitlán FC",
+          "goals": 2,
+          "minutes": 492
+        },
+        {
+          "rank": 79,
+          "name": "Israel Alejandro Larios",
+          "club": "Club Atlético La Paz",
+          "goals": 1,
+          "minutes": 136
+        },
+        {
+          "rank": 80,
+          "name": "Horacio Torres",
+          "club": "Club Atlético La Paz",
+          "goals": 1,
+          "minutes": 453
+        },
+        {
+          "rank": 81,
+          "name": "Fernando Illescas",
+          "club": "Club Atlético La Paz",
+          "goals": 1,
+          "minutes": 988
+        },
+        {
+          "rank": 82,
+          "name": "Carlos Alejandro Robles",
+          "club": "Club Atlético La Paz",
+          "goals": 1,
+          "minutes": 994
+        },
+        {
+          "rank": 83,
+          "name": "Denilson Saaid Muñoz",
+          "club": "U. de G.",
+          "goals": 1,
+          "minutes": 103
+        },
+        {
+          "rank": 84,
+          "name": "Joel Gustavo Pérez",
+          "club": "U. de G.",
+          "goals": 1,
+          "minutes": 399
+        },
+        {
+          "rank": 85,
+          "name": "Juan de Dios Aguayo",
+          "club": "U. de G.",
+          "goals": 1,
+          "minutes": 1080
+        },
+        {
+          "rank": 86,
+          "name": "Olaf González",
+          "club": "U. de G.",
+          "goals": 1,
+          "minutes": 1144
+        },
+        {
+          "rank": 87,
+          "name": "Víctor Daniel López",
+          "club": "CA Morelia",
+          "goals": 1,
+          "minutes": 456
+        },
+        {
+          "rank": 88,
+          "name": "Josecarlos Van Rankin",
+          "club": "CA Morelia",
+          "goals": 1,
+          "minutes": 688
+        },
+        {
+          "rank": 89,
+          "name": "Diego Emilio Sánchez",
+          "club": "Piratas FC",
+          "goals": 1,
+          "minutes": 52
+        },
+        {
+          "rank": 90,
+          "name": "Gabriel López",
+          "club": "Piratas FC",
+          "goals": 1,
+          "minutes": 448
+        },
+        {
+          "rank": 91,
+          "name": "Francisco Manuel García",
+          "club": "Piratas FC",
+          "goals": 1,
+          "minutes": 595
+        },
+        {
+          "rank": 92,
+          "name": "Jesús Alejandro Venegas",
+          "club": "Piratas FC",
+          "goals": 1,
+          "minutes": 629
+        },
+        {
+          "rank": 93,
+          "name": "Lucas Andrés Lazarte",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 64
+        },
+        {
+          "rank": 94,
+          "name": "Axel Said Grijalva",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 157
+        },
+        {
+          "rank": 95,
+          "name": "Luis Fernando Macías",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 209
+        },
+        {
+          "rank": 96,
+          "name": "Santiago Naveda",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 544
+        },
+        {
+          "rank": 97,
+          "name": "Paul Oladipupo Kilani",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 863
+        },
+        {
+          "rank": 98,
+          "name": "Adolfo Domínguez",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 968
+        },
+        {
+          "rank": 99,
+          "name": "Duilio Guillermo Tejeda",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 1140
+        },
+        {
+          "rank": 100,
+          "name": "Idekel Alberto Domínguez",
+          "club": "Venados",
+          "goals": 1,
+          "minutes": 1260
+        },
+        {
+          "rank": 101,
+          "name": "Christo Alejandro Vela",
+          "club": "Cancún FC",
+          "goals": 1,
+          "minutes": 116
+        },
+        {
+          "rank": 102,
+          "name": "Jair Omar Cortés",
+          "club": "Cancún FC",
+          "goals": 1,
+          "minutes": 357
+        },
+        {
+          "rank": 103,
+          "name": "Miguel Ángel Lozano",
+          "club": "Durango",
+          "goals": 1,
+          "minutes": 37
+        },
+        {
+          "rank": 104,
+          "name": "Andy Arnold García",
+          "club": "Durango",
+          "goals": 1,
+          "minutes": 568
+        },
+        {
+          "rank": 105,
+          "name": "Jared Alexis Torres",
+          "club": "Durango",
+          "goals": 1,
+          "minutes": 699
+        },
+        {
+          "rank": 106,
+          "name": "Miguel Ramírez",
+          "club": "Tlaxcala",
+          "goals": 1,
+          "minutes": 439
+        },
+        {
+          "rank": 107,
+          "name": "Emmanuel Giovani Hernández",
+          "club": "Tlaxcala",
+          "goals": 1,
+          "minutes": 529
+        },
+        {
+          "rank": 108,
+          "name": "Raúl Erasmo Camacho",
+          "club": "Tlaxcala",
+          "goals": 1,
+          "minutes": 566
+        },
+        {
+          "rank": 109,
+          "name": "Cristian Osvaldo González",
+          "club": "Tlaxcala",
+          "goals": 1,
+          "minutes": 586
+        },
+        {
+          "rank": 110,
+          "name": "Bryan Elliot Flores",
+          "club": "Tlaxcala",
+          "goals": 1,
+          "minutes": 822
+        },
+        {
+          "rank": 111,
+          "name": "Ángel Eduardo Tecpanécatl",
+          "club": "Alebrijes",
+          "goals": 1,
+          "minutes": 392
+        },
+        {
+          "rank": 112,
+          "name": "Israel García",
+          "club": "Alebrijes",
+          "goals": 1,
+          "minutes": 840
+        },
+        {
+          "rank": 113,
+          "name": "Mauro Pérez",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 182
+        },
+        {
+          "rank": 114,
+          "name": "Weymmar David Castro",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 303
+        },
+        {
+          "rank": 115,
+          "name": "Pablo César Padilla",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 341
+        },
+        {
+          "rank": 116,
+          "name": "Coupper Alejandro Flores",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 368
+        },
+        {
+          "rank": 117,
+          "name": "Juan José Machado",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 644
+        },
+        {
+          "rank": 118,
+          "name": "Adrián Eduardo Villalobos",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 746
+        },
+        {
+          "rank": 119,
+          "name": "José Joaquín Esquivel",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 796
+        },
+        {
+          "rank": 120,
+          "name": "Alonso Sebastián García",
+          "club": "Mineros Zacatecas",
+          "goals": 1,
+          "minutes": 842
+        },
+        {
+          "rank": 121,
+          "name": "Diego Latorre",
+          "club": "Tapatío",
+          "goals": 1,
+          "minutes": 460
+        },
+        {
+          "rank": 122,
+          "name": "Matías Cendejas",
+          "club": "Tapatío",
+          "goals": 1,
+          "minutes": 522
+        },
+        {
+          "rank": 123,
+          "name": "Luis Enrique Ledesma",
+          "club": "Tapatío",
+          "goals": 1,
+          "minutes": 731
+        },
+        {
+          "rank": 124,
+          "name": "Carlo Soldati",
+          "club": "Tapatío",
+          "goals": 1,
+          "minutes": 756
+        },
+        {
+          "rank": 125,
+          "name": "Rafael Arce",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 144
+        },
+        {
+          "rank": 126,
+          "name": "Juan Félix Cantú",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 189
+        },
+        {
+          "rank": 127,
+          "name": "Alan Fabrizio Ruiz",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 450
+        },
+        {
+          "rank": 128,
+          "name": "Tomas David Sandoval",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 538
+        },
+        {
+          "rank": 129,
+          "name": "Vicente Emanuel Torres",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 871
+        },
+        {
+          "rank": 130,
+          "name": "Oliver Enrique Pérez",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 952
+        },
+        {
+          "rank": 131,
+          "name": "Raúl Damián Torres",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 1137
+        },
+        {
+          "rank": 132,
+          "name": "Wiliam Oswaldo Guzmán",
+          "club": "Correcaminos",
+          "goals": 1,
+          "minutes": 1144
+        },
+        {
+          "rank": 133,
+          "name": "Benjamín Sánchez",
+          "club": "Dorados",
+          "goals": 1,
+          "minutes": 355
+        },
+        {
+          "rank": 134,
+          "name": "Arath Egaña",
+          "club": "Dorados",
+          "goals": 1,
+          "minutes": 356
+        },
+        {
+          "rank": 135,
+          "name": "Dylan Armando Guajardo",
+          "club": "Dorados",
+          "goals": 1,
+          "minutes": 469
+        },
+        {
+          "rank": 136,
+          "name": "Abraham Flores",
+          "club": "Dorados",
+          "goals": 1,
+          "minutes": 604
+        },
+        {
+          "rank": 137,
+          "name": "David Armando Osuna",
+          "club": "Dorados",
+          "goals": 1,
+          "minutes": 1184
+        },
+        {
+          "rank": 138,
+          "name": "Sebastián De Jesús Cervantes",
+          "club": "Dorados",
+          "goals": 1,
+          "minutes": 1228
+        },
+        {
+          "rank": 139,
+          "name": "Eduardo Escalante",
+          "club": "JAIBA BRAVA",
+          "goals": 1,
+          "minutes": 114
+        },
+        {
+          "rank": 140,
+          "name": "Jesús Francisco López",
+          "club": "JAIBA BRAVA",
+          "goals": 1,
+          "minutes": 279
+        },
+        {
+          "rank": 141,
+          "name": "Iván Fernando Ochoa",
+          "club": "JAIBA BRAVA",
+          "goals": 1,
+          "minutes": 879
+        },
+        {
+          "rank": 142,
+          "name": "Jonathan Gerardo Martínez",
+          "club": "JAIBA BRAVA",
+          "goals": 1,
+          "minutes": 901
+        },
+        {
+          "rank": 143,
+          "name": "Edson Enrique Torres",
+          "club": "JAIBA BRAVA",
+          "goals": 1,
+          "minutes": 1156
+        },
+        {
+          "rank": 144,
+          "name": "Xandor Gabriel Camacho",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 1,
+          "minutes": 101
+        },
+        {
+          "rank": 145,
+          "name": "Emiliano Castañeda",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 1,
+          "minutes": 206
+        },
+        {
+          "rank": 146,
+          "name": "Ángel Antonio Saavedra",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 1,
+          "minutes": 615
+        },
+        {
+          "rank": 147,
+          "name": "Bryan Javier Gamboa",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 1,
+          "minutes": 686
+        },
+        {
+          "rank": 148,
+          "name": "José Javier Suarez",
+          "club": "Cruz Azul Hidalgo",
+          "goals": 1,
+          "minutes": 990
+        },
+        {
+          "rank": 149,
+          "name": "Nestor Thobias Arevalo",
+          "club": "Tepatitlán FC",
+          "goals": 1,
+          "minutes": 370
+        },
+        {
+          "rank": 150,
+          "name": "Luis Alberto Egurrola",
+          "club": "Tepatitlán FC",
+          "goals": 1,
+          "minutes": 417
+        },
+        {
+          "rank": 151,
+          "name": "Bryan Aarón Casas",
+          "club": "Tepatitlán FC",
+          "goals": 1,
+          "minutes": 439
+        },
+        {
+          "rank": 152,
+          "name": "Jonathan Alejandro Sánchez",
+          "club": "Tepatitlán FC",
+          "goals": 1,
+          "minutes": 600
+        },
+        {
+          "rank": 153,
+          "name": "Gustavo Rivaldo Olvera",
+          "club": "Tepatitlán FC",
+          "goals": 1,
+          "minutes": 664
+        },
+        {
+          "rank": 154,
+          "name": "Arath Moreno",
+          "club": "Tepatitlán FC",
+          "goals": 1,
+          "minutes": 705
+        },
+        {
+          "rank": 155,
+          "name": "Fernando Benjamin Osorio",
+          "club": "Tepatitlán FC",
+          "goals": 1,
+          "minutes": 786
+        }
+      ],
+      "matches": [
+        {
+          "officialMatchId": "155868",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "29/10",
+          "time": "19:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Alebrijes de Oaxaca",
+              "officialId": "11780"
+            },
+            {
+              "side": "visit",
+              "name": "Mineros de Zacatecas",
+              "officialId": "12061"
+            }
+          ],
+          "venue": "Instituto Tecnológico de Oaxaca",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155868/eyJpZENsdWJsb2NhbCI6IjExNzgwIiwiaWRDbHVidmlzaXRhIjoiMTIwNjEiLCJpZFBhcnRpZG8iOiIxNTU4NjgifQ==/minuto-a-minuto-alebrijes-de-oaxaca-vs-mineros-de-zacatecas-jornada-15-estadio-instituto-tecnologico-de-oaxaca-espn"
+        },
+        {
+          "officialMatchId": "155870",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "30/10",
+          "time": "19:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Correcaminos",
+              "officialId": "21"
+            },
+            {
+              "side": "visit",
+              "name": "Venados F.C.",
+              "officialId": "10732"
+            }
+          ],
+          "venue": "Marte Rodolfo Gómez Segura",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155870/eyJpZENsdWJsb2NhbCI6IjIxIiwiaWRDbHVidmlzaXRhIjoiMTA3MzIiLCJpZFBhcnRpZG8iOiIxNTU4NzAifQ==/minuto-a-minuto-correcaminos-vs-venados-fc-jornada-15-estadio-marte-rodolfo-gomez-segura-espn"
+        },
+        {
+          "officialMatchId": "155872",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "30/10",
+          "time": "21:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Club Atlético La Paz",
+              "officialId": "12578"
+            },
+            {
+              "side": "visit",
+              "name": "Dorados de Sinaloa",
+              "officialId": "3111"
+            }
+          ],
+          "venue": "Guaycura",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155872/eyJpZENsdWJsb2NhbCI6IjEyNTc4IiwiaWRDbHVidmlzaXRhIjoiMzExMSIsImlkUGFydGlkbyI6IjE1NTg3MiJ9/minuto-a-minuto-club-atletico-la-paz-vs-dorados-de-sinaloa-jornada-15-estadio-guaycura-am"
+        },
+        {
+          "officialMatchId": "155876",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "15:45 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Cruz Azul Hidalgo",
+              "officialId": "14259"
+            },
+            {
+              "side": "visit",
+              "name": "Tlaxcala F.C.",
+              "officialId": "11592"
+            }
+          ],
+          "venue": "Refundación",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155876/eyJpZENsdWJsb2NhbCI6IjE0MjU5IiwiaWRDbHVidmlzaXRhIjoiMTE1OTIiLCJpZFBhcnRpZG8iOiIxNTU4NzYifQ==/minuto-a-minuto-cruz-azul-hidalgo-vs-tlaxcala-fc-jornada-15-estadio-refundacion-am"
+        },
+        {
+          "officialMatchId": "155901",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "19:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Piratas FC",
+              "officialId": "14266"
+            },
+            {
+              "side": "visit",
+              "name": "Tapatío",
+              "officialId": "12058"
+            }
+          ],
+          "venue": "Luis Pirata Fuente",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155901/eyJpZENsdWJsb2NhbCI6IjE0MjY2IiwiaWRDbHVidmlzaXRhIjoiMTIwNTgiLCJpZFBhcnRpZG8iOiIxNTU5MDEifQ==/minuto-a-minuto-piratas-fc-vs-tapatio-jornada-15-estadio-luis-pirata-fuente-am"
+        },
+        {
+          "officialMatchId": "155902",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "19:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Durango",
+              "officialId": "14295"
+            },
+            {
+              "side": "visit",
+              "name": "Club Atlético Morelia",
+              "officialId": "12060"
+            }
+          ],
+          "venue": "Francisco Zarco",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155902/eyJpZENsdWJsb2NhbCI6IjE0Mjk1IiwiaWRDbHVidmlzaXRhIjoiMTIwNjAiLCJpZFBhcnRpZG8iOiIxNTU5MDIifQ==/minuto-a-minuto-durango-vs-club-atletico-morelia-jornada-15-estadio-francisco-zarco-am"
+        },
+        {
+          "officialMatchId": "155903",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "31/10",
+          "time": "19:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Cancún FC",
+              "officialId": "12584"
+            },
+            {
+              "side": "visit",
+              "name": "JAIBA BRAVA",
+              "officialId": "14260"
+            }
+          ],
+          "venue": "Andrés Quintana Roo",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155903/eyJpZENsdWJsb2NhbCI6IjEyNTg0IiwiaWRDbHVidmlzaXRhIjoiMTQyNjAiLCJpZFBhcnRpZG8iOiIxNTU5MDMifQ==/minuto-a-minuto-cancun-fc-vs-jaiba-brava-jornada-15-estadio-andres-quintana-roo-am"
+        },
+        {
+          "officialMatchId": "155874",
+          "round": "Jornada 15",
+          "status": "Por Jugar",
+          "date": "01/11",
+          "time": "12:00 hr",
+          "teams": [
+            {
+              "side": "local",
+              "name": "Leones Negros",
+              "officialId": "33"
+            },
+            {
+              "side": "visit",
+              "name": "Tepatitlán FC",
+              "officialId": "12064"
+            }
+          ],
+          "venue": "Jalisco",
+          "source": "https://ligabbvaexpansion.mx/",
+          "matchUrl": "cancha/mxm/155874/eyJpZENsdWJsb2NhbCI6IjMzIiwiaWRDbHVidmlzaXRhIjoiMTIwNjQiLCJpZFBhcnRpZG8iOiIxNTU4NzQifQ==/minuto-a-minuto-leones-negros-vs-tepatitlan-fc-jornada-15-estadio-jalisco-am"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "manual": {
+      "enabled": true,
+      "updatedAt": "2026-10-27",
+      "label": "Corte verificado: 27 oct 2026 · sin actualización en vivo"
+    },
+    "data": {
+      "standings": [
+        {
+          "rank": 1,
+          "team": {
+            "id": 1,
+            "name": "América",
+            "logo": "",
+            "slug": "america"
+          },
+          "points": 27,
+          "goalsDiff": 15,
+          "form": "",
+          "all": {
+            "played": 13,
+            "win": 8,
+            "draw": 3,
+            "lose": 2,
+            "goals": {
+              "for": 33,
+              "against": 18
+            }
+          },
+          "home": {
+            "played": 6,
+            "win": 3,
+            "draw": 2,
+            "lose": 1,
+            "goals": {
+              "for": 12,
+              "against": 5
+            },
+            "points": 11,
+            "goalsDiff": 7
+          },
+          "away": {
+            "played": 7,
+            "win": 5,
+            "draw": 1,
+            "lose": 1,
+            "goals": {
+              "for": 21,
+              "against": 13
+            },
+            "points": 16,
+            "goalsDiff": 8
+          }
+        },
+        {
+          "rank": 2,
+          "team": {
+            "id": 9,
+            "name": "Cruz Azul",
+            "logo": "",
+            "slug": "cruz-azul"
+          },
+          "points": 26,
+          "goalsDiff": 9,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 8,
+            "draw": 2,
+            "lose": 4,
+            "goals": {
+              "for": 32,
+              "against": 23
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 17,
+              "against": 12
+            },
+            "points": 13,
+            "goalsDiff": 5
+          },
+          "away": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 15,
+              "against": 11
+            },
+            "points": 13,
+            "goalsDiff": 4
+          }
+        },
+        {
+          "rank": 3,
+          "team": {
+            "id": 8,
+            "name": "Chivas",
+            "logo": "",
+            "slug": "chivas"
+          },
+          "points": 26,
+          "goalsDiff": 9,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 7,
+            "draw": 5,
+            "lose": 2,
+            "goals": {
+              "for": 21,
+              "against": 12
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 11,
+              "against": 7
+            },
+            "points": 13,
+            "goalsDiff": 4
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 4,
+            "lose": 0,
+            "goals": {
+              "for": 10,
+              "against": 5
+            },
+            "points": 13,
+            "goalsDiff": 5
+          }
+        },
+        {
+          "rank": 4,
+          "team": {
+            "id": 4,
+            "name": "Atlas",
+            "logo": "",
+            "slug": "atlas"
+          },
+          "points": 24,
+          "goalsDiff": -1,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 7,
+            "draw": 3,
+            "lose": 4,
+            "goals": {
+              "for": 25,
+              "against": 26
+            }
+          },
+          "home": {
+            "played": 8,
+            "win": 2,
+            "draw": 3,
+            "lose": 3,
+            "goals": {
+              "for": 12,
+              "against": 17
+            },
+            "points": 9,
+            "goalsDiff": -5
+          },
+          "away": {
+            "played": 6,
+            "win": 5,
+            "draw": 0,
+            "lose": 1,
+            "goals": {
+              "for": 13,
+              "against": 9
+            },
+            "points": 15,
+            "goalsDiff": 4
+          }
+        },
+        {
+          "rank": 5,
+          "team": {
+            "id": 5,
+            "name": "Toluca",
+            "logo": "",
+            "slug": "toluca"
+          },
+          "points": 23,
+          "goalsDiff": 10,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 6,
+            "draw": 5,
+            "lose": 3,
+            "goals": {
+              "for": 29,
+              "against": 19
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 3,
+            "draw": 2,
+            "lose": 2,
+            "goals": {
+              "for": 18,
+              "against": 11
+            },
+            "points": 11,
+            "goalsDiff": 7
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 3,
+            "lose": 1,
+            "goals": {
+              "for": 11,
+              "against": 8
+            },
+            "points": 12,
+            "goalsDiff": 3
+          }
+        },
+        {
+          "rank": 6,
+          "team": {
+            "id": 14,
+            "name": "León",
+            "logo": "",
+            "slug": "leon"
+          },
+          "points": 22,
+          "goalsDiff": 3,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 6,
+            "draw": 4,
+            "lose": 4,
+            "goals": {
+              "for": 21,
+              "against": 18
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 13,
+              "against": 10
+            },
+            "points": 13,
+            "goalsDiff": 3
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 3,
+            "lose": 2,
+            "goals": {
+              "for": 8,
+              "against": 8
+            },
+            "points": 9,
+            "goalsDiff": 0
+          }
+        },
+        {
+          "rank": 7,
+          "team": {
+            "id": 3,
+            "name": "Monterrey",
+            "logo": "",
+            "slug": "monterrey"
+          },
+          "points": 20,
+          "goalsDiff": 5,
+          "form": "",
+          "all": {
+            "played": 13,
+            "win": 6,
+            "draw": 2,
+            "lose": 5,
+            "goals": {
+              "for": 23,
+              "against": 18
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 13,
+              "against": 8
+            },
+            "points": 13,
+            "goalsDiff": 5
+          },
+          "away": {
+            "played": 6,
+            "win": 2,
+            "draw": 1,
+            "lose": 3,
+            "goals": {
+              "for": 10,
+              "against": 10
+            },
+            "points": 7,
+            "goalsDiff": 0
+          }
+        },
+        {
+          "rank": 8,
+          "team": {
+            "id": 2,
+            "name": "Tijuana",
+            "logo": "",
+            "slug": "tijuana"
+          },
+          "points": 20,
+          "goalsDiff": 4,
+          "form": "",
+          "all": {
+            "played": 13,
+            "win": 5,
+            "draw": 5,
+            "lose": 3,
+            "goals": {
+              "for": 21,
+              "against": 17
+            }
+          },
+          "home": {
+            "played": 8,
+            "win": 5,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 14,
+              "against": 7
+            },
+            "points": 16,
+            "goalsDiff": 7
+          },
+          "away": {
+            "played": 5,
+            "win": 0,
+            "draw": 4,
+            "lose": 1,
+            "goals": {
+              "for": 7,
+              "against": 10
+            },
+            "points": 4,
+            "goalsDiff": -3
+          }
+        },
+        {
+          "rank": 9,
+          "team": {
+            "id": 7,
+            "name": "Querétaro",
+            "logo": "",
+            "slug": "queretaro"
+          },
+          "points": 20,
+          "goalsDiff": -1,
+          "form": "",
+          "all": {
+            "played": 13,
+            "win": 6,
+            "draw": 2,
+            "lose": 5,
+            "goals": {
+              "for": 17,
+              "against": 18
+            }
+          },
+          "home": {
+            "played": 6,
+            "win": 2,
+            "draw": 1,
+            "lose": 3,
+            "goals": {
+              "for": 8,
+              "against": 9
+            },
+            "points": 7,
+            "goalsDiff": -1
+          },
+          "away": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 9,
+              "against": 9
+            },
+            "points": 13,
+            "goalsDiff": 0
+          }
+        },
+        {
+          "rank": 10,
+          "team": {
+            "id": 17,
+            "name": "Santos Laguna",
+            "logo": "",
+            "slug": "santos-laguna"
+          },
+          "points": 19,
+          "goalsDiff": 0,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 6,
+            "draw": 1,
+            "lose": 7,
+            "goals": {
+              "for": 20,
+              "against": 20
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 4,
+            "draw": 1,
+            "lose": 2,
+            "goals": {
+              "for": 10,
+              "against": 3
+            },
+            "points": 13,
+            "goalsDiff": 7
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 0,
+            "lose": 5,
+            "goals": {
+              "for": 10,
+              "against": 17
+            },
+            "points": 6,
+            "goalsDiff": -7
+          }
+        },
+        {
+          "rank": 11,
+          "team": {
+            "id": 15,
+            "name": "Atlético de San Luis",
+            "logo": "",
+            "slug": "atletico-san-luis"
+          },
+          "points": 19,
+          "goalsDiff": -3,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 5,
+            "draw": 4,
+            "lose": 5,
+            "goals": {
+              "for": 19,
+              "against": 22
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 2,
+            "draw": 2,
+            "lose": 3,
+            "goals": {
+              "for": 9,
+              "against": 11
+            },
+            "points": 8,
+            "goalsDiff": -2
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 2,
+            "lose": 2,
+            "goals": {
+              "for": 10,
+              "against": 11
+            },
+            "points": 11,
+            "goalsDiff": -1
+          }
+        },
+        {
+          "rank": 12,
+          "team": {
+            "id": 6,
+            "name": "Pumas UNAM",
+            "logo": "",
+            "slug": "pumas-unam"
+          },
+          "points": 17,
+          "goalsDiff": -3,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 4,
+            "draw": 5,
+            "lose": 5,
+            "goals": {
+              "for": 20,
+              "against": 23
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 1,
+            "draw": 4,
+            "lose": 2,
+            "goals": {
+              "for": 10,
+              "against": 12
+            },
+            "points": 7,
+            "goalsDiff": -2
+          },
+          "away": {
+            "played": 7,
+            "win": 3,
+            "draw": 1,
+            "lose": 3,
+            "goals": {
+              "for": 10,
+              "against": 11
+            },
+            "points": 10,
+            "goalsDiff": -1
+          }
+        },
+        {
+          "rank": 13,
+          "team": {
+            "id": 13,
+            "name": "Pachuca",
+            "logo": "",
+            "slug": "pachuca"
+          },
+          "points": 16,
+          "goalsDiff": 3,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 4,
+            "draw": 4,
+            "lose": 6,
+            "goals": {
+              "for": 22,
+              "against": 19
+            }
+          },
+          "home": {
+            "played": 6,
+            "win": 0,
+            "draw": 3,
+            "lose": 3,
+            "goals": {
+              "for": 10,
+              "against": 13
+            },
+            "points": 3,
+            "goalsDiff": -3
+          },
+          "away": {
+            "played": 8,
+            "win": 4,
+            "draw": 1,
+            "lose": 3,
+            "goals": {
+              "for": 12,
+              "against": 6
+            },
+            "points": 13,
+            "goalsDiff": 6
+          }
+        },
+        {
+          "rank": 14,
+          "team": {
+            "id": 12,
+            "name": "Puebla",
+            "logo": "",
+            "slug": "puebla"
+          },
+          "points": 16,
+          "goalsDiff": -5,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 4,
+            "draw": 4,
+            "lose": 6,
+            "goals": {
+              "for": 16,
+              "against": 21
+            }
+          },
+          "home": {
+            "played": 6,
+            "win": 1,
+            "draw": 3,
+            "lose": 2,
+            "goals": {
+              "for": 7,
+              "against": 10
+            },
+            "points": 6,
+            "goalsDiff": -3
+          },
+          "away": {
+            "played": 8,
+            "win": 3,
+            "draw": 1,
+            "lose": 4,
+            "goals": {
+              "for": 9,
+              "against": 11
+            },
+            "points": 10,
+            "goalsDiff": -2
+          }
+        },
+        {
+          "rank": 15,
+          "team": {
+            "id": 16,
+            "name": "Tigres UANL",
+            "logo": "",
+            "slug": "tigres-uanl"
+          },
+          "points": 15,
+          "goalsDiff": -4,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 3,
+            "draw": 6,
+            "lose": 5,
+            "goals": {
+              "for": 15,
+              "against": 19
+            }
+          },
+          "home": {
+            "played": 6,
+            "win": 3,
+            "draw": 2,
+            "lose": 1,
+            "goals": {
+              "for": 9,
+              "against": 7
+            },
+            "points": 11,
+            "goalsDiff": 2
+          },
+          "away": {
+            "played": 8,
+            "win": 0,
+            "draw": 4,
+            "lose": 4,
+            "goals": {
+              "for": 6,
+              "against": 12
+            },
+            "points": 4,
+            "goalsDiff": -6
+          }
+        },
+        {
+          "rank": 16,
+          "team": {
+            "id": 11,
+            "name": "Atlante",
+            "logo": "",
+            "slug": "atlante"
+          },
+          "points": 14,
+          "goalsDiff": -6,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 3,
+            "draw": 5,
+            "lose": 6,
+            "goals": {
+              "for": 14,
+              "against": 20
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 1,
+            "draw": 3,
+            "lose": 3,
+            "goals": {
+              "for": 7,
+              "against": 10
+            },
+            "points": 6,
+            "goalsDiff": -3
+          },
+          "away": {
+            "played": 7,
+            "win": 2,
+            "draw": 2,
+            "lose": 3,
+            "goals": {
+              "for": 7,
+              "against": 10
+            },
+            "points": 8,
+            "goalsDiff": -3
+          }
+        },
+        {
+          "rank": 17,
+          "team": {
+            "id": 10,
+            "name": "Necaxa",
+            "logo": "",
+            "slug": "necaxa"
+          },
+          "points": 10,
+          "goalsDiff": -11,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 2,
+            "draw": 4,
+            "lose": 8,
+            "goals": {
+              "for": 16,
+              "against": 27
+            }
+          },
+          "home": {
+            "played": 8,
+            "win": 2,
+            "draw": 1,
+            "lose": 5,
+            "goals": {
+              "for": 9,
+              "against": 15
+            },
+            "points": 7,
+            "goalsDiff": -6
+          },
+          "away": {
+            "played": 6,
+            "win": 0,
+            "draw": 3,
+            "lose": 3,
+            "goals": {
+              "for": 7,
+              "against": 12
+            },
+            "points": 3,
+            "goalsDiff": -5
+          }
+        },
+        {
+          "rank": 18,
+          "team": {
+            "id": 18,
+            "name": "FC Juárez",
+            "logo": "",
+            "slug": "fc-juarez"
+          },
+          "points": 5,
+          "goalsDiff": -24,
+          "form": "",
+          "all": {
+            "played": 14,
+            "win": 1,
+            "draw": 2,
+            "lose": 11,
+            "goals": {
+              "for": 9,
+              "against": 33
+            }
+          },
+          "home": {
+            "played": 7,
+            "win": 1,
+            "draw": 1,
+            "lose": 5,
+            "goals": {
+              "for": 5,
+              "against": 12
+            },
+            "points": 4,
+            "goalsDiff": -7
+          },
+          "away": {
+            "played": 7,
+            "win": 0,
+            "draw": 1,
+            "lose": 6,
+            "goals": {
+              "for": 4,
+              "against": 21
+            },
+            "points": 1,
+            "goalsDiff": -17
+          }
+        }
+      ],
+      "fixtures": [
+        {
+          "fixture": {
+            "id": 2901,
+            "date": "2026-09-11T17:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio Victoria",
+              "city": "Aguascalientes"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 10,
+              "name": "Necaxa",
+              "logo": "",
+              "slug": "necaxa"
+            },
+            "away": {
+              "id": 12,
+              "name": "Puebla",
+              "logo": "",
+              "slug": "puebla"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 2902,
+            "date": "2026-09-11T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio Ciudad de los Deportes",
+              "city": "Ciudad de México"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 11,
+              "name": "Atlante",
+              "logo": "",
+              "slug": "atlante"
+            },
+            "away": {
+              "id": 13,
+              "name": "Pachuca",
+              "logo": "",
+              "slug": "pachuca"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 3
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 2903,
+            "date": "2026-09-11T20:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio Caliente",
+              "city": "Tijuana"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 2,
+              "name": "Tijuana",
+              "logo": "",
+              "slug": "tijuana"
+            },
+            "away": {
+              "id": 7,
+              "name": "Querétaro",
+              "logo": "",
+              "slug": "queretaro"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 2904,
+            "date": "2026-09-12T18:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio Nemesio Díez",
+              "city": "Toluca"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 5,
+              "name": "Toluca",
+              "logo": "",
+              "slug": "toluca"
+            },
+            "away": {
+              "id": 4,
+              "name": "Atlas",
+              "logo": "",
+              "slug": "atlas"
+            }
+          },
+          "goals": {
+            "home": 5,
+            "away": 2
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 2905,
+            "date": "2026-09-12T18:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio BBVA",
+              "city": "Guadalupe"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 3,
+              "name": "Monterrey",
+              "logo": "",
+              "slug": "monterrey"
+            },
+            "away": {
+              "id": 16,
+              "name": "Tigres UANL",
+              "logo": "",
+              "slug": "tigres-uanl"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 0
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 2906,
+            "date": "2026-09-12T20:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio Olímpico Universitario",
+              "city": "Ciudad de México"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 9,
+              "name": "Cruz Azul",
+              "logo": "",
+              "slug": "cruz-azul"
+            },
+            "away": {
+              "id": 1,
+              "name": "América",
+              "logo": "",
+              "slug": "america"
+            }
+          },
+          "goals": {
+            "home": 4,
+            "away": 3
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 2907,
+            "date": "2026-09-13T16:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio TSM Corona",
+              "city": "Torreón"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 17,
+              "name": "Santos Laguna",
+              "logo": "",
+              "slug": "santos-laguna"
+            },
+            "away": {
+              "id": 18,
+              "name": "FC Juárez",
+              "logo": "",
+              "slug": "fc-juarez"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 2908,
+            "date": "2026-09-13T16:07:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio Akron",
+              "city": "Guadalajara"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 8,
+              "name": "Chivas",
+              "logo": "",
+              "slug": "chivas"
+            },
+            "away": {
+              "id": 6,
+              "name": "Pumas UNAM",
+              "logo": "",
+              "slug": "pumas-unam"
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 0
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "url": "leon-vs-atletico-san-luis.html",
+          "fixture": {
+            "id": 2909,
+            "date": "2026-09-14T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {
+              "name": "Estadio León",
+              "city": "León, Guanajuato"
+            }
+          },
+          "league": {
+            "round": "Jornada 8"
+          },
+          "teams": {
+            "home": {
+              "id": 14,
+              "name": "León",
+              "logo": "",
+              "slug": "leon"
+            },
+            "away": {
+              "id": 15,
+              "name": "Atlético de San Luis",
+              "logo": "",
+              "slug": "atletico-san-luis"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3003,
+            "date": "2026-09-18T20:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 12,
+              "name": "Puebla",
+              "logo": "",
+              "slug": "puebla"
+            },
+            "away": {
+              "id": 11,
+              "name": "Atlante",
+              "logo": "",
+              "slug": "atlante"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3004,
+            "date": "2026-09-18T21:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 18,
+              "name": "FC Juárez",
+              "logo": "",
+              "slug": "fc-juarez"
+            },
+            "away": {
+              "id": 16,
+              "name": "Tigres UANL",
+              "logo": "",
+              "slug": "tigres-uanl"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 0
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3005,
+            "date": "2026-09-19T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 15,
+              "name": "Atlético de San Luis",
+              "logo": "",
+              "slug": "atletico-san-luis"
+            },
+            "away": {
+              "id": 10,
+              "name": "Necaxa",
+              "logo": "",
+              "slug": "necaxa"
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3006,
+            "date": "2026-09-19T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 4,
+              "name": "Atlas",
+              "logo": "",
+              "slug": "atlas"
+            },
+            "away": {
+              "id": 6,
+              "name": "Pumas UNAM",
+              "logo": "",
+              "slug": "pumas-unam"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3007,
+            "date": "2026-09-19T19:10:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 3,
+              "name": "Monterrey",
+              "logo": "",
+              "slug": "monterrey"
+            },
+            "away": {
+              "id": 9,
+              "name": "Cruz Azul",
+              "logo": "",
+              "slug": "cruz-azul"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3008,
+            "date": "2026-09-19T21:15:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 1,
+              "name": "América",
+              "logo": "",
+              "slug": "america"
+            },
+            "away": {
+              "id": 8,
+              "name": "Chivas",
+              "logo": "",
+              "slug": "chivas"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3009,
+            "date": "2026-09-20T18:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 5,
+              "name": "Toluca",
+              "logo": "",
+              "slug": "toluca"
+            },
+            "away": {
+              "id": 17,
+              "name": "Santos Laguna",
+              "logo": "",
+              "slug": "santos-laguna"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 3
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3010,
+            "date": "2026-09-20T17:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 13,
+              "name": "Pachuca",
+              "logo": "",
+              "slug": "pachuca"
+            },
+            "away": {
+              "id": 2,
+              "name": "Tijuana",
+              "logo": "",
+              "slug": "tijuana"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 2
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3011,
+            "date": "2026-09-20T20:05:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 9"
+          },
+          "teams": {
+            "home": {
+              "id": 7,
+              "name": "Querétaro",
+              "logo": "",
+              "slug": "queretaro"
+            },
+            "away": {
+              "id": 14,
+              "name": "León",
+              "logo": "",
+              "slug": "leon"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3101,
+            "date": "2026-09-25T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 11,
+              "name": "Atlante",
+              "logo": "",
+              "slug": "atlante"
+            },
+            "away": {
+              "id": 3,
+              "name": "Monterrey",
+              "logo": "",
+              "slug": "monterrey"
+            }
+          },
+          "goals": {
+            "home": 4,
+            "away": 2
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3102,
+            "date": "2026-09-25T21:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 2,
+              "name": "Tijuana",
+              "logo": "",
+              "slug": "tijuana"
+            },
+            "away": {
+              "id": 4,
+              "name": "Atlas",
+              "logo": "",
+              "slug": "atlas"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 3
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3103,
+            "date": "2026-09-26T17:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 9,
+              "name": "Cruz Azul",
+              "logo": "",
+              "slug": "cruz-azul"
+            },
+            "away": {
+              "id": 5,
+              "name": "Toluca",
+              "logo": "",
+              "slug": "toluca"
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 3
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3104,
+            "date": "2026-09-26T17:06:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 8,
+              "name": "Chivas",
+              "logo": "",
+              "slug": "chivas"
+            },
+            "away": {
+              "id": 7,
+              "name": "Querétaro",
+              "logo": "",
+              "slug": "queretaro"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 2
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3105,
+            "date": "2026-09-26T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 17,
+              "name": "Santos Laguna",
+              "logo": "",
+              "slug": "santos-laguna"
+            },
+            "away": {
+              "id": 13,
+              "name": "Pachuca",
+              "logo": "",
+              "slug": "pachuca"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3106,
+            "date": "2026-09-26T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 16,
+              "name": "Tigres UANL",
+              "logo": "",
+              "slug": "tigres-uanl"
+            },
+            "away": {
+              "id": 12,
+              "name": "Puebla",
+              "logo": "",
+              "slug": "puebla"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 0
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3107,
+            "date": "2026-09-27T12:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 6,
+              "name": "Pumas UNAM",
+              "logo": "",
+              "slug": "pumas-unam"
+            },
+            "away": {
+              "id": 15,
+              "name": "Atlético de San Luis",
+              "logo": "",
+              "slug": "atletico-san-luis"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 3
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3108,
+            "date": "2026-09-27T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 14,
+              "name": "León",
+              "logo": "",
+              "slug": "leon"
+            },
+            "away": {
+              "id": 18,
+              "name": "FC Juárez",
+              "logo": "",
+              "slug": "fc-juarez"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 1
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3109,
+            "date": "2026-09-27T21:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 10"
+          },
+          "teams": {
+            "home": {
+              "id": 10,
+              "name": "Necaxa",
+              "logo": "",
+              "slug": "necaxa"
+            },
+            "away": {
+              "id": 1,
+              "name": "América",
+              "logo": "",
+              "slug": "america"
+            }
+          },
+          "goals": {
+            "home": 2,
+            "away": 4
+          },
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3201,
+            "date": "2026-10-09T19:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 12,
+              "name": "Puebla",
+              "logo": "",
+              "slug": "puebla"
+            },
+            "away": {
+              "id": 14,
+              "name": "León",
+              "logo": "",
+              "slug": "leon"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "timeConfirmed": false,
+          "source": "https://www.tudn.com/futbol/liga-mx/donde-ver-jornada-11-apertura-2026-liga-mx-partidos-resultados-tabla-general/"
+        },
+        {
+          "fixture": {
+            "id": 3202,
+            "date": "2026-10-09T21:00:00-06:00",
+            "status": {
+              "short": "FT"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 16,
+              "name": "Tigres UANL",
+              "logo": "",
+              "slug": "tigres-uanl"
+            },
+            "away": {
+              "id": 5,
+              "name": "Toluca",
+              "logo": "",
+              "slug": "toluca"
+            }
+          },
+          "goals": {
+            "home": 3,
+            "away": 2
+          },
+          "timeConfirmed": false,
+          "source": "https://www.tudn.com/futbol/liga-mx/donde-ver-jornada-11-apertura-2026-liga-mx-partidos-resultados-tabla-general/"
+        },
+        {
+          "fixture": {
+            "id": 3203,
+            "date": "2026-10-10T17:00:00-06:00",
+            "status": {
+              "short": "TBD"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 18,
+              "name": "FC Juárez",
+              "logo": "",
+              "slug": "fc-juarez"
+            },
+            "away": {
+              "id": 2,
+              "name": "Tijuana",
+              "logo": "",
+              "slug": "tijuana"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3204,
+            "date": "2026-10-10T17:00:00-06:00",
+            "status": {
+              "short": "TBD"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 7,
+              "name": "Querétaro",
+              "logo": "",
+              "slug": "queretaro"
+            },
+            "away": {
+              "id": 11,
+              "name": "Atlante",
+              "logo": "",
+              "slug": "atlante"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3205,
+            "date": "2026-10-10T19:00:00-06:00",
+            "status": {
+              "short": "TBD"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 4,
+              "name": "Atlas",
+              "logo": "",
+              "slug": "atlas"
+            },
+            "away": {
+              "id": 8,
+              "name": "Chivas",
+              "logo": "",
+              "slug": "chivas"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3206,
+            "date": "2026-10-10T21:00:00-06:00",
+            "status": {
+              "short": "TBD"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 1,
+              "name": "América",
+              "logo": "",
+              "slug": "america"
+            },
+            "away": {
+              "id": 3,
+              "name": "Monterrey",
+              "logo": "",
+              "slug": "monterrey"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3207,
+            "date": "2026-10-11T17:00:00-06:00",
+            "status": {
+              "short": "TBD"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 15,
+              "name": "Atlético de San Luis",
+              "logo": "",
+              "slug": "atletico-san-luis"
+            },
+            "away": {
+              "id": 17,
+              "name": "Santos Laguna",
+              "logo": "",
+              "slug": "santos-laguna"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3208,
+            "date": "2026-10-11T17:15:00-06:00",
+            "status": {
+              "short": "TBD"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 13,
+              "name": "Pachuca",
+              "logo": "",
+              "slug": "pachuca"
+            },
+            "away": {
+              "id": 10,
+              "name": "Necaxa",
+              "logo": "",
+              "slug": "necaxa"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 3209,
+            "date": "2026-10-11T19:00:00-06:00",
+            "status": {
+              "short": "TBD"
+            }
+          },
+          "league": {
+            "round": "Jornada 11"
+          },
+          "teams": {
+            "home": {
+              "id": 6,
+              "name": "Pumas UNAM",
+              "logo": "",
+              "slug": "pumas-unam"
+            },
+            "away": {
+              "id": 9,
+              "name": "Cruz Azul",
+              "logo": "",
+              "slug": "cruz-azul"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "source": "Archivo previamente publicado en FútbolMX"
+        },
+        {
+          "fixture": {
+            "id": 155068,
+            "date": "2026-10-30T19:00:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Libertad Financiera"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 15,
+              "name": "Atlético de San Luis",
+              "logo": "",
+              "slug": "atletico-san-luis"
+            },
+            "away": {
+              "id": 4,
+              "name": "Atlas",
+              "logo": "",
+              "slug": "atlas"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155068/eyJpZENsdWJsb2NhbCI6IjExMjIwIiwiaWRDbHVidmlzaXRhIjoiMTA0NDUiLCJpZFBhcnRpZG8iOiIxNTUwNjgifQ==/minuto-a-minuto-club-atletico-de-san-luis-vs-atlas-jornada-15-estadio-libertad-financiera-nd",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155069,
+            "date": "2026-10-30T19:00:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Olímpico Benito Juárez"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 18,
+              "name": "FC Juárez",
+              "logo": "",
+              "slug": "fc-juarez"
+            },
+            "away": {
+              "id": 7,
+              "name": "Querétaro",
+              "logo": "",
+              "slug": "queretaro"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155069/eyJpZENsdWJsb2NhbCI6IjExNzkwIiwiaWRDbHVidmlzaXRhIjoiMTM2NjgiLCJpZFBhcnRpZG8iOiIxNTUwNjkifQ==/minuto-a-minuto-fc-juarez-vs-gallos-blancos-de-queretaro-jornada-15-estadio-olimpico-benito-juarez-nd",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155071,
+            "date": "2026-10-30T21:00:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Cuauhtémoc"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 12,
+              "name": "Puebla",
+              "logo": "",
+              "slug": "puebla"
+            },
+            "away": {
+              "id": 6,
+              "name": "Pumas UNAM",
+              "logo": "",
+              "slug": "pumas-unam"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155071/eyJpZENsdWJsb2NhbCI6IjExNTUwIiwiaWRDbHVidmlzaXRhIjoiMTgiLCJpZFBhcnRpZG8iOiIxNTUwNzEifQ==/minuto-a-minuto-puebla-fc-vs-universidad-nacional-jornada-15-estadio-cuauhtemoc-nd",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155073,
+            "date": "2026-10-31T17:00:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Sede por confirmar"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 13,
+              "name": "Pachuca",
+              "logo": "",
+              "slug": "pachuca"
+            },
+            "away": {
+              "id": 16,
+              "name": "Tigres UANL",
+              "logo": "",
+              "slug": "tigres-uanl"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155073/eyJpZENsdWJsb2NhbCI6IjExIiwiaWRDbHVidmlzaXRhIjoiMTYiLCJpZFBhcnRpZG8iOiIxNTUwNzMifQ==/minuto-a-minuto-pachuca-vs-tigres-de-la-uanl-jornada-15-estadio-hidalgo-nd",
+          "note": "Sede pendiente de confirmar: el calendario indica Hidalgo y la previa Cuauhtémoc."
+        },
+        {
+          "fixture": {
+            "id": 155075,
+            "date": "2026-10-31T19:05:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Estadio BBVA"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 3,
+              "name": "Monterrey",
+              "logo": "",
+              "slug": "monterrey"
+            },
+            "away": {
+              "id": 2,
+              "name": "Tijuana",
+              "logo": "",
+              "slug": "tijuana"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155075/eyJpZENsdWJsb2NhbCI6IjE0IiwiaWRDbHVidmlzaXRhIjoiNSIsImlkUGFydGlkbyI6IjE1NTA3NSJ9/minuto-a-minuto-monterrey-vs-tijuana-jornada-15-estadio-bbva-nd",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155074,
+            "date": "2026-10-31T19:07:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Estadio AKRON"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 8,
+              "name": "Chivas",
+              "logo": "",
+              "slug": "chivas"
+            },
+            "away": {
+              "id": 11,
+              "name": "Atlante",
+              "logo": "",
+              "slug": "atlante"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155074/eyJpZENsdWJsb2NhbCI6IjciLCJpZENsdWJ2aXNpdGEiOiIxNDI1NyIsImlkUGFydGlkbyI6IjE1NTA3NCJ9/minuto-a-minuto-guadalajara-vs-atlante-jornada-15-estadio-akron-nd",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155076,
+            "date": "2026-10-31T21:10:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Banorte"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 1,
+              "name": "América",
+              "logo": "",
+              "slug": "america"
+            },
+            "away": {
+              "id": 5,
+              "name": "Toluca",
+              "logo": "",
+              "slug": "toluca"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155076/eyJpZENsdWJsb2NhbCI6IjEiLCJpZENsdWJ2aXNpdGEiOiIxNyIsImlkUGFydGlkbyI6IjE1NTA3NiJ9/minuto-a-minuto-america-vs-toluca-jornada-15-estadio-banorte-nd",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155078,
+            "date": "2026-11-01T17:00:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "TSM Corona"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 17,
+              "name": "Santos Laguna",
+              "logo": "",
+              "slug": "santos-laguna"
+            },
+            "away": {
+              "id": 10,
+              "name": "Necaxa",
+              "logo": "",
+              "slug": "necaxa"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155078/eyJpZENsdWJsb2NhbCI6IjE0MTAyIiwiaWRDbHVidmlzaXRhIjoiMjkiLCJpZFBhcnRpZG8iOiIxNTUwNzgifQ==/minuto-a-minuto-santos-laguna-vs-necaxa-jornada-15-estadio-tsm-corona-nd",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155079,
+            "date": "2026-11-01",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Banorte"
+            }
+          },
+          "league": {
+            "round": "Jornada 15"
+          },
+          "teams": {
+            "home": {
+              "id": 9,
+              "name": "Cruz Azul",
+              "logo": "",
+              "slug": "cruz-azul"
+            },
+            "away": {
+              "id": 14,
+              "name": "León",
+              "logo": "",
+              "slug": "leon"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": false,
+          "rescheduled": false,
+          "source": "https://ligamx.net/cancha/mxm/155079/eyJpZENsdWJsb2NhbCI6IjEyNTY2IiwiaWRDbHVidmlzaXRhIjoiOSIsImlkUGFydGlkbyI6IjE1NTA3OSJ9/minuto-a-minuto-cruz-azul-vs-leon-jornada-15-estadio-banorte-nd",
+          "note": "Hora pendiente de confirmar: las publicaciones oficiales consultadas difieren."
+        },
+        {
+          "fixture": {
+            "id": 155080,
+            "date": "2026-10-28T21:00:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "Banorte"
+            }
+          },
+          "league": {
+            "round": "Jornada 7"
+          },
+          "teams": {
+            "home": {
+              "id": 1,
+              "name": "América",
+              "logo": "",
+              "slug": "america"
+            },
+            "away": {
+              "id": 2,
+              "name": "Tijuana",
+              "logo": "",
+              "slug": "tijuana"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": true,
+          "source": "https://ligamx.net/cancha/mxm/155080/eyJpZENsdWJsb2NhbCI6IjEiLCJpZENsdWJ2aXNpdGEiOiI1IiwiaWRQYXJ0aWRvIjoiMTU1MDgwIn0=/minuto-a-minuto--vs---estadio--",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 155072,
+            "date": "2026-11-14T17:00:00-06:00",
+            "status": {
+              "short": "NS"
+            },
+            "venue": {
+              "name": "La Corregidora"
+            }
+          },
+          "league": {
+            "round": "Jornada 7"
+          },
+          "teams": {
+            "home": {
+              "id": 7,
+              "name": "Querétaro",
+              "logo": "",
+              "slug": "queretaro"
+            },
+            "away": {
+              "id": 3,
+              "name": "Monterrey",
+              "logo": "",
+              "slug": "monterrey"
+            }
+          },
+          "goals": {
+            "home": null,
+            "away": null
+          },
+          "timeConfirmed": true,
+          "rescheduled": true,
+          "source": "https://ligamx.net/cancha/mxm/155072/eyJpZENsdWJsb2NhbCI6IjEzNjY4IiwiaWRDbHVidmlzaXRhIjoiMTQiLCJpZFBhcnRpZG8iOiIxNTUwNzIifQ==/minuto-a-minuto--vs---estadio--",
+          "note": ""
+        },
+        {
+          "fixture": {
+            "id": 3401,
+            "date": "2026-10-23",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 10,
+              "name": "Necaxa",
+              "logo": "",
+              "slug": "necaxa"
+            },
+            "away": {
+              "id": 18,
+              "name": "FC Juárez",
+              "logo": "",
+              "slug": "fc-juarez"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48093/lo-que-dejo-la-jornada-14"
+        },
+        {
+          "fixture": {
+            "id": 3402,
+            "date": "2026-10-23",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 11,
+              "name": "Atlante",
+              "logo": "",
+              "slug": "atlante"
+            },
+            "away": {
+              "id": 15,
+              "name": "Atlético de San Luis",
+              "logo": "",
+              "slug": "atletico-san-luis"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48093/lo-que-dejo-la-jornada-14"
+        },
+        {
+          "fixture": {
+            "id": 3403,
+            "date": "2026-10-24",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 14,
+              "name": "León",
+              "logo": "",
+              "slug": "leon"
+            },
+            "away": {
+              "id": 5,
+              "name": "Toluca",
+              "logo": "",
+              "slug": "toluca"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48093/lo-que-dejo-la-jornada-14"
+        },
+        {
+          "fixture": {
+            "id": 3404,
+            "date": "2026-10-24",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 3,
+              "name": "Monterrey",
+              "logo": "",
+              "slug": "monterrey"
+            },
+            "away": {
+              "id": 8,
+              "name": "Chivas",
+              "logo": "",
+              "slug": "chivas"
+            }
+          },
+          "goals": {
+            "home": 0,
+            "away": 1
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48078/victoria-de-chivas-contra-monterrey-en-la-jornada-14"
+        },
+        {
+          "fixture": {
+            "id": 3405,
+            "date": "2026-10-24",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 6,
+              "name": "Pumas UNAM",
+              "logo": "",
+              "slug": "pumas-unam"
+            },
+            "away": {
+              "id": 16,
+              "name": "Tigres UANL",
+              "logo": "",
+              "slug": "tigres-uanl"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 1
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48079/pumas-y-tigres-empatan-por-la-minima-en-ciudad-universitaria"
+        },
+        {
+          "fixture": {
+            "id": 3406,
+            "date": "2026-10-25",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 1,
+              "name": "América",
+              "logo": "",
+              "slug": "america"
+            },
+            "away": {
+              "id": 13,
+              "name": "Pachuca",
+              "logo": "",
+              "slug": "pachuca"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 2
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48093/lo-que-dejo-la-jornada-14"
+        },
+        {
+          "fixture": {
+            "id": 3407,
+            "date": "2026-10-25",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 4,
+              "name": "Atlas",
+              "logo": "",
+              "slug": "atlas"
+            },
+            "away": {
+              "id": 12,
+              "name": "Puebla",
+              "logo": "",
+              "slug": "puebla"
+            }
+          },
+          "goals": {
+            "home": 4,
+            "away": 3
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48085/atlas-vence-al-puebla-en-un-partidazo"
+        },
+        {
+          "fixture": {
+            "id": 3408,
+            "date": "2026-10-25",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 7,
+              "name": "Querétaro",
+              "logo": "",
+              "slug": "queretaro"
+            },
+            "away": {
+              "id": 9,
+              "name": "Cruz Azul",
+              "logo": "",
+              "slug": "cruz-azul"
+            }
+          },
+          "goals": {
+            "home": 1,
+            "away": 3
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48088/cruz-azul-vence-a-queretaro-y-sigue-en-lo-alto-de-la-tabla"
+        },
+        {
+          "fixture": {
+            "id": 3409,
+            "date": "2026-10-25",
+            "status": {
+              "short": "FT"
+            },
+            "venue": {}
+          },
+          "league": {
+            "round": "Jornada 14"
+          },
+          "teams": {
+            "home": {
+              "id": 2,
+              "name": "Tijuana",
+              "logo": "",
+              "slug": "tijuana"
+            },
+            "away": {
+              "id": 17,
+              "name": "Santos Laguna",
+              "logo": "",
+              "slug": "santos-laguna"
+            }
+          },
+          "goals": {
+            "home": 4,
+            "away": 1
+          },
+          "timeConfirmed": false,
+          "source": "https://ligamx.net/cancha/detallenoticia/48089/el-xolaje-golea-en-casa"
+        }
+      ],
+      "teams": [
+        {
+          "team": {
+            "id": 1,
+            "name": "América",
+            "logo": "",
+            "slug": "america"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 2,
+            "name": "Tijuana",
+            "logo": "",
+            "slug": "tijuana"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 3,
+            "name": "Monterrey",
+            "logo": "",
+            "slug": "monterrey"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 4,
+            "name": "Atlas",
+            "logo": "",
+            "slug": "atlas"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 5,
+            "name": "Toluca",
+            "logo": "",
+            "slug": "toluca"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 6,
+            "name": "Pumas UNAM",
+            "logo": "",
+            "slug": "pumas-unam"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 7,
+            "name": "Querétaro",
+            "logo": "",
+            "slug": "queretaro"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 8,
+            "name": "Chivas",
+            "logo": "",
+            "slug": "chivas"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 9,
+            "name": "Cruz Azul",
+            "logo": "",
+            "slug": "cruz-azul"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 10,
+            "name": "Necaxa",
+            "logo": "",
+            "slug": "necaxa"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 11,
+            "name": "Atlante",
+            "logo": "",
+            "slug": "atlante"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 12,
+            "name": "Puebla",
+            "logo": "",
+            "slug": "puebla"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 13,
+            "name": "Pachuca",
+            "logo": "",
+            "slug": "pachuca"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 14,
+            "name": "León",
+            "logo": "",
+            "slug": "leon"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 15,
+            "name": "Atlético de San Luis",
+            "logo": "",
+            "slug": "atletico-san-luis"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 16,
+            "name": "Tigres UANL",
+            "logo": "",
+            "slug": "tigres-uanl"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 17,
+            "name": "Santos Laguna",
+            "logo": "",
+            "slug": "santos-laguna"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        },
+        {
+          "team": {
+            "id": 18,
+            "name": "FC Juárez",
+            "logo": "",
+            "slug": "fc-juarez"
+          },
+          "venue": {
+            "name": "Liga MX · Apertura 2026"
+          }
+        }
+      ]
+    }
+  }
+}

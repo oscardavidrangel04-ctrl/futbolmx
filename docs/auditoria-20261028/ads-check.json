@@ -1,0 +1,129 @@
+{
+  "report": [
+    {
+      "mode": "mock",
+      "width": 390,
+      "initial": 0,
+      "requests": [
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+        "https://czernik.org/21/03c59d9181eeeb9f45b2666152574003"
+      ],
+      "frames": 2,
+      "overflow": false,
+      "errors": [],
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "nestedFrames": [
+        "https://futbolmx.vercel.app/tabla.html",
+        "https://futbolmx.vercel.app/ads/mobile.html",
+        "https://futbolmx.vercel.app/ads/native.html"
+      ],
+      "states": [
+        {
+          "type": "banner",
+          "state": "script-loaded"
+        },
+        {
+          "type": "native",
+          "state": "script-loaded"
+        }
+      ]
+    },
+    {
+      "mode": "mock",
+      "width": 1366,
+      "initial": 0,
+      "requests": [
+        "https://czernik.org/22/34e5a79932669215461b5d5cea7fe70a",
+        "https://czernik.org/21/03c59d9181eeeb9f45b2666152574003"
+      ],
+      "frames": 2,
+      "overflow": false,
+      "errors": [],
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "nestedFrames": [
+        "https://futbolmx.vercel.app/tabla.html",
+        "https://futbolmx.vercel.app/ads/rectangle.html",
+        "https://futbolmx.vercel.app/ads/native.html"
+      ],
+      "states": [
+        {
+          "type": "banner",
+          "state": "script-loaded"
+        },
+        {
+          "type": "native",
+          "state": "script-loaded"
+        }
+      ]
+    },
+    {
+      "mode": "failure",
+      "width": 390,
+      "initial": 0,
+      "requests": [
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+        "https://czernik.org/21/03c59d9181eeeb9f45b2666152574003"
+      ],
+      "frames": 2,
+      "overflow": false,
+      "errors": [],
+      "consoleErrors": [
+        "Failed to load resource: net::ERR_FAILED",
+        "Failed to load resource: net::ERR_FAILED",
+        "Failed to load resource: net::ERR_FAILED",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "nestedFrames": [
+        "https://futbolmx.vercel.app/tabla.html",
+        "https://futbolmx.vercel.app/ads/mobile.html",
+        "https://futbolmx.vercel.app/ads/native.html"
+      ],
+      "states": [
+        {
+          "type": "banner",
+          "state": "unavailable"
+        },
+        {
+          "type": "native",
+          "state": "unavailable"
+        }
+      ]
+    },
+    {
+      "mode": "real",
+      "width": 390,
+      "initial": 0,
+      "requests": [
+        "https://czernik.org/22/6aa9425f6277555ea0ab6e545b547762",
+        "https://czernik.org/21/03c59d9181eeeb9f45b2666152574003"
+      ],
+      "frames": 2,
+      "overflow": false,
+      "errors": [],
+      "consoleErrors": [],
+      "nestedFrames": [
+        "https://futbolmx.vercel.app/tabla.html",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261028/r20190131/zrt_lookup_fy2021.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1606770348282610&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1793248539&plat=3%3A65536%2C4%3A65536%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Ffutbolmx.vercel.app%2Ftabla.html&pra=5&aiof=14&asro=0&aimartd=4&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU2LjAuNDMxNC41MCIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjguMC4wLjAiXSxbIkNocm9taXVtIiwiMTU2LjAuODA3OC40OSJdLFsiTWljcm9zb2Z0IEVkZ2UiLCIxNTYuMC40MzE0LjUwIl1dLDBd&dt=1793248539302&bpp=2&bdt=169&idt=109&shv=r20261028&mjsv=m202610260101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7957187002437&frm=20&pv=2&u_tz=-360&u_his=2&u_h=844&u_w=390&u_ah=844&u_aw=390&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=390&bih=844&scr_x=0&scr_y=0&eid=95401823%2C95400480%2C95404665%2C95405491%2C95405781%2C95406273%2C95407167%2C95407148%2C122881896&oid=2&pvsid=4501330254173303&tmod=952227263&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C390%2C0%2C516%2C844%2C390%2C844&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.32&ifi=1&uci=a!1&fsb=1&dtd=123",
+        "https://futbolmx.vercel.app/ads/mobile.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://futbolmx.vercel.app/ads/native.html"
+      ],
+      "states": [
+        {
+          "type": "banner",
+          "state": "script-loaded"
+        },
+        {
+          "type": "native",
+          "state": "script-loaded"
+        }
+      ]
+    }
+  ],
+  "note": "Mock/failure tests verify mechanics only. Real network requests do not establish creative fill, viewability or revenue."
+}

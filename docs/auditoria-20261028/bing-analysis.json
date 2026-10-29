@@ -1,0 +1,2794 @@
+{
+  "totals": {
+    "CountryReport": {
+      "rows": 11,
+      "impressions": 48677,
+      "clicks": 274,
+      "ctr": 0.5628941800028762
+    },
+    "DeviceReport": {
+      "rows": 2,
+      "impressions": 48677,
+      "clicks": 274,
+      "ctr": 0.5628941800028762
+    },
+    "PageTrafficReport": {
+      "rows": 49,
+      "impressions": 47739,
+      "clicks": 268,
+      "ctr": 0.5613858689959991
+    },
+    "KeywordReport": {
+      "rows": 275,
+      "impressions": 29876,
+      "clicks": 189,
+      "ctr": 0.6326148078725398
+    },
+    "SearchPerformanceOverview_All": {
+      "rows": 46,
+      "impressions": 48677,
+      "clicks": 274,
+      "ctr": 0.5628941800028762
+    }
+  },
+  "period": {
+    "start": "9/9/2026 0:00:00",
+    "end": "24/10/2026 0:00:00",
+    "exportDate": "2026-10-27"
+  },
+  "urls": [
+    {
+      "url": "https://futbolmx.vercel.app/tabla.html",
+      "impressions": 33885,
+      "clicks": 160,
+      "ctr": 0.4721853327431017,
+      "position": 6.936281416556,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/partidos.html",
+      "impressions": 12708,
+      "clicks": 78,
+      "ctr": 0.6137865911237016,
+      "position": 6.758034820585458,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornada-9-liga-mx-2026.html",
+      "impressions": 225,
+      "clicks": 5,
+      "ctr": 2.2222222222222223,
+      "position": 6.724446666666666,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/simulador.html",
+      "impressions": 126,
+      "clicks": 7,
+      "ctr": 5.555555555555555,
+      "position": 4.650793650793652,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornada-7-liga-mx-2026.html",
+      "impressions": 115,
+      "clicks": 2,
+      "ctr": 1.7391304347826086,
+      "position": 7.721722608695653,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/cuantos-partidos-tiene-liga-mx.html",
+      "impressions": 111,
+      "clicks": 6,
+      "ctr": 5.405405405405405,
+      "position": 3.3243459459459457,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornada-14-liga-mx-2026.html",
+      "impressions": 92,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.967378260869565,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/",
+      "impressions": 87,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.252870114942528,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/cuando-juega-leon.html",
+      "impressions": 80,
+      "clicks": 2,
+      "ctr": 2.5,
+      "position": 7.112501249999999,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornada-12-liga-mx-2026.html",
+      "impressions": 75,
+      "clicks": 4,
+      "ctr": 5.333333333333334,
+      "position": 6.586678666666667,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornada-13-liga-mx-2026.html",
+      "impressions": 72,
+      "clicks": 1,
+      "ctr": 1.3888888888888888,
+      "position": 7.458344444444445,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/interior-en-futbol.html",
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.411770588235294,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/que-es-la-cantera-en-futbol.html",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.266653333333333,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/tiro-de-esquina-futbol.html",
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.545454545454546,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/formato-liguilla-liga-mx-2026.html",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.2999600000000004,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/libero-en-futbol.html",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.2,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/liga-mx-femenil.html",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.75,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/delantero-centro-futbol.html",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.428585714285715,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/ultimos-20-campeones-liga-mx.html",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.833333333333333,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/extremo-en-futbol.html",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/doble-pivote.html",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.166666666666667,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/apertura-y-clausura-liga-mx.html",
+      "impressions": 6,
+      "clicks": 1,
+      "ctr": 16.666666666666664,
+      "position": 5.333333333333333,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/mediocampista-en-futbol.html",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.166666666666667,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/tarjetas-amarillas-liga-mx.html",
+      "impressions": 5,
+      "clicks": 1,
+      "ctr": 20,
+      "position": 6.2,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/cuando-juega-toluca.html",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.25,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/aficion-liga-mx.html",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/posicion-de-portero.html",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/falso-nueve.html",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.25,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/equipo-santos-laguna.html",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/lateral-en-futbol.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/carrilero-en-futbol.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/tabla-porcentual-liga-mx.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornada-17-liga-mx-2026.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3,
+      "group": "A"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/diferencia-de-goles-liga-mx.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/cuantos-extranjeros-liga-mx.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/equipo-leon.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/cuando-juega-atlas.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/atlas-vs-pumas.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/historia-tigres.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/historia-chivas.html",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/cuartos-de-final-liga-mx-femenil.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3,
+      "group": "A"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/arbitro-asistente-futbol.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/resultados.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/descenso-liga-mx.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/estadio-hidalgo.html",
+      "impressions": 1,
+      "clicks": 1,
+      "ctr": 100,
+      "position": 6,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornada-15-liga-mx-2026.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/juego-de-posicion.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/jornadas-liga-mx-2026.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6,
+      "group": "B"
+    },
+    {
+      "url": "https://futbolmx.vercel.app/cuando-juega-america.html",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6,
+      "group": "B"
+    }
+  ],
+  "groups": {
+    "A": [
+      {
+        "url": "https://futbolmx.vercel.app/jornada-17-liga-mx-2026.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3,
+        "group": "A"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/cuartos-de-final-liga-mx-femenil.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3,
+        "group": "A"
+      }
+    ],
+    "B": [
+      {
+        "url": "https://futbolmx.vercel.app/tabla.html",
+        "impressions": 33885,
+        "clicks": 160,
+        "ctr": 0.4721853327431017,
+        "position": 6.936281416556,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/partidos.html",
+        "impressions": 12708,
+        "clicks": 78,
+        "ctr": 0.6137865911237016,
+        "position": 6.758034820585458,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/jornada-9-liga-mx-2026.html",
+        "impressions": 225,
+        "clicks": 5,
+        "ctr": 2.2222222222222223,
+        "position": 6.724446666666666,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/simulador.html",
+        "impressions": 126,
+        "clicks": 7,
+        "ctr": 5.555555555555555,
+        "position": 4.650793650793652,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/jornada-7-liga-mx-2026.html",
+        "impressions": 115,
+        "clicks": 2,
+        "ctr": 1.7391304347826086,
+        "position": 7.721722608695653,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/cuantos-partidos-tiene-liga-mx.html",
+        "impressions": 111,
+        "clicks": 6,
+        "ctr": 5.405405405405405,
+        "position": 3.3243459459459457,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/jornada-14-liga-mx-2026.html",
+        "impressions": 92,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.967378260869565,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/",
+        "impressions": 87,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.252870114942528,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/cuando-juega-leon.html",
+        "impressions": 80,
+        "clicks": 2,
+        "ctr": 2.5,
+        "position": 7.112501249999999,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/jornada-12-liga-mx-2026.html",
+        "impressions": 75,
+        "clicks": 4,
+        "ctr": 5.333333333333334,
+        "position": 6.586678666666667,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/jornada-13-liga-mx-2026.html",
+        "impressions": 72,
+        "clicks": 1,
+        "ctr": 1.3888888888888888,
+        "position": 7.458344444444445,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/interior-en-futbol.html",
+        "impressions": 17,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4.411770588235294,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/que-es-la-cantera-en-futbol.html",
+        "impressions": 15,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3.266653333333333,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/tiro-de-esquina-futbol.html",
+        "impressions": 11,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.545454545454546,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/formato-liguilla-liga-mx-2026.html",
+        "impressions": 10,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.2999600000000004,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/libero-en-futbol.html",
+        "impressions": 10,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.2,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/liga-mx-femenil.html",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.75,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/delantero-centro-futbol.html",
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.428585714285715,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/ultimos-20-campeones-liga-mx.html",
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4.833333333333333,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/extremo-en-futbol.html",
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/doble-pivote.html",
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.166666666666667,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/apertura-y-clausura-liga-mx.html",
+        "impressions": 6,
+        "clicks": 1,
+        "ctr": 16.666666666666664,
+        "position": 5.333333333333333,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/mediocampista-en-futbol.html",
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.166666666666667,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/tarjetas-amarillas-liga-mx.html",
+        "impressions": 5,
+        "clicks": 1,
+        "ctr": 20,
+        "position": 6.2,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/cuando-juega-toluca.html",
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8.25,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/aficion-liga-mx.html",
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/posicion-de-portero.html",
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/falso-nueve.html",
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.25,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/equipo-santos-laguna.html",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/lateral-en-futbol.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4.5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/carrilero-en-futbol.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/tabla-porcentual-liga-mx.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/diferencia-de-goles-liga-mx.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/cuantos-extranjeros-liga-mx.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8.5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/equipo-leon.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/cuando-juega-atlas.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/atlas-vs-pumas.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/historia-tigres.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8.5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/historia-chivas.html",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/arbitro-asistente-futbol.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/resultados.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/descenso-liga-mx.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/estadio-hidalgo.html",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 100,
+        "position": 6,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/jornada-15-liga-mx-2026.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 10,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/juego-de-posicion.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/jornadas-liga-mx-2026.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6,
+        "group": "B"
+      },
+      {
+        "url": "https://futbolmx.vercel.app/cuando-juega-america.html",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6,
+        "group": "B"
+      }
+    ],
+    "C": [],
+    "D": []
+  },
+  "groupE": {
+    "label": "Ausentes del export de páginas; no demuestra cero impresiones ni falta de indexación",
+    "urls": [
+      "https://futbolmx.vercel.app/calendario-liga-mx.html",
+      "https://futbolmx.vercel.app/jornada-8-liga-mx-2026.html",
+      "https://futbolmx.vercel.app/tabla-de-goleo-liga-mx.html",
+      "https://futbolmx.vercel.app/equipos.html",
+      "https://futbolmx.vercel.app/metodologia.html",
+      "https://futbolmx.vercel.app/leon-vs-atletico-san-luis.html",
+      "https://futbolmx.vercel.app/puebla-vs-toluca.html",
+      "https://futbolmx.vercel.app/puebla-vs-atlante.html",
+      "https://futbolmx.vercel.app/juarez-vs-tigres.html",
+      "https://futbolmx.vercel.app/atletico-san-luis-vs-necaxa.html",
+      "https://futbolmx.vercel.app/monterrey-vs-cruz-azul.html",
+      "https://futbolmx.vercel.app/america-vs-chivas.html",
+      "https://futbolmx.vercel.app/toluca-vs-santos.html",
+      "https://futbolmx.vercel.app/pachuca-vs-tijuana.html",
+      "https://futbolmx.vercel.app/queretaro-vs-leon.html",
+      "https://futbolmx.vercel.app/equipo-america.html",
+      "https://futbolmx.vercel.app/equipo-tijuana.html",
+      "https://futbolmx.vercel.app/equipo-monterrey.html",
+      "https://futbolmx.vercel.app/equipo-atlas.html",
+      "https://futbolmx.vercel.app/equipo-toluca.html",
+      "https://futbolmx.vercel.app/equipo-pumas-unam.html",
+      "https://futbolmx.vercel.app/equipo-queretaro.html",
+      "https://futbolmx.vercel.app/equipo-chivas.html",
+      "https://futbolmx.vercel.app/equipo-cruz-azul.html",
+      "https://futbolmx.vercel.app/equipo-necaxa.html",
+      "https://futbolmx.vercel.app/equipo-atlante.html",
+      "https://futbolmx.vercel.app/equipo-puebla.html",
+      "https://futbolmx.vercel.app/equipo-pachuca.html",
+      "https://futbolmx.vercel.app/equipo-atletico-san-luis.html",
+      "https://futbolmx.vercel.app/equipo-tigres-uanl.html",
+      "https://futbolmx.vercel.app/equipo-fc-juarez.html",
+      "https://futbolmx.vercel.app/campeones-liga-mx.html",
+      "https://futbolmx.vercel.app/arbitros-liga-mx.html",
+      "https://futbolmx.vercel.app/play-in-liga-mx.html",
+      "https://futbolmx.vercel.app/criterios-desempate-liga-mx.html",
+      "https://futbolmx.vercel.app/cruz-azul-vs-inter-miami.html",
+      "https://futbolmx.vercel.app/cuando-juega-cruz-azul.html",
+      "https://futbolmx.vercel.app/cuando-juega-chivas.html",
+      "https://futbolmx.vercel.app/cuando-juega-pumas.html",
+      "https://futbolmx.vercel.app/cuando-juega-tigres.html",
+      "https://futbolmx.vercel.app/tigres-vs-rayados.html",
+      "https://futbolmx.vercel.app/maximos-goleadores-pumas.html",
+      "https://futbolmx.vercel.app/jornada-10-liga-mx-2026.html",
+      "https://futbolmx.vercel.app/jornada-11-liga-mx-2026.html",
+      "https://futbolmx.vercel.app/jornada-16-liga-mx-2026.html",
+      "https://futbolmx.vercel.app/cuando-juega-monterrey.html",
+      "https://futbolmx.vercel.app/cuando-juega-pachuca.html",
+      "https://futbolmx.vercel.app/cuando-juega-necaxa.html",
+      "https://futbolmx.vercel.app/cuantos-equipos-califican-liguilla-liga-mx.html",
+      "https://futbolmx.vercel.app/como-se-calcula-la-tabla-liga-mx.html",
+      "https://futbolmx.vercel.app/articulos.html",
+      "https://futbolmx.vercel.app/jugadores-liga-mx.html",
+      "https://futbolmx.vercel.app/estadisticas-liga-mx.html",
+      "https://futbolmx.vercel.app/cuartos-de-final-liga-mx.html",
+      "https://futbolmx.vercel.app/semifinales-liga-mx.html",
+      "https://futbolmx.vercel.app/final-liga-mx.html",
+      "https://futbolmx.vercel.app/fan-id-liga-mx.html",
+      "https://futbolmx.vercel.app/liga-de-expansion-mx.html",
+      "https://futbolmx.vercel.app/mls-vs-liga-mx.html",
+      "https://futbolmx.vercel.app/historia-del-futbol-mexicano.html",
+      "https://futbolmx.vercel.app/clasicos-del-futbol-mexicano.html",
+      "https://futbolmx.vercel.app/clasico-nacional-america-chivas.html",
+      "https://futbolmx.vercel.app/clasico-joven-america-cruz-azul.html",
+      "https://futbolmx.vercel.app/clasico-regio-tigres-monterrey.html",
+      "https://futbolmx.vercel.app/clasico-tapatio-chivas-atlas.html",
+      "https://futbolmx.vercel.app/posiciones-de-futbol.html",
+      "https://futbolmx.vercel.app/como-funciona-el-var-en-liga-mx.html",
+      "https://futbolmx.vercel.app/cuantos-equipos-tiene-liga-mx.html",
+      "https://futbolmx.vercel.app/maximos-goleadores-historicos-liga-mx.html",
+      "https://futbolmx.vercel.app/como-se-organiza-un-torneo-de-liga-mx.html",
+      "https://futbolmx.vercel.app/estadios-de-liga-mx.html",
+      "https://futbolmx.vercel.app/quien-es-el-mejor-equipo-de-la-liga-mx.html",
+      "https://futbolmx.vercel.app/cual-es-el-equipo-mas-viejo-de-la-liga-mx.html",
+      "https://futbolmx.vercel.app/cuantos-puntos-se-necesitan-para-calificar-liguilla.html",
+      "https://futbolmx.vercel.app/que-necesita-un-equipo-para-calificar-liguilla.html",
+      "https://futbolmx.vercel.app/diferencia-entre-repechaje-y-play-in-liga-mx.html",
+      "https://futbolmx.vercel.app/ventaja-de-posicion-en-la-liguilla.html",
+      "https://futbolmx.vercel.app/semifinales-liga-mx-femenil.html",
+      "https://futbolmx.vercel.app/campeonas-liga-mx-femenil.html",
+      "https://futbolmx.vercel.app/reglamento-liga-mx.html",
+      "https://futbolmx.vercel.app/fuera-de-juego-liga-mx.html",
+      "https://futbolmx.vercel.app/tarjetas-rojas-liga-mx.html",
+      "https://futbolmx.vercel.app/tiempo-extra-liga-mx.html",
+      "https://futbolmx.vercel.app/tanda-de-penales-liga-mx.html",
+      "https://futbolmx.vercel.app/clasico-nacional.html",
+      "https://futbolmx.vercel.app/clasico-regio.html",
+      "https://futbolmx.vercel.app/clasico-joven.html",
+      "https://futbolmx.vercel.app/derbi-tapatio.html",
+      "https://futbolmx.vercel.app/campeon-de-campeones.html",
+      "https://futbolmx.vercel.app/superlider-liga-mx.html",
+      "https://futbolmx.vercel.app/goles-de-visitante-liga-mx.html",
+      "https://futbolmx.vercel.app/local-y-visitante-liga-mx.html",
+      "https://futbolmx.vercel.app/canteranos-liga-mx.html",
+      "https://futbolmx.vercel.app/mercado-de-fichajes-liga-mx.html",
+      "https://futbolmx.vercel.app/liga-mx-sub-23.html",
+      "https://futbolmx.vercel.app/trofeo-liga-mx.html",
+      "https://futbolmx.vercel.app/arbitro-central-liga-mx.html",
+      "https://futbolmx.vercel.app/cuarto-arbitro-futbol.html",
+      "https://futbolmx.vercel.app/linea-de-gol-futbol.html",
+      "https://futbolmx.vercel.app/tiro-libre-futbol.html",
+      "https://futbolmx.vercel.app/saque-de-banda-futbol.html",
+      "https://futbolmx.vercel.app/penalti-en-futbol.html",
+      "https://futbolmx.vercel.app/mano-en-futbol.html",
+      "https://futbolmx.vercel.app/falta-en-futbol.html",
+      "https://futbolmx.vercel.app/formacion-4-3-3.html",
+      "https://futbolmx.vercel.app/formacion-4-4-2.html",
+      "https://futbolmx.vercel.app/defensa-central-futbol.html",
+      "https://futbolmx.vercel.app/capitan-de-futbol.html",
+      "https://futbolmx.vercel.app/tiempo-de-compensacion-futbol.html",
+      "https://futbolmx.vercel.app/xg-futbol.html",
+      "https://futbolmx.vercel.app/asistencias-en-futbol.html",
+      "https://futbolmx.vercel.app/porteria-a-cero.html",
+      "https://futbolmx.vercel.app/fair-play-liga-mx.html",
+      "https://futbolmx.vercel.app/posesion-de-balon.html",
+      "https://futbolmx.vercel.app/presion-alta-futbol.html",
+      "https://futbolmx.vercel.app/contragolpe-futbol.html",
+      "https://futbolmx.vercel.app/linea-de-cinco.html",
+      "https://futbolmx.vercel.app/bloque-bajo-futbol.html",
+      "https://futbolmx.vercel.app/transicion-defensiva.html",
+      "https://futbolmx.vercel.app/multipropiedad-liga-mx.html",
+      "https://futbolmx.vercel.app/franquicias-liga-mx.html",
+      "https://futbolmx.vercel.app/derechos-de-transmision-liga-mx.html",
+      "https://futbolmx.vercel.app/historia-america.html",
+      "https://futbolmx.vercel.app/historia-cruz-azul.html",
+      "https://futbolmx.vercel.app/historia-pumas.html",
+      "https://futbolmx.vercel.app/historia-monterrey.html",
+      "https://futbolmx.vercel.app/historia-toluca.html",
+      "https://futbolmx.vercel.app/historia-pachuca.html",
+      "https://futbolmx.vercel.app/historia-leon.html",
+      "https://futbolmx.vercel.app/historia-atlas.html",
+      "https://futbolmx.vercel.app/historia-santos-laguna.html",
+      "https://futbolmx.vercel.app/historia-necaxa.html",
+      "https://futbolmx.vercel.app/historia-puebla.html",
+      "https://futbolmx.vercel.app/historia-queretaro.html",
+      "https://futbolmx.vercel.app/historia-juarez.html",
+      "https://futbolmx.vercel.app/historia-tijuana.html",
+      "https://futbolmx.vercel.app/historia-atletico-san-luis.html",
+      "https://futbolmx.vercel.app/historia-mazatlan.html",
+      "https://futbolmx.vercel.app/historia-atlante.html",
+      "https://futbolmx.vercel.app/historia-guadalajara.html",
+      "https://futbolmx.vercel.app/estadio-azteca.html",
+      "https://futbolmx.vercel.app/estadio-bbva.html",
+      "https://futbolmx.vercel.app/estadio-universitario-tigres.html",
+      "https://futbolmx.vercel.app/estadio-olimpico-universitario.html",
+      "https://futbolmx.vercel.app/estadio-nemesio-diez.html",
+      "https://futbolmx.vercel.app/estadio-jalisco.html",
+      "https://futbolmx.vercel.app/estadio-corona.html",
+      "https://futbolmx.vercel.app/estadio-cuauhtemoc.html",
+      "https://futbolmx.vercel.app/estadio-caliente.html",
+      "https://futbolmx.vercel.app/estadio-alfonso-lastras.html",
+      "https://futbolmx.vercel.app/estadio-corregidora.html",
+      "https://futbolmx.vercel.app/estadio-victoria-necaxa.html",
+      "https://futbolmx.vercel.app/estadio-nou-camp-leon.html",
+      "https://futbolmx.vercel.app/estadio-mazatlan.html",
+      "https://futbolmx.vercel.app/clasicos-liga-mx.html",
+      "https://futbolmx.vercel.app/rivalidades-liga-mx.html",
+      "https://futbolmx.vercel.app/visitar-estadio-liga-mx.html",
+      "https://futbolmx.vercel.app/boletos-liga-mx.html",
+      "https://futbolmx.vercel.app/calendario-liga-mx-femenil.html",
+      "https://futbolmx.vercel.app/partidos-liga-de-expansion-mx.html",
+      "https://futbolmx.vercel.app/tabla-liga-mx-femenil.html",
+      "https://futbolmx.vercel.app/resultados-liga-mx-femenil.html",
+      "https://futbolmx.vercel.app/partidos-liga-mx-femenil.html",
+      "https://futbolmx.vercel.app/tabla-de-goleo-liga-mx-femenil.html",
+      "https://futbolmx.vercel.app/cuando-juega-america-femenil.html",
+      "https://futbolmx.vercel.app/cuando-juega-chivas-femenil.html",
+      "https://futbolmx.vercel.app/tabla-liga-de-expansion-mx.html",
+      "https://futbolmx.vercel.app/resultados-liga-de-expansion-mx.html",
+      "https://futbolmx.vercel.app/equipos-liga-de-expansion-mx.html",
+      "https://futbolmx.vercel.app/ascenso-liga-mx.html",
+      "https://futbolmx.vercel.app/repechaje-liga-mx.html",
+      "https://futbolmx.vercel.app/tabla-anual-liga-mx.html",
+      "https://futbolmx.vercel.app/llaves-liga-mx.html",
+      "https://futbolmx.vercel.app/record-de-puntos-liga-mx.html",
+      "https://futbolmx.vercel.app/reglas-del-futbol.html",
+      "https://futbolmx.vercel.app/tactica-y-posiciones.html"
+    ]
+  },
+  "keywords": [
+    {
+      "keyword": "liga mx partidos",
+      "impressions": 5786,
+      "clicks": 4,
+      "position": 7.411679381265122
+    },
+    {
+      "keyword": "tabla liga mx 2026",
+      "impressions": 4082,
+      "clicks": 12,
+      "position": 6.1136676874081335
+    },
+    {
+      "keyword": "tabla general liga mx 2026",
+      "impressions": 3086,
+      "clicks": 30,
+      "position": 6.049249546338304
+    },
+    {
+      "keyword": "tabla liga mx",
+      "impressions": 2847,
+      "clicks": 3,
+      "position": 7.4640004917457
+    },
+    {
+      "keyword": "tabla de posiciones liga mx",
+      "impressions": 2129,
+      "clicks": 5,
+      "position": 8.782051244715829
+    },
+    {
+      "keyword": "liga mx tabla",
+      "impressions": 1270,
+      "clicks": 0,
+      "position": 7.944107401574802
+    },
+    {
+      "keyword": "tabla general liga mx",
+      "impressions": 1203,
+      "clicks": 2,
+      "position": 8.08811770573566
+    },
+    {
+      "keyword": "partidos liga mx",
+      "impressions": 1162,
+      "clicks": 3,
+      "position": 6.152326764199656
+    },
+    {
+      "keyword": "tabla de posiciones liga mx 2026",
+      "impressions": 1051,
+      "clicks": 7,
+      "position": 7.947685347288297
+    },
+    {
+      "keyword": "liga mx posiciones 2026",
+      "impressions": 437,
+      "clicks": 0,
+      "position": 7.677351029748284
+    },
+    {
+      "keyword": "tabla general de la liga mx 2026",
+      "impressions": 418,
+      "clicks": 2,
+      "position": 6.004778229665072
+    },
+    {
+      "keyword": "tabla",
+      "impressions": 399,
+      "clicks": 1,
+      "position": 7.719295488721805
+    },
+    {
+      "keyword": "partidos de liga mx",
+      "impressions": 390,
+      "clicks": 0,
+      "position": 5.6410158974358975
+    },
+    {
+      "keyword": "liga mx tabla de posiciones 2026",
+      "impressions": 368,
+      "clicks": 1,
+      "position": 7.301619293478262
+    },
+    {
+      "keyword": "liga mx 2026",
+      "impressions": 356,
+      "clicks": 0,
+      "position": 8.609569382022473
+    },
+    {
+      "keyword": "tabla general liga mx 2026 al momento",
+      "impressions": 295,
+      "clicks": 7,
+      "position": 5.203373559322034
+    },
+    {
+      "keyword": "tabla de la liga mx",
+      "impressions": 291,
+      "clicks": 0,
+      "position": 6.505173883161514
+    },
+    {
+      "keyword": "méxico puntuación fútbol",
+      "impressions": 290,
+      "clicks": 0,
+      "position": 6.772390344827586
+    },
+    {
+      "keyword": "partidos de la liga mx",
+      "impressions": 284,
+      "clicks": 0,
+      "position": 5.278180985915493
+    },
+    {
+      "keyword": "liga mx tabla 2026",
+      "impressions": 261,
+      "clicks": 1,
+      "position": 7.007647892720307
+    },
+    {
+      "keyword": "liga mx posiciones",
+      "impressions": 236,
+      "clicks": 0,
+      "position": 7.953386440677966
+    },
+    {
+      "keyword": "liga mx standings",
+      "impressions": 236,
+      "clicks": 0,
+      "position": 8.025438559322033
+    },
+    {
+      "keyword": "tabla de la liga mx 2026",
+      "impressions": 208,
+      "clicks": 0,
+      "position": 5.8894350961538455
+    },
+    {
+      "keyword": "posiciones liga mx",
+      "impressions": 183,
+      "clicks": 1,
+      "position": 7.568307103825136
+    },
+    {
+      "keyword": "liga mx tabla general",
+      "impressions": 165,
+      "clicks": 1,
+      "position": 6.654551515151517
+    },
+    {
+      "keyword": "tabla mx",
+      "impressions": 158,
+      "clicks": 1,
+      "position": 6.050595569620254
+    },
+    {
+      "keyword": "tabla liga mx 2026 actual",
+      "impressions": 133,
+      "clicks": 0,
+      "position": 7.105252631578948
+    },
+    {
+      "keyword": "liga mx tabla general 2026",
+      "impressions": 122,
+      "clicks": 2,
+      "position": 3.5737868852459016
+    },
+    {
+      "keyword": "liga mx 2026 partidos",
+      "impressions": 120,
+      "clicks": 0,
+      "position": 6.991665833333332
+    },
+    {
+      "keyword": "tabla de liga mx 2026",
+      "impressions": 108,
+      "clicks": 0,
+      "position": 5.842570370370371
+    },
+    {
+      "keyword": "liga mx schedule",
+      "impressions": 104,
+      "clicks": 0,
+      "position": 8.153834615384616
+    },
+    {
+      "keyword": "tabla de posiciones de la liga mx 2026",
+      "impressions": 97,
+      "clicks": 0,
+      "position": 7.030922680412371
+    },
+    {
+      "keyword": "calendario liga mx",
+      "impressions": 81,
+      "clicks": 0,
+      "position": 7.432074074074073
+    },
+    {
+      "keyword": "tabla de liga mx",
+      "impressions": 75,
+      "clicks": 0,
+      "position": 5.506652
+    },
+    {
+      "keyword": "partidos liga mx 2026",
+      "impressions": 73,
+      "clicks": 1,
+      "position": 6.58903698630137
+    },
+    {
+      "keyword": "posiciones liga mx 2026",
+      "impressions": 70,
+      "clicks": 1,
+      "position": 7.571428571428571
+    },
+    {
+      "keyword": "liga mx",
+      "impressions": 65,
+      "clicks": 0,
+      "position": 6.4462
+    },
+    {
+      "keyword": "jornada 9 liga mx 2026",
+      "impressions": 54,
+      "clicks": 0,
+      "position": 5.666633333333333
+    },
+    {
+      "keyword": "tabla general liga mx hoy",
+      "impressions": 52,
+      "clicks": 1,
+      "position": 9.211528846153847
+    },
+    {
+      "keyword": "tabla de posiciones liga mx 2026 al momento",
+      "impressions": 51,
+      "clicks": 0,
+      "position": 7.372523529411764
+    },
+    {
+      "keyword": "posiciones de liga mx",
+      "impressions": 50,
+      "clicks": 0,
+      "position": 7.980016000000001
+    },
+    {
+      "keyword": "tabla general",
+      "impressions": 47,
+      "clicks": 0,
+      "position": 8.531936170212765
+    },
+    {
+      "keyword": "liga mx, apertura clasificación",
+      "impressions": 45,
+      "clicks": 0,
+      "position": 9.82221111111111
+    },
+    {
+      "keyword": "tabla mx 2026",
+      "impressions": 42,
+      "clicks": 0,
+      "position": 5.785733333333333
+    },
+    {
+      "keyword": "liga mx 2026 tabla",
+      "impressions": 39,
+      "clicks": 0,
+      "position": 6.692312820512821
+    },
+    {
+      "keyword": "jornada 7 liga mx 2026",
+      "impressions": 36,
+      "clicks": 0,
+      "position": 6.833288888888889
+    },
+    {
+      "keyword": "tabla posiciones liga mx",
+      "impressions": 34,
+      "clicks": 0,
+      "position": 7.852944117647058
+    },
+    {
+      "keyword": "liga mx juegos",
+      "impressions": 31,
+      "clicks": 0,
+      "position": 8.709635483870967
+    },
+    {
+      "keyword": "tabla liga mx 2026 hoy",
+      "impressions": 30,
+      "clicks": 1,
+      "position": 7.099993333333333
+    },
+    {
+      "keyword": "juegos liga mx",
+      "impressions": 28,
+      "clicks": 0,
+      "position": 9.321396428571429
+    },
+    {
+      "keyword": "partidos para hoy liga mx 2026",
+      "impressions": 27,
+      "clicks": 0,
+      "position": 7.518514814814814
+    },
+    {
+      "keyword": "simulador liga mx",
+      "impressions": 26,
+      "clicks": 5,
+      "position": 3.923076923076923
+    },
+    {
+      "keyword": "quién juega hoy liga mx",
+      "impressions": 26,
+      "clicks": 0,
+      "position": 6.115384615384615
+    },
+    {
+      "keyword": "liga mx 2026 partidos tabla",
+      "impressions": 26,
+      "clicks": 0,
+      "position": 6.1538
+    },
+    {
+      "keyword": "tabla posiciones liga mx 2026",
+      "impressions": 24,
+      "clicks": 0,
+      "position": 6.6666375
+    },
+    {
+      "keyword": "tabla periodica de la liga mx",
+      "impressions": 24,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "tabla general liga mx apertura 2026",
+      "impressions": 23,
+      "clicks": 0,
+      "position": 9.217421739130435
+    },
+    {
+      "keyword": "resultados jornada 9 liga mx 2026",
+      "impressions": 22,
+      "clicks": 0,
+      "position": 9.1818
+    },
+    {
+      "keyword": "tabla liga bbva mx 2026 jornada 7",
+      "impressions": 19,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "la tabla de la liga mx 2026",
+      "impressions": 19,
+      "clicks": 0,
+      "position": 3.789494736842105
+    },
+    {
+      "keyword": "partidos liga mx hoy",
+      "impressions": 18,
+      "clicks": 0,
+      "position": 7.8333
+    },
+    {
+      "keyword": "tabla general liga mx hoy 2026",
+      "impressions": 16,
+      "clicks": 0,
+      "position": 8.5625
+    },
+    {
+      "keyword": "jornada 14 liga mx 2026",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 7.26666
+    },
+    {
+      "keyword": "liga mx 2026 partidos hoy",
+      "impressions": 14,
+      "clicks": 0,
+      "position": 7.142864285714286
+    },
+    {
+      "keyword": "partido de hoy liga mx 2026",
+      "impressions": 14,
+      "clicks": 0,
+      "position": 6.428571428571429
+    },
+    {
+      "keyword": "tabla general liga mx 2026 apertura",
+      "impressions": 13,
+      "clicks": 0,
+      "position": 8.8462
+    },
+    {
+      "keyword": "proximos partidos liga mx",
+      "impressions": 13,
+      "clicks": 0,
+      "position": 7.7692
+    },
+    {
+      "keyword": "próximos partidos liga mx",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "keyword": "liga mx partidos y horarios 2026",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 7.0833
+    },
+    {
+      "keyword": "la tabla de la liga mx",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 4.75
+    },
+    {
+      "keyword": "division sx mx",
+      "impressions": 11,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "tabla general de la liga mx",
+      "impressions": 9,
+      "clicks": 0,
+      "position": 7.666666666666667
+    },
+    {
+      "keyword": "liga mx posiciones 2026 tabla",
+      "impressions": 9,
+      "clicks": 1,
+      "position": 5.111066666666667
+    },
+    {
+      "keyword": "tabla de posiciones mx 2026",
+      "impressions": 6,
+      "clicks": 2,
+      "position": 6.000016666666667
+    },
+    {
+      "keyword": "tabla de posición liga mx 2026",
+      "impressions": 5,
+      "clicks": 3,
+      "position": 1.4
+    },
+    {
+      "keyword": "que liga mx schedule",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 4.75
+    },
+    {
+      "keyword": "tabla de fútbol mexicano 2026",
+      "impressions": 4,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "tabla general 2026",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.75
+    },
+    {
+      "keyword": "liga mx tabla general 2026 partidos jugados",
+      "impressions": 4,
+      "clicks": 1,
+      "position": 4.5
+    },
+    {
+      "keyword": "méxico clasificación fútbol",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.5
+    },
+    {
+      "keyword": "lliga mx 2026jornadas fecha tabla de puntos",
+      "impressions": 4,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "tabla mx liga",
+      "impressions": 4,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "cómo va la tabla de la liga mx 2026",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "keyword": "tabla puntaje fútbol mexicano 2026",
+      "impressions": 4,
+      "clicks": 2,
+      "position": 2
+    },
+    {
+      "keyword": "tabla liga mx al momento",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.3333
+    },
+    {
+      "keyword": "liga mx. tabla",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666666
+    },
+    {
+      "keyword": "tabla futbol mexicano",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 3.6667
+    },
+    {
+      "keyword": "partidos de mañana liga mx 2026",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "keyword": "liga mx clasificacion",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.666666666666667
+    },
+    {
+      "keyword": "próximos partidos de fútbol 2026 liga mx",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "calendario de fútbol mexicano varonil",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "liga mx 2026 partidos jornada 14",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "keyword": "posiciones liga mexicana",
+      "impressions": 3,
+      "clicks": 1,
+      "position": 10
+    },
+    {
+      "keyword": "liga mx partidos 2026",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.3333
+    },
+    {
+      "keyword": "tabla de posiciones fútbol mexicano",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "porque zacatecas tiene mas puntos que durango informacion en futbol liga de segunda fuerza",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "liga mx tabla 2025 26",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5
+    },
+    {
+      "keyword": "tabla general futbol mexicano",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5
+    },
+    {
+      "keyword": "+récord periódico deportivohorario de juegos de fu5bol li mx",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "tabla de futbol mexicano 2026",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "que fecha se guega este fin de semana liga mx",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "partidos de hoy liga mx",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5
+    },
+    {
+      "keyword": "horarios de juegos liga mx",
+      "impressions": 2,
+      "clicks": 2,
+      "position": 4
+    },
+    {
+      "keyword": "cuantos puntos liga mx 2026",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "tabla liga m 2026",
+      "impressions": 2,
+      "clicks": 2,
+      "position": 1
+    },
+    {
+      "keyword": "próximos partidos liga mx 2026 y canales de tv transmision",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 3.5
+    },
+    {
+      "keyword": "tabla de posiciones futbol mexican 2026 10 10",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "partidos jornada 9 liga mx 2026",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "tabla de puntos liga mx",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5
+    },
+    {
+      "keyword": "liga mx puntos",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "que es la cantera en el futbol",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "liga mexicana de futbol tabla general",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "posiciones",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5
+    },
+    {
+      "keyword": "tabla de posiciones del fútbol mexicano 2026",
+      "impressions": 2,
+      "clicks": 2,
+      "position": 7.5
+    },
+    {
+      "keyword": "cuando ason los 16vos liga mx",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 1.5
+    },
+    {
+      "keyword": "tabla dela.comliga mx 2026",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 4.5
+    },
+    {
+      "keyword": "vercel aficiones",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5
+    },
+    {
+      "keyword": "proximos partidos de la liga mx 2026 para esta semana",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 3.5
+    },
+    {
+      "keyword": "simulador liga mx+",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 5
+    },
+    {
+      "keyword": "horarios y partidos de la jornada 12 de la liga mx, los dias 16 al 18 de octubre del 2026",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 5
+    },
+    {
+      "keyword": "liga mx partidos mañana",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "proxima jornada liga mx",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5
+    },
+    {
+      "keyword": "cuántos jornadas son en la liga mx",
+      "impressions": 2,
+      "clicks": 2,
+      "position": 1
+    },
+    {
+      "keyword": "que es cantera posición",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "keyword": "tabla liga mx 2026 al momento",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 8
+    },
+    {
+      "keyword": "tabla general al momento liga mx 2026",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "tabla de puntos liga mx 2026",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3.5
+    },
+    {
+      "keyword": "jornada 12 liga mx 2026",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5
+    },
+    {
+      "keyword": "tabla liga mex",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "miércoles 20 fútbol hora y cabal",
+      "impressions": 2,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "simulador de liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "klaus sow\" \"machine learning engineer\" linkedin\"",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "criterios de desempate liga mx temporada 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "que partidos se juegan proximamente en el estadio corregidora",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "clausura 2026 liga mx tabla",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "cómo va la tabla de la liga mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "juegos del futbol mexicano",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "tabla de ascenso 2026 liga mx",
+      "impressions": 1,
+      "clicks": 2,
+      "position": 6
+    },
+    {
+      "keyword": "jornada 9 liga mx 2026 2027",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "jornada 15 liga mx octubre 2026 mahabhar",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 7
+    },
+    {
+      "keyword": "tabla de posiciones de la liga mx 2026 hasta el momento",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "que posicion es interior en futbol",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "como va la tabla de la liga mx 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "keyword": "como funciona la liga mx de apertura de clausura que es",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "espn liga mx tabla 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "tabla posicciones liga mx de mexico 2026 con 10 partidos jugados",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "javier milei ucrania",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "tabla actual liga mx 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "+cuando hay partidos de la ligafemenil",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "horarios de la liga mx 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 5
+    },
+    {
+      "keyword": "liga mx apertura 2026 tabla general posiciones septiembre",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "systems engineer\" \"dundee\" linkedin\"",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "liga mx futbol semana del 18 noviembre",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "keyword": "liga mx calendario completo",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "aspectos positivos de un arbitro asistente",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "fútbol mexicano tabla general",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "tabla general liga mx 2026marcador del monterey y cruz  azul",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "posiciones de la liga mx 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "qué es la cantera de fútbol",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "keyword": "tabla general ligha mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "tqbña de la liga mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "partidos de la liga mx calendario de las semanas que van a jugar",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "cual fue la tabla final de posiciones de equipos de la dfl en la temporada 25/26?",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "liga bbva mx busqueda partidos por temporada",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "campeonato mexicano 2026 tabla de posiciones",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "partidisliha mx hoy y mañana horsrio",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "posicio nes de la ligamx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "tabela do campeonato mexicano 2026/2607",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "keyword": "como va la tabla de la liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "que hace el lateral derecho",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "keyword": "como va el futbol mexicano tabla 2026",
+      "impressions": 1,
+      "clicks": 2,
+      "position": 7
+    },
+    {
+      "keyword": "kkdgdggjwx><kkdgdggjwx\"",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "jun said\" \"general manager\" linkedin\"",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "tabla general liga mx apertura 2026 actualizada 17 de octubre 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "doble pivote",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "ver la tabla general de la liga mx 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "tabla de posiciones de liga mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "proximo0s juegos liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "programacion de liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "partidos de mx cuando?",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "como va la liga mx?",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "falso nueve alineacion",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "que significan las ligas amarillas",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "jornada 9 liga mx 2026 resultados partidos",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "keyword": "tabla de posiciones del futbol mexicano 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "tablas de la liga mx 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 9
+    },
+    {
+      "keyword": "partido fu mex martes padadado",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "liga mx 24 octubre 2026 partidos horarios",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "horario de partidos hoy liga mx 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "keyword": "cuantos partidos osn liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "partidos de la jornada #12 liga mx apertura 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 6
+    },
+    {
+      "keyword": "quiero ver la tabla general del fútbol mexicano por favor",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "ganados y perdidos liga mx 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 5
+    },
+    {
+      "keyword": "tabla de posiciones de fútbol mexicano",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 7
+    },
+    {
+      "keyword": "tabla liga mx 2026 24/09/26",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "liga mx apertura 2026 tabla local visitante tigres puebla goles como local como visitante",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 9
+    },
+    {
+      "keyword": "parcge liga mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "fútbol méxico tabla",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "proximos juegos liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "stihl ms 500i",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "la tabla la liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "que es un libero en futbol",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "keyword": "torneo de futbol por puntos",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "tabla puntos liga mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "juegos de futbol del 26 al 28 de noviembre en ciudad de mexico",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "en horario de la liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "resultados y goles de liguilla mx 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "juegos proximis jorneda 12 mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "tabla liga mx 2026 actualizada",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "horario de partidos del futbol mexicano",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "lmu munich\" \"chief growth officer\" site:linkedin.com/in\"",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "como funciona apertura e clausura no mexico",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "liga mexicana tabla",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "liga mx calendarios de competiciion",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "libero en futbol es libre?",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "tabla de fútbol mexicano",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "keyword": "que es un doble pivote en futbol",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "partidos de liga mx 2026 y transmisión",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "q seria centro en al habil delantero centro",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "futbol liga mx tabla de posiciones",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 6
+    },
+    {
+      "keyword": "próximo juego del equipo león",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "keyword": "cuando juega el leon en octubre 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "liga mx simulador",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "el partido liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "calendario de juegos de liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "partidos  de liga mx 2926 esta semana",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "que es interior en el futbol",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "tabla de posiciones futbol mexicano",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 6
+    },
+    {
+      "keyword": "tabla de posiciones liga mex. 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "cuando juega el leon de liga mx del 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 3
+    },
+    {
+      "keyword": "apertura 2026 liga mx tabla",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "liga aguirre tabla general var libre piedras negras",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "keyword": "cuántas jornadas se juegan en la face regular de un torneo de liga mexicana",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "liga de mexico partidos",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "liga mx apertura 2026 tabla local visitante puntos casa fuera",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "liga mx tabla 2026 actual",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "interiores en futbol",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "horario de los juegos de la liga mx mande",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "proximox juegos de la liga mx 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "partidos de fútbol hoy liga mexicana",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "lombriz de tierra quetas",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "keyword": "tarjeto amarillo",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "recruiter\" \"no-code\" linkedin\"",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "cuantos partidos son de liguilla?",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "tabla general de fútbol mexicano liga mx 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "posicion de interior en el futbol",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "futbol interior posicion",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "partidos de la proxima semana liga mx",
+      "impressions": 1,
+      "clicks": 2,
+      "position": 3
+    },
+    {
+      "keyword": "cuantas jornadas hay en la liga mx",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "como funcionaba el sistema de cociente para el descenso de los clubes en la liga emxicana",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "tabla de posivciones",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "la liga mexicana tabla",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "pocisiones de la liga mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "disponibles programas de competición",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "tabl liga mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "futbol mexicano tabla porcentual",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 5
+    },
+    {
+      "keyword": "liga mx jornada 14 apertura 2026",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "liga mx apertura 2026 calendario jornadas resultados",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "que quiere decir jovenes futbolistas de cantera",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "keyword": "para que sirve un libero y sus componentes",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "león puebla apertura 2026 jornada 11 tabla posiciones forma",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "tabla de posiciones mx",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "liga mx apertura 2026 tabla general posiciones jornada 9 américa chivas monterrey cruz azul",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "keyword": "jornada 9 liga mx puebla atlante juárez tigres atlas unam san luis necaxa monterrey cruz azul américa chivas pachuca tijuana toluca santos querétaro león",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "campeones de liga mx ultimos 20 años",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "site:linkedin.com/in james uddin",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "keyword": "delantero centro de equipo qumant",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "keyword": "tabla de posiciones liga aguila 2026-2",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "quien juega el domingo en la cdmx futbol",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "keyword": "ligas mx puntos",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "keyword": "próxima jor",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "tabla del futbol mexicano 2026",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 6
+    },
+    {
+      "keyword": "tabla de posiciones liga mx primavera",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "keyword": "liga mx liguilla 2026 tabla",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1
+    },
+    {
+      "keyword": "partido futbol ciudad mexico",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    }
+  ],
+  "devices": [
+    {
+      "Dispositivo": "Mobile",
+      "Impresiones": "7247",
+      "Clics": "86",
+      "CTR": "1,19%",
+      "Posición media": "7,08"
+    },
+    {
+      "Dispositivo": "Desktop",
+      "Impresiones": "41430",
+      "Clics": "188",
+      "CTR": "0,45%",
+      "Posición media": "7,76"
+    }
+  ],
+  "countries": [
+    {
+      "País o región": "ww",
+      "Impresiones": "45487",
+      "Clics": "226",
+      "CTR": "0,5%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "us",
+      "Impresiones": "2713",
+      "Clics": "44",
+      "CTR": "1,62%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "jp",
+      "Impresiones": "4",
+      "Clics": "0",
+      "CTR": "0%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "it",
+      "Impresiones": "3",
+      "Clics": "0",
+      "CTR": "0%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "gb",
+      "Impresiones": "19",
+      "Clics": "0",
+      "CTR": "0%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "fr",
+      "Impresiones": "10",
+      "Clics": "0",
+      "CTR": "0%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "es",
+      "Impresiones": "359",
+      "Clics": "3",
+      "CTR": "0,84%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "de",
+      "Impresiones": "15",
+      "Clics": "0",
+      "CTR": "0%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "cn",
+      "Impresiones": "28",
+      "Clics": "1",
+      "CTR": "3,5700000000000003%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "ca",
+      "Impresiones": "24",
+      "Clics": "0",
+      "CTR": "0%",
+      "Posición media": "0"
+    },
+    {
+      "País o región": "br",
+      "Impresiones": "15",
+      "Clics": "0",
+      "CTR": "0%",
+      "Posición media": "0"
+    }
+  ],
+  "anomalies": [
+    {
+      "keyword": "tabla de ascenso 2026 liga mx",
+      "impressions": 1,
+      "clicks": 2,
+      "position": 6
+    },
+    {
+      "keyword": "como va el futbol mexicano tabla 2026",
+      "impressions": 1,
+      "clicks": 2,
+      "position": 7
+    },
+    {
+      "keyword": "partidos de la proxima semana liga mx",
+      "impressions": 1,
+      "clicks": 2,
+      "position": 3
+    }
+  ],
+  "limitations": [
+    "Los reportes de páginas y consultas no suman todo el resumen general. No agregarlos entre sí.",
+    "ww se conserva como categoría sin resolver; no se interpreta como México. Posición 0 de países no es ranking válido.",
+    "Sin exportaciones de indexación, errores de rastreo ni sitemaps: no se puede afirmar qué páginas están excluidas.",
+    "Consultas y páginas no están cruzadas por URL; el mapeo de intención es inferencia editorial."
+  ],
+  "sources": [
+    "C:/Users/Casa/Downloads/futbolmx.vercel.app_CountryReport_27_10_2026.csv",
+    "C:/Users/Casa/Downloads/futbolmx.vercel.app_DeviceReport_27_10_2026.csv",
+    "C:/Users/Casa/Downloads/futbolmx.vercel.app_PageTrafficReport_27_10_2026.csv",
+    "C:/Users/Casa/Downloads/futbolmx.vercel.app_KeywordReport_27_10_2026.csv",
+    "C:/Users/Casa/Downloads/futbolmx.vercel.app_SearchPerformanceOverview_All_27_10_2026.csv"
+  ]
+}
