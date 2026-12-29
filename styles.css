@@ -332,3 +332,23 @@ tbody tr:hover{background:#fbfdfc}
 
 /* Data snapshot accessibility */
 .table-scroll:focus-visible{outline:2px solid var(--accent,#25c784);outline-offset:3px}.table-scroll th[scope="row"]{text-align:left;font-weight:600}.fmx-data-section table{width:100%}.fmx-data-section caption{padding:12px;text-align:left}.match .notice{font-size:.85rem;line-height:1.5}.match .mini-team a{color:inherit}.fmx-data-section .cards{margin-block:20px}.fmx-data-section .table-scroll{margin-block:18px}
+
+/* Agenda y tablas del Clausura. */
+.agenda85{padding:24px 0;overflow-wrap:anywhere}
+.agenda85 .prose-card{min-width:0}
+.agenda85 a{color:#075f38;text-decoration:underline;text-underline-offset:3px}
+.agenda85 details{border-top:1px solid var(--line);margin-top:10px}
+.agenda85 summary{cursor:pointer;padding:15px 2px;font-weight:750}
+.agenda85 .scroll85{overflow:auto;max-width:100%}
+.agenda85 table{min-width:510px;width:100%;font-variant-numeric:tabular-nums}
+.agenda85 th,.agenda85 td{text-align:left;padding:10px 8px}
+.agenda85 .atajos{display:flex;flex-wrap:wrap;gap:8px}
+.agenda85 .atajos a{display:inline-block;padding:9px;background:var(--green-soft);border-radius:8px}
+.agenda85 [id],.agenda85{scroll-margin-top:95px}
+#mas-juegos{margin:12px auto;background:var(--ink);color:white}
+#mas-juegos[hidden],.cards [hidden],tr[hidden],.club-card[hidden]{display:none!important}
+.mini-team,.match,.match-meta>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){.agenda85 table{min-width:0;font-size:13px;white-space:normal}.agenda85 td,.agenda85 th{padding:9px 4px;white-space:normal}.agenda85 td:first-child{min-width:58px}.agenda85 .prose-card{padding:16px}.agenda85 h2{font-size:23px}.match-meta{gap:6px;flex-wrap:wrap}}
+
+@media(max-width:600px){.page-hero h1,.hero h1,.simulator h1{font-size:clamp(2rem,9vw,2.7rem);letter-spacing:-1.3px;line-height:1.08}.page-hero{padding-block:32px}.page-hero #agenda-hoy{font-weight:700;color:#fff}.agenda85 .prose-card table{table-layout:auto}}
+@media(max-width:600px){#agenda-club td:nth-child(4),#agenda-club th:nth-child(4){white-space:nowrap}#agenda-club td:first-child{min-width:26px}#agenda-club td:nth-child(2){min-width:57px}#agenda-club td{overflow-wrap:normal;word-break:normal}#agenda-club th{letter-spacing:0}#agenda-club .scroll85{overscroll-behavior-inline:contain}}

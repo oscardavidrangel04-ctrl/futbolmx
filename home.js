@@ -21,10 +21,10 @@ function render(){
   const upcoming=fx.filter(FMX.isUpcoming).sort((a,b)=>new Date(a.fixture.date)-new Date(b.fixture.date));
   const featured=upcoming[0];
   const featuredTeams=document.querySelector(".scoreboard .teams-vs");
-  if(featuredTeams)featuredTeams.hidden=!featured;
+  if(featuredTeams){featuredTeams.hidden=!featured;featuredTeams.style.display=featured?'':'none'}
   if(!featured)FMX.$("featuredDate").textContent="No hay próximos encuentros confirmados en el corte disponible. Consulta el archivo de partidos.";
   if(featured){
-    FMX.$('featuredDate').textContent=`${FMX.fmtDate(featured.fixture.date)} · ${featured.timeConfirmed===false?'Hora por confirmar':FMX.fmtTime(featured.fixture.date)}`;
+    FMX.$('featuredDate').textContent=`${FMX.fmtDate(featured.fixture.date)} · ${featured.timeConfirmed===false?'Hora por confirmar':FMX.fmtTime(featured.fixture.date)+" CDMX"}`;
     FMX.$('featuredVenue').textContent=featured.fixture.venue?.name||featured.fixture.venue?.city||'Sede por confirmar';
     FMX.$('featuredHome').textContent=featured.teams.home.name;
     FMX.$('featuredAway').textContent=featured.teams.away.name;

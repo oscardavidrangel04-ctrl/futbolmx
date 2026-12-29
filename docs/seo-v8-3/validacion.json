@@ -1,0 +1,134 @@
+{
+  "pages": 30,
+  "groups": {
+    "Jornadas": 11,
+    "Liguilla y reglamentos": 9,
+    "Táctica y formaciones": 10
+  },
+  "main_words_before": 10211,
+  "main_words_after": 13825,
+  "jornada_scores_total": 65,
+  "jornada_coverage": {
+    "8": [
+      9,
+      27,
+      5,
+      1,
+      3
+    ],
+    "9": [
+      9,
+      26,
+      3,
+      5,
+      1
+    ],
+    "10": [
+      9,
+      35,
+      4,
+      1,
+      4
+    ],
+    "11": [
+      2,
+      7,
+      1,
+      1,
+      0
+    ],
+    "12": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "13": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "14": [
+      9,
+      27,
+      2,
+      3,
+      4
+    ],
+    "15": [
+      9,
+      31,
+      5,
+      2,
+      2
+    ],
+    "16": [
+      9,
+      26,
+      2,
+      2,
+      5
+    ],
+    "17": [
+      9,
+      22,
+      4,
+      3,
+      2
+    ]
+  },
+  "changed_original_files": [
+    "llaves-liga-mx.html",
+    "jornada-12-liga-mx-2026.html",
+    "formato-liguilla-liga-mx-2026.html",
+    "sitemap.xml",
+    "transicion-defensiva.html",
+    "jornada-8-liga-mx-2026.html",
+    "doble-pivote.html",
+    "jornada-15-liga-mx-2026.html",
+    "formacion-4-4-2.html",
+    "juego-de-posicion.html",
+    "semifinales-liga-mx.html",
+    "jornada-13-liga-mx-2026.html",
+    "jornada-17-liga-mx-2026.html",
+    "jornadas-liga-mx-2026.html",
+    "jornada-9-liga-mx-2026.html",
+    "criterios-desempate-liga-mx.html",
+    "linea-de-cinco.html",
+    "cuartos-de-final-liga-mx.html",
+    "jornada-16-liga-mx-2026.html",
+    "bloque-bajo-futbol.html",
+    "presion-alta-futbol.html",
+    "ventaja-de-posicion-en-la-liguilla.html",
+    "contragolpe-futbol.html",
+    "cuantos-equipos-califican-liguilla-liga-mx.html",
+    "jornada-11-liga-mx-2026.html",
+    "jornada-14-liga-mx-2026.html",
+    "reglamento-liga-mx.html",
+    "jornada-10-liga-mx-2026.html",
+    "formacion-4-3-3.html",
+    "falso-nueve.html",
+    "final-liga-mx.html"
+  ],
+  "audit": {
+    "html": 225,
+    "indexableHtml": 224,
+    "sitemapUrls": 224,
+    "schemaPages": 225,
+    "internalLinks": 5160,
+    "orphans": [],
+    "problems": []
+  },
+  "baseline_internal_links": 5049,
+  "checks": [
+    "30 HTML selected, one H1, viewport, canonical preserved",
+    "All script[src], stylesheet links, AdSense meta and affiliate blocks identical on selected pages",
+    "All other original files byte-identical except sitemap.xml",
+    "Card score multiset agrees with local snapshot for every jornada; no new external scores",
+    "No undefined visible in selected pages",
+    "Selective sitemap lastmod"
+  ]
+}

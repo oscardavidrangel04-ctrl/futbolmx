@@ -3,6 +3,7 @@ const fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'..');
 const snapshot=JSON.parse(fs.readFileSync(path.join(root,'data/snapshot.json'),'utf8'));
 require('./import-snapshot.cjs').validate(snapshot);
+if(snapshot.sources.men.fixturesObservedAt)throw Error('Corte independiente de partidos: el renderizador histórico requiere adaptación antes de regenerar. Consulta docs/RECUPERACION_BING_V8_4.md.');
 const {cutoff,sources,runtime}=snapshot;const {standings,fixtures,teams}=runtime.data;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json=s=>JSON.stringify(s).replace(/</g,'\\u003c');

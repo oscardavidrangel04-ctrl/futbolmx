@@ -16,3 +16,10 @@ backups/
 *.zip
 data/snapshot.last-good.json
 data/import-cache.json
+
+fix-stadium-cluster.js
+integrate-*.js
+link-femenil-pages.js
+make-*.js
+reinforce-gap-core.js
+strengthen-*.js
